@@ -71,8 +71,8 @@
     {
       "path": "ai/expert-installation.html",
       "bytes": 37600,
-      "sha256": "e9eb9f012c44ca37797ca8e0f35c39df68853fef4959e78efd3c6b4cc196c49d",
-      "origin": "expert-1.0.2-883155312cc7d7946160e71a59759434bbc5c788"
+      "sha256": "0cd5bf89a7a905a8079253c22b74c59ec3b59474254d97167d8e22166bf38476",
+      "origin": "expert-1.0.2-ba1db1c738a334b2e2d5acb996c4a9c4ba93b0d3"
     },
     {
       "path": "ai/expert-pro-development.html",
@@ -19259,8 +19259,8 @@
     {
       "path": "en/ai/expert-installation.html",
       "bytes": 35414,
-      "sha256": "e9638c6e98a1c082963d053de5d062914f09d63a2034dc994e0d02f6d5ec7f0f",
-      "origin": "expert-1.0.2-883155312cc7d7946160e71a59759434bbc5c788"
+      "sha256": "3cefdb380fc811f1596f79d28606347c5d18b741979bda286faa9b6f7e798f1d",
+      "origin": "expert-1.0.2-ba1db1c738a334b2e2d5acb996c4a9c4ba93b0d3"
     },
     {
       "path": "en/ai/expert-pro-development.html",
@@ -25655,20 +25655,20 @@
     {
       "path": "install/expert.cmd",
       "bytes": 873,
-      "sha256": "c5420b8d5f0182b268b85ca1408a55bc1fec563661aad9b2d77f1c764d713d24",
-      "origin": "expert-1.0.2-883155312cc7d7946160e71a59759434bbc5c788"
+      "sha256": "8829dc67f00a7f03278f781f09b46fc09326e391c4c33eda25679acd64792310",
+      "origin": "expert-1.0.2-ba1db1c738a334b2e2d5acb996c4a9c4ba93b0d3"
     },
     {
       "path": "install/expert.ps1",
       "bytes": 16087,
-      "sha256": "f6821ac796a70ab895e226e15cb4cbabd2b514e91d1e05aa2c7a32ba7b3a9184",
-      "origin": "expert-1.0.2-883155312cc7d7946160e71a59759434bbc5c788"
+      "sha256": "ca847787607b3d778f0f2071e2e14d42fa97c3bdc1175a13bd9b7282be06ad5a",
+      "origin": "expert-1.0.2-ba1db1c738a334b2e2d5acb996c4a9c4ba93b0d3"
     },
     {
       "path": "install/expert.sh",
       "bytes": 7927,
-      "sha256": "5c0cedb28e8984588eb1108a49239f78e5165a5010cadc294a3d41f5395d9be5",
-      "origin": "expert-1.0.2-883155312cc7d7946160e71a59759434bbc5c788"
+      "sha256": "fe29ed6cc20c8f3278343c989dcb299cac6dfac5cb2f0634cc5f2b9063278286",
+      "origin": "expert-1.0.2-ba1db1c738a334b2e2d5acb996c4a9c4ba93b0d3"
     },
     {
       "path": "install/releases/1.0.0-darwin-arm64/codex-1.0.0-darwin-arm64.tgz",
