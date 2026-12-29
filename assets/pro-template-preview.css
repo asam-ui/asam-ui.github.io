@@ -1,13 +1,16 @@
 :root {
 	color-scheme: light;
+
 	--preview-page: var(--asam-color-surface-muted);
 	--preview-panel: var(--asam-color-surface);
 	--preview-text: var(--asam-color-text-primary);
 	--preview-border: var(--asam-color-border);
 }
+
 :root:is(.dark, [data-theme='dark']) {
 	color-scheme: dark;
 }
+
 body[data-direct-template] {
 	margin: 0;
 	height: 100dvh;
@@ -20,6 +23,7 @@ body[data-direct-template] {
 	color: var(--preview-text);
 	background: var(--preview-page);
 }
+
 .template-toolbar {
 	position: relative;
 	z-index: 100;
@@ -31,19 +35,23 @@ body[data-direct-template] {
 	border-bottom: 1px solid var(--preview-border);
 	background: var(--preview-panel);
 }
+
 .template-toolbar strong {
 	margin-right: auto;
 }
+
 .template-toolbar a {
 	color: inherit;
 	text-decoration: none;
 }
+
 [data-template-controls] {
 	display: flex;
 	align-items: center;
 	flex-wrap: wrap;
 	gap: 8px;
 }
+
 body[data-direct-template] > .template-stage {
 	position: relative;
 	box-sizing: border-box;
@@ -58,6 +66,7 @@ body[data-direct-template] > .template-stage {
 	justify-content: safe center;
 	align-items: flex-start;
 }
+
 #preview-canvas {
 	width: 100%;
 	height: 100%;
@@ -104,23 +113,29 @@ body[data-direct-template] > .template-stage {
 	min-width: 0;
 	height: 100%;
 }
+
+[data-preview-surface] > .asam-application-provider {
+	min-height: 100%;
+	height: 100%;
+}
+
 #preview-canvas #app > .asam-application-provider {
 	height: 100%;
 	min-height: 0;
 }
+
 [data-preview-surface] {
 	height: 100%;
 	min-height: 0;
 	overflow: auto;
 }
-[data-preview-surface] > .asam-application-provider {
-	min-height: 100%;
-	height: 100%;
-}
+
 body[data-preview-example='chatbot'] [data-preview-surface] {
 	--chatbot-layout-height: 100%;
+
 	overflow: clip;
 }
+
 body[data-preview-example='account'] [data-preview-surface] .login-template {
 	min-height: 100%;
 }
@@ -128,6 +143,133 @@ body[data-preview-example='account'] [data-preview-surface] .login-template {
 /* 预览后载的 Element Plus 容器规则会覆盖欢迎页的布局网格。 */
 body[data-preview-example='welcome'] [data-preview-surface] .asam-admin-layout {
 	display: grid;
+}
+
+/* 保持官网可视化筛选卡原有的边框与操作按钮内边距。 */
+body[data-preview-example='visualization']
+	[data-preview-surface]
+	.viz-page
+	> .asam-pro-search-card-compact.asam-card {
+	border: 1px solid var(--asam-border-color-light);
+	border-radius: 4px;
+	background-color: var(--asam-fill-color-blank);
+}
+
+body[data-preview-example='visualization']
+	[data-preview-surface]
+	.viz-page
+	> .asam-pro-search-card-compact.asam-card
+	.asam-pro-search-actions
+	.asam-pro-message-button {
+	padding-block: var(--asam-space-xs, 4px);
+}
+
+[data-theme='dark']
+	body[data-preview-example='visualization']
+	[data-preview-surface]
+	.viz-page
+	> .asam-pro-search-card-compact.asam-card
+	.asam-pro-search-actions
+	.asam-pro-message-button.is-plain {
+	--asam-button-surface: var(--asam-fill-color-blank);
+}
+
+/* 延续 V2-037 官网暗色预览的图例勾形颜色。 */
+html[data-theme='dark']
+	body[data-preview-example='visualization']
+	[data-preview-surface]
+	.viz-shell
+	.viz-chart
+	.asam-form-section
+	.asam-checkbox.asam-checkbox-item {
+	--asam-checkbox-checked-icon-color: var(--asam-color-white);
+}
+
+/* 延续官网分析工作区的指标卡边框和圆角。 */
+body[data-preview-example='analysis-workspace']
+	[data-preview-surface]
+	.analysis-page
+	> .analysis-metrics
+	> .asam-display-card.asam-card {
+	border: 1px solid var(--asam-border-color-light);
+	border-radius: 4px;
+}
+
+/* 延续 V2-037 指标卡描边及当前导航项的悬停填色。 */
+body[data-preview-example='visualization']
+	[data-preview-surface]
+	.viz-shell
+	> .viz-page
+	> .asam-card-group
+	> .asam-display-card.asam-card:has(.asam-statistic-card) {
+	border: 1px solid var(--asam-border-color-light);
+	border-radius: 4px;
+}
+
+body[data-preview-example='visualization']
+	[data-preview-surface]
+	.viz-shell
+	> nav
+	> .asam-button.is-text.is-has-bg[aria-current='page']:hover:not(.is-disabled, :active) {
+	background-color: var(--asam-color-surface-muted);
+}
+
+/* 延续官网分析工作区热门指标表的单元格间距。 */
+body[data-preview-example='analysis-workspace']
+	[data-preview-surface]
+	.analysis-page
+	> .analysis-equal-grid
+	> .analysis-section.asam-card
+	[class~='asam-table__el-table']
+	.cell {
+	padding-inline: 12px;
+	line-height: 23px;
+}
+
+/* 延续官网分析工作区内容卡片的边框和圆角。 */
+body[data-preview-example='analysis-workspace']
+	[data-preview-surface]
+	.analysis-page
+	> :is(.analysis-main-grid, .analysis-equal-grid)
+	> .analysis-section.asam-card {
+	border: 1px solid var(--asam-border-color-light);
+	border-radius: 4px;
+}
+
+/* 延续官网监控工作区两张图表卡的边框和圆角。 */
+body[data-preview-example='monitor-workspace']
+	[data-preview-surface]
+	.business-monitor
+	> :is(.monitor-main-grid, .monitor-equal-grid)
+	> .monitor-section.asam-card:has(.viz-chart) {
+	border: 1px solid var(--asam-border-color-light);
+	border-radius: 4px;
+}
+
+/* 恢复官网登录工作台大号账号和密码字段的发布间距。 */
+body[data-preview-example='login-workspace']
+	[data-preview-surface]
+	.login-workspace-panel
+	[class~='asam-form-item--large']:has(input:is([name='username'], [name='password'])) {
+	--asam-native-form-item-margin-bottom: 22px;
+}
+
+body[data-preview-example='login-workspace']
+	[data-preview-surface]
+	.login-workspace-panel
+	[class~='asam-form-item--large']
+	[class~='asam-input__wrapper']:has(> input:is([name='username'], [name='password'])) {
+	padding-inline: 15px;
+}
+
+/* 延续官网监控工作区目标进度和热门任务卡的边框和圆角。 */
+body[data-preview-example='monitor-workspace']
+	[data-preview-surface]
+	.business-monitor
+	> :is(.monitor-main-grid, .monitor-equal-grid)
+	> .monitor-section.asam-card:is(.monitor-goal, :has([class~='asam-table__el-table'])) {
+	border: 1px solid var(--asam-border-color-light);
+	border-radius: 4px;
 }
 
 /* 资产目录示例的外层 main 自身也有宽度上限。 */
@@ -205,6 +347,53 @@ body[data-preview-example='crud']
 	width: calc(100% - 48px);
 }
 
+/* 保持两种官网表单的文本控件随宽屏字段容器伸展。 */
+body[data-direct-template][data-preview-example='forms']
+	#preview-canvas[data-preview-full-width]
+	[data-preview-surface]
+	.forms-page:is([data-page='P06'], [data-page='P07'])
+	.forms-field
+	> .asam-field
+	> .asam-input-control {
+	--asam-layout-control-width: 100%;
+}
+
+#template-settings .card-geometry-controls .asam-input-number {
+	width: 100%;
+	min-width: 0;
+}
+
+/* 还原官网表单中数量和预算控件的四档宽度。 */
+body[data-direct-template][data-preview-example='forms']
+	#preview-canvas
+	[data-preview-surface]
+	.forms-page:is([data-page='P06'], [data-page='P07'])
+	.forms-field:is([data-field='quantity'], [data-field='budget'])
+	> .asam-field
+	.asam-input-number:is([data-asam-size='default'], [data-asam-size='big']) {
+	--asam-layout-control-width: 150px;
+}
+
+body[data-direct-template][data-preview-example='forms']
+	#preview-canvas
+	[data-preview-surface]
+	.forms-page:is([data-page='P06'], [data-page='P07'])
+	.forms-field:is([data-field='quantity'], [data-field='budget'])
+	> .asam-field
+	.asam-input-number[data-asam-size='large'] {
+	--asam-layout-control-width: 180px;
+}
+
+body[data-direct-template][data-preview-example='forms']
+	#preview-canvas
+	[data-preview-surface]
+	.forms-page:is([data-page='P06'], [data-page='P07'])
+	.forms-field:is([data-field='quantity'], [data-field='budget'])
+	> .asam-field
+	.asam-input-number[data-asam-size='small'] {
+	--asam-layout-control-width: 120px;
+}
+
 #preview-canvas[data-preview-full-width]
 	[data-preview-surface]
 	.asam-editor-page[data-kind='richtext']
@@ -238,7 +427,8 @@ body[data-preview-example='crud']
 	max-height: 100dvh;
 	color: var(--preview-text);
 }
-#template-settings .el-drawer__header {
+
+#template-settings :is([class~='el-drawer__header'], [class~='asam-drawer__header']) {
 	margin: 0;
 	padding: 20px 20px 0;
 }
@@ -249,31 +439,37 @@ body[data-preview-example='crud']
 	font-size: 16px;
 	line-height: 1.5;
 }
-#template-settings .el-drawer__body {
+
+#template-settings :is([class~='el-drawer__body'], [class~='asam-drawer__body']) {
 	overflow: auto;
 	padding: 48px 20px 24px;
 }
-.preview-template-settings:not(:has(.preview-control-group)) {
-	display: none;
-}
+
 .preview-setting-field {
 	display: grid;
 	gap: 8px;
 	margin: 0 0 16px;
 	min-width: 0;
 }
+
 .preview-setting-help {
 	margin: 0 0 20px;
 	color: var(--preview-text);
 	font-size: 12px;
 	line-height: 1.7;
 }
+
 .preview-template-settings,
 .preview-locale-settings {
 	margin-top: 20px;
 	padding-top: 20px;
 	border-top: 1px solid var(--preview-border);
 }
+
+.preview-template-settings:not(:has(.preview-control-group)) {
+	display: none;
+}
+
 #template-settings
 	:is(
 		.preview-control-group,
@@ -290,6 +486,7 @@ body[data-preview-example='crud']
 	margin: 0;
 	padding: 0;
 }
+
 #preview-settings-extra .preview-control-group + .preview-control-group {
 	margin-top: 12px;
 }
@@ -309,10 +506,6 @@ body[data-preview-example='crud']
 	max-width: none;
 	margin: 0;
 	padding: 0;
-}
-
-#template-settings .preview-control-group > details > summary {
-	margin-bottom: 4px;
 }
 
 #template-settings
@@ -349,7 +542,10 @@ body[data-preview-example='crud']
 	min-width: 0;
 }
 
-#template-settings .preview-control-group label:has(.asam-select),
+#template-settings .preview-control-group > details > summary {
+	margin-bottom: 4px;
+}
+
 #template-settings .card-geometry-controls label,
 #template-settings .preview-choice-field {
 	box-sizing: border-box;
@@ -381,7 +577,12 @@ body[data-preview-example='crud']
 
 #template-settings
 	:is(.asam-checkbox-item, .asam-radio-item).is-bordered
-	:is(.el-checkbox__label, .el-radio__label) {
+	:is(
+		[class~='el-checkbox__label'],
+		[class~='asam-checkbox__label'],
+		[class~='el-radio__label'],
+		[class~='asam-radio__label']
+	) {
 	min-width: 0;
 	white-space: normal;
 	overflow-wrap: anywhere;
@@ -394,21 +595,27 @@ body[data-preview-example='crud']
 	min-width: 0;
 }
 
-#template-settings .card-geometry-controls .asam-input-number {
-	width: 100%;
-	min-width: 0;
-}
-
-#template-settings label:has(> :is(.el-checkbox, .el-radio)) {
+#template-settings label:has(> :is(.el-checkbox, .asam-checkbox, .el-radio, .asam-radio)) {
 	display: flex;
 	align-items: center;
 	gap: var(--asam-space-sm, 8px);
 }
 
-#template-settings label > :is(.el-checkbox, .el-radio) {
+#template-settings .preview-control-group label:has(.asam-select) {
+	box-sizing: border-box;
+	display: grid;
+	gap: 8px;
+	width: 100%;
+	max-width: none;
+	margin: 0;
+	padding: 0;
+}
+
+#template-settings label > :is(.el-checkbox, .asam-checkbox, .el-radio, .asam-radio) {
 	flex: 0 0 auto;
 	width: auto;
 }
+
 #template-settings
 	.preview-control-group
 	:is(label:has(> [data-preview-theme-control]), [data-preview-theme-control]) {
@@ -417,20 +624,30 @@ body[data-preview-example='crud']
 
 #template-settings .preview-control-group button.asam-button {
 	--el-button-bg-color: var(--asam-color-surface);
+	--asam-button-bg-color: var(--asam-color-surface);
 	--el-button-text-color: var(--asam-color-text-primary);
+	--asam-button-text-color: var(--asam-color-text-primary);
 	--el-button-border-color: var(--asam-color-border);
+	--asam-button-border-color: var(--asam-color-border);
 	--el-button-hover-bg-color: var(--asam-semantic-primary-soft-hover);
+	--asam-button-hover-bg-color: var(--asam-semantic-primary-soft-hover);
 	--el-button-hover-text-color: var(--asam-semantic-primary-foreground-hover);
+	--asam-button-hover-text-color: var(--asam-semantic-primary-foreground-hover);
 	--el-button-hover-border-color: var(--asam-semantic-primary-outline);
+	--asam-button-hover-border-color: var(--asam-semantic-primary-outline);
 	--el-button-active-bg-color: var(--asam-semantic-primary-soft-active);
+	--asam-button-active-bg-color: var(--asam-semantic-primary-soft-active);
 	--el-button-active-text-color: var(--asam-semantic-primary-foreground-active);
+	--asam-button-active-text-color: var(--asam-semantic-primary-foreground-active);
 	--el-button-active-border-color: var(--asam-semantic-primary-outline);
+	--asam-button-active-border-color: var(--asam-semantic-primary-outline);
 
 	height: auto;
 	min-height: var(--asam-control-height, 32px);
 	margin-inline: 0;
 	white-space: normal;
 }
+
 #template-settings
 	.preview-control-group
 	button.asam-button:is(
@@ -445,20 +662,30 @@ body[data-preview-example='crud']
 		.router-link-active
 	) {
 	--el-button-bg-color: var(--asam-semantic-primary-solid);
+	--asam-button-bg-color: var(--asam-semantic-primary-solid);
 	--el-button-text-color: var(--asam-semantic-primary-on-solid);
+	--asam-button-text-color: var(--asam-semantic-primary-on-solid);
 	--el-button-border-color: var(--asam-semantic-primary-solid);
+	--asam-button-border-color: var(--asam-semantic-primary-solid);
 	--el-button-hover-bg-color: var(--asam-semantic-primary-solid-hover);
+	--asam-button-hover-bg-color: var(--asam-semantic-primary-solid-hover);
 	--el-button-hover-text-color: var(--asam-semantic-primary-on-solid);
+	--asam-button-hover-text-color: var(--asam-semantic-primary-on-solid);
 	--el-button-hover-border-color: var(--asam-semantic-primary-solid-hover);
+	--asam-button-hover-border-color: var(--asam-semantic-primary-solid-hover);
 	--el-button-active-bg-color: var(--asam-semantic-primary-solid-active);
+	--asam-button-active-bg-color: var(--asam-semantic-primary-solid-active);
 	--el-button-active-text-color: var(--asam-semantic-primary-on-solid);
+	--asam-button-active-text-color: var(--asam-semantic-primary-on-solid);
 	--el-button-active-border-color: var(--asam-semantic-primary-solid-active);
+	--asam-button-active-border-color: var(--asam-semantic-primary-solid-active);
 }
 
 body[data-preview-example='results'] #template-settings .demo-toolbar > details {
 	width: 100%;
 	min-width: 0;
 }
+
 body[data-preview-example='results'] #template-settings .demo-options {
 	position: static;
 	box-sizing: border-box;
@@ -466,6 +693,45 @@ body[data-preview-example='results'] #template-settings .demo-options {
 	max-height: none;
 	box-shadow: none;
 }
+
+/* 延续档案和资产目录在官网桌面预览中的卡片边框与圆角。 */
+@media (width >= 768px) {
+	body:is([data-preview-example='basic-profile'], [data-preview-example='advanced-profile'])
+		[data-preview-surface]
+		.basic-profile-page
+		:is(.profile-object, [data-profile-section='fields']).asam-card,
+	body[data-preview-example='crud']
+		[data-preview-surface]
+		.asam-crud
+		:is(.asam-crud-query, .asam-crud-content).asam-card {
+		border: 1px solid var(--asam-border-color-light);
+		border-radius: 4px;
+	}
+
+	/* 明细表的第三列表头是 Quantity，保留英文发布版的换行。 */
+	html:lang(en)
+		body:is([data-preview-example='basic-profile'], [data-preview-example='advanced-profile'])
+		[data-preview-surface]
+		.basic-profile-page
+		[data-profile-section='lines']
+		[class~='asam-table__el-table']
+		thead
+		> tr
+		> th:nth-child(3)
+		> .cell {
+		padding-inline: 12px;
+	}
+
+	/* 延续 Social 桌面预览中查询卡的发布圆角。 */
+	body[data-preview-example='social']
+		[data-preview-surface]
+		.social-page
+		.social-feed
+		.social-query.asam-pro-search-card-compact.asam-card {
+		border-radius: 4px;
+	}
+}
+
 .preview-feedback {
 	position: fixed;
 	z-index: 120;
@@ -476,19 +742,52 @@ body[data-preview-example='results'] #template-settings .demo-options {
 	background: var(--preview-panel);
 	font-size: 12px;
 }
+
 body[data-preview-ready='true'] .preview-feedback {
 	display: none;
 }
+
 [hidden] {
 	display: none !important;
 }
+
 @media (width < 600px) {
 	.template-toolbar {
 		padding: 8px 12px;
 		gap: 8px;
 	}
+
 	.template-toolbar strong {
 		width: 100%;
 		order: -1;
 	}
+}
+
+body[data-preview-example^='collaboration-portal-'] > .template-stage,
+body[data-preview-example^='collaboration-portal-'] #preview-canvas {
+	width: 100%;
+	max-width: none;
+	padding: 0;
+}
+
+body[data-direct-template][data-preview-example^='collaboration-portal-']:not(
+		[data-embedded-portal]
+	) {
+	height: 100dvh;
+}
+
+body[data-embedded-portal] > :is(.template-toolbar, [data-preview-global-settings]) {
+	display: none;
+}
+
+body[data-embedded-portal] {
+	grid-template-rows: minmax(0, 1fr);
+}
+
+body[data-preview-example^='collaboration-portal-'] [data-preview-surface]:has(> .portal) {
+	overflow: hidden;
+}
+
+body[data-embedded-portal][data-preview-ready] > .preview-feedback {
+	display: none;
 }

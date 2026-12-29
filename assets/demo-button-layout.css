@@ -37,7 +37,7 @@
 		.viewer-demo-panel,
 		.viewer-demo-toolbar
 	):not(:where([data-demo-native-spacing]))
-	> .el-button
-	+ .el-button {
+	> :is(.el-button, .asam-button)
+	+ :is(.el-button, .asam-button) {
 	margin-inline: 0;
 }
