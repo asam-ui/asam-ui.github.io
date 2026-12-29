@@ -3,14 +3,26 @@
 	"packages": [
 		{
 			"name": "@asam-ui/ui",
-			"version": "2.0.1"
+			"version": "3.0.0"
 		},
 		{
 			"name": "@asam-ui/pro",
-			"version": "2.0.1"
+			"version": "3.0.0"
 		}
 	],
 	"examples": [
+		{
+			"id": "collaboration-portal-brief"
+		},
+		{
+			"id": "collaboration-portal-dispatch"
+		},
+		{
+			"id": "collaboration-portal-desktop"
+		},
+		{
+			"id": "collaboration-portal-reference"
+		},
 		{
 			"id": "monitor-workspace"
 		},

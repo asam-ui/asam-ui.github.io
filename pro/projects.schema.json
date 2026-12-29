@@ -3,6 +3,7 @@
 	"id": "projects",
 	"productRoute": "/list/search/projects",
 	"components": [
+		"AsamSearchForm",
 		"AsamCard",
 		"AsamInput",
 		"AsamCheckTag",

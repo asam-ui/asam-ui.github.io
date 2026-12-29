@@ -1,5 +1,29 @@
 [
 	{
+		"example": "collaboration-portal-brief",
+		"title": "今日简报",
+		"titleEn": "Daily Brief",
+		"documentation": "/pro/collaboration-portal-brief.html"
+	},
+	{
+		"example": "collaboration-portal-dispatch",
+		"title": "生产协同工作台",
+		"titleEn": "Production Collaboration",
+		"documentation": "/pro/collaboration-portal-dispatch.html"
+	},
+	{
+		"example": "collaboration-portal-desktop",
+		"title": "应用桌面",
+		"titleEn": "Application Desktop",
+		"documentation": "/pro/collaboration-portal-desktop.html"
+	},
+	{
+		"example": "collaboration-portal-reference",
+		"title": "协同工作台",
+		"titleEn": "Collaboration Workspace",
+		"documentation": "/pro/collaboration-portal-reference.html"
+	},
+	{
 		"example": "monitor-workspace",
 		"title": "监控页",
 		"documentation": "/pro/monitor-workspace.html"

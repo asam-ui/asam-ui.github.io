@@ -1,5 +1,81 @@
 [
 	{
+		"title": "今日简报",
+		"titleEn": "Daily Brief",
+		"category": "工作空间",
+		"description": "集中阅读今日要事、截止时间和负责人，从简报直达待办。",
+		"documentation": "/pro/collaboration-portal-brief.html",
+		"preview": "/pro/collaboration-portal-brief-preview.html?example=collaboration-portal-brief",
+		"image": "/assets/template-previews/collaboration-portal-brief.png",
+		"devices": [
+			"desktop",
+			"tablet",
+			"mobile"
+		],
+		"standalone": true,
+		"id": "collaboration-portal-brief",
+		"example": "collaboration-portal-brief",
+		"family": null,
+		"limitations": []
+	},
+	{
+		"title": "生产协同工作台",
+		"titleEn": "Production Collaboration",
+		"category": "工作空间",
+		"description": "查看生产任务和待阅提醒，按业务分类直接打开所需系统。",
+		"documentation": "/pro/collaboration-portal-dispatch.html",
+		"preview": "/pro/collaboration-portal-dispatch-preview.html?example=collaboration-portal-dispatch",
+		"image": "/assets/template-previews/collaboration-portal-dispatch.png",
+		"devices": [
+			"desktop",
+			"tablet",
+			"mobile"
+		],
+		"standalone": true,
+		"id": "collaboration-portal-dispatch",
+		"example": "collaboration-portal-dispatch",
+		"family": null,
+		"limitations": []
+	},
+	{
+		"title": "应用桌面",
+		"titleEn": "Application Desktop",
+		"category": "工作空间",
+		"description": "按组浏览常用应用，在多个系统之间切换并管理收藏。",
+		"documentation": "/pro/collaboration-portal-desktop.html",
+		"preview": "/pro/collaboration-portal-desktop-preview.html?example=collaboration-portal-desktop",
+		"image": "/assets/template-previews/collaboration-portal-desktop.png",
+		"devices": [
+			"desktop",
+			"tablet",
+			"mobile"
+		],
+		"standalone": true,
+		"id": "collaboration-portal-desktop",
+		"example": "collaboration-portal-desktop",
+		"family": null,
+		"limitations": []
+	},
+	{
+		"title": "协同工作台",
+		"titleEn": "Collaboration Workspace",
+		"category": "工作空间",
+		"description": "从浅蓝工作台浏览提醒、消息和快捷入口，使用浮动 Dock 切换五个页面。",
+		"documentation": "/pro/collaboration-portal-reference.html",
+		"preview": "/pro/collaboration-portal-reference-preview.html?example=collaboration-portal-reference",
+		"image": "/assets/template-previews/collaboration-portal-reference.png",
+		"devices": [
+			"desktop",
+			"tablet",
+			"mobile"
+		],
+		"standalone": true,
+		"id": "collaboration-portal-reference",
+		"example": "collaboration-portal-reference",
+		"family": null,
+		"limitations": []
+	},
+	{
 		"id": "monitor-workspace",
 		"example": "monitor-workspace",
 		"family": null,
@@ -572,7 +648,7 @@
 		"family": null,
 		"title": "成功结果",
 		"category": "账户与结果",
-		"description": "四字段同源回执、三步进展、查看申请与打印预览",
+		"description": "同源回执（四个基础字段及可选提交时间）、三步进展、查看申请与打印预览",
 		"documentation": "/pro/success-result.html",
 		"preview": "/pro/success-result-preview.html?example=success-result",
 		"image": "/assets/template-previews/success-result.png",

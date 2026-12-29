@@ -1,8 +1,10 @@
-# ASAM UI 1.x 与 2.0 接入
+# ASAM UI 版本配对与接入
 
 先运行 `inspect-project.mjs` 读取目标应用的实际安装版本。UI 1.x 工程继续使用其版本的类型和组件文档，按目标应用的升级范围评估差异。
 
-已发布的 `@asam-ui/pro@2.0.0` 要求精确的 `@asam-ui/ui@2.0.0` peer。使用相同的 Vue 实例，按 Element Plus → UI → Pro 顺序导入各自样式。图标按需使用独立的 `@asam-ui/icons-vue@1.0.0`。
+`@asam-ui/pro@3.0.0`、`@asam-ui/ui-yudao@3.0.0` 与 `@asam-ui/platform-provider@3.0.0` 均要求精确的 `@asam-ui/ui@3.0.0` peer。2.0.0 与 2.0.1 的 Pro 也各自要求同版本 UI。使用相同的 Vue 实例，按 Element Plus → UI → Pro 顺序导入各自样式。图标按需使用独立的 `@asam-ui/icons-vue@1.0.1`。
+
+查询 3.0.0 时，对支持版本参数的 MCP 工具显式传入 `"version": "3.0.0"`，核对返回的版本和来源。独立 MCP 的默认资料可能属于旧版本。专家包内的 MCP 只使用同包资料，工程与资料不匹配时先取得对应版本的资料，不能用其他版本推断 API。
 
 ## Button 迁移
 
