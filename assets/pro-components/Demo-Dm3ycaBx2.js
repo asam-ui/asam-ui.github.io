@@ -1,0 +1,1 @@
+import{Ir as e,Un as t,dr as n,qn as r}from"./i18n-CJTJI6vg-Cev93UWy.js";import{t as i}from"./AsamAdminLayout-DMsByuNN-Cw2WY0p2.js";var a={class:`pro-example-stack`},o=Object.assign({name:`AsamPageContainerStatusExample`},{__name:`Demo`,setup(o){return(o,s)=>(n(),t(`div`,a,[r(e(i),{title:`项目列表`,status:`empty`,"status-text":`尚未创建项目`})]))}});export{o as default};

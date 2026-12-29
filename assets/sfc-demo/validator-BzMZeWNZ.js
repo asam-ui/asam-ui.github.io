@@ -1,0 +1,1 @@
+import{Nr as e}from"./sfc-demo.js";var t=t=>[``,...e].includes(t);export{t};

@@ -1,0 +1,1 @@
+import"./vue.esm-bundler-5NdF0u5k.js";import{t as e}from"./fixed-size-list-C7trhGva.js";import{i as t}from"./sfc-demo.js";var n=Object.assign(t(e),{install(e){e.component(`AsamFixedSizeList`,n)}});export{n as t};

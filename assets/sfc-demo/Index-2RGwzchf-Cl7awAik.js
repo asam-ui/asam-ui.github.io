@@ -1,0 +1,1 @@
+import"./vue.esm-bundler-5NdF0u5k.js";import{n as e}from"./Index-DyUAF3WM2-Gqf0kYoj.js";import{i as t}from"./sfc-demo.js";var n=Object.assign(t(e),{install(e){e.component(`AsamSkeletonItem`,n)}});export{n as t};

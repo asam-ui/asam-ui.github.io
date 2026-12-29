@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"sourceSha": "b3e4a5e99ac35eff00ca365312a0eb12844e1e0a",
+	"sourceSha": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
 	"entry": "Demo.vue",
 	"files": [
 		{
 			"name": "Demo.vue",
 			"sourcePath": "apps/website/examples/AsamSkeleton/cap-basic-usage/ts/Demo.vue",
-			"sha256": "b04a824a9ba65847824c4b4c30c18b9463362908d59b47d25567594c9e4c8551",
-			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-637846642a0cf9a509e242abdb678c45dbce942a75f0fd595a6dd7a2cdeab199.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/637846642a0cf9a509e242abdb678c45dbce942a75f0fd595a6dd7a2cdeab199.txt\n-->\n<template>\n\t<AsamSkeleton />\n\t<br />\n\t<AsamSkeleton :style=\"{ '--el-skeleton-circle-size': '100px' }\">\n\t\t<template #template>\n\t\t\t<AsamSkeletonItem variant=\"circle\" />\n\t\t</template>\n\t</AsamSkeleton>\n</template>\n\n<script lang=\"ts\" setup>\ndefineOptions({ name: 'AsamSkeletonCapBasicUsageDemo' });\nimport { AsamSkeleton, AsamSkeletonItem } from '@asam-ui/ui';\n</script>\n",
-			"originalSourceSha256": "22879ad5b6798cef7d38ee4f8a62c7e24f4ccd7570c19050239f510125d14530",
+			"sha256": "e23376d76c7671d7beb95a01dae0f81621a985135832fd81643c87013f2d0dc3",
+			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-637846642a0cf9a509e242abdb678c45dbce942a75f0fd595a6dd7a2cdeab199.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/637846642a0cf9a509e242abdb678c45dbce942a75f0fd595a6dd7a2cdeab199.txt\n-->\n<template>\n\t<AsamSkeleton />\n\t<br />\n\t<AsamSkeleton :style=\"{ '--asam-skeleton-circle-size': '100px' }\">\n\t\t<template #template>\n\t\t\t<AsamSkeletonItem variant=\"circle\" />\n\t\t</template>\n\t</AsamSkeleton>\n</template>\n\n<script lang=\"ts\" setup>\ndefineOptions({ name: 'AsamSkeletonCapBasicUsageDemo' });\nimport { AsamSkeleton, AsamSkeletonItem } from '@asam-ui/ui';\n</script>\n",
+			"originalSourceSha256": "e7e43fb7ffd9fa075bca97d83263b951fd773e7a9c91617a3a4d6efd8b42db84",
 			"notice": {
 				"id": "637846642a0cf9a509e242abdb678c45dbce942a75f0fd595a6dd7a2cdeab199",
 				"url": "/licenses/source-notices/637846642a0cf9a509e242abdb678c45dbce942a75f0fd595a6dd7a2cdeab199.txt",

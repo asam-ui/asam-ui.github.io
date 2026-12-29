@@ -1869,6 +1869,120 @@
 			"category": "components"
 		},
 		{
+			"name": "AsamProDateRangeCell",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamProDateRangeGranularity",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamProDateRangeInput",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamProDateRangePicker",
+			"from": "@asam-ui/pro/components",
+			"kind": "component",
+			"category": "components"
+		},
+		{
+			"name": "AsamProDateRangePickerEmits",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamProDateRangePickerProps",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamProDateRangePickerSlots",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamProDateRangeShortcut",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamProDateRangeValue",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamProDateRangeWeekRule",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamProDateTimeEndpoint",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamProDateTimeInput",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamProDateTimeRangeInput",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamProDateTimeRangePicker",
+			"from": "@asam-ui/pro/components",
+			"kind": "component",
+			"category": "components"
+		},
+		{
+			"name": "AsamProDateTimeRangePickerEmits",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamProDateTimeRangePickerProps",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamProDateTimeRangePickerSlots",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamProDateTimeRangeValue",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamProDateTimeShortcut",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
 			"name": "AsamProList",
 			"from": "@asam-ui/pro/components",
 			"kind": "component",
@@ -2977,6 +3091,60 @@
 		},
 		{
 			"name": "AsamTransferWriteResult",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamTreeTransfer",
+			"from": "@asam-ui/pro/components",
+			"kind": "component",
+			"category": "components"
+		},
+		{
+			"name": "AsamTreeTransferEmits",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamTreeTransferExpose",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamTreeTransferKey",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamTreeTransferNode",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamTreeTransferProps",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamTreeTransferSide",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamTreeTransferSlots",
+			"from": "@asam-ui/pro/components",
+			"kind": "type",
+			"category": "components"
+		},
+		{
+			"name": "AsamTreeTransferTreeProps",
 			"from": "@asam-ui/pro/components",
 			"kind": "type",
 			"category": "components"

@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"sourceSha": "b3e4a5e99ac35eff00ca365312a0eb12844e1e0a",
+	"sourceSha": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
 	"entry": "Demo.vue",
 	"files": [
 		{
 			"name": "Demo.vue",
 			"sourcePath": "apps/website/examples/AsamPageHeader/cap-main-content/js/Demo.vue",
-			"sha256": "11b72505a22c56476489d97081f7dc21e1fc94e446985e2bac99797cac31ffdc",
-			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-fef9b66edd231df25dd2f709f634243fc300f3ce9b368fde0ebe9f003ef796ac.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/fef9b66edd231df25dd2f709f634243fc300f3ce9b368fde0ebe9f003ef796ac.txt\n-->\n<template>\n\t<AsamPageHeader>\n\t\t<template #content>\n\t\t\t<span class=\"text-large font-600 mr-3\">标题</span>\n\t\t</template>\n\n\t\t<div class=\"mt-4 text-sm font-bold\">通过 default 插槽添加内容，可按实际需要扩展。</div>\n\t</AsamPageHeader>\n</template>\n\n<script setup>\ndefineOptions({ name: 'AsamPageHeaderCapMainContentDemo' });\nimport { AsamPageHeader } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n/* Local styles keep this sample runnable without a website utility-CSS preset. */\n.text-large {\n\tfont-size: var(--el-font-size-large);\n}\n\n.font-600 {\n\tfont-weight: 600;\n}\n\n.mr-3 {\n\tmargin-right: 0.75rem;\n}\n\n.mt-4 {\n\tmargin-top: 1rem;\n}\n\n.text-sm {\n\tfont-size: var(--el-font-size-small);\n}\n\n.font-bold {\n\tfont-weight: 700;\n}\n</style>\n",
-			"originalSourceSha256": "cf6b9eaacd5c37c6b6c7ec2d75957f55c16623616d9690ff1cff918d8846d5d6",
+			"sha256": "bd9392b841bfc0632a204bcb7a30ff2e70bc8e1da29005de95ee2845e6eb8db0",
+			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-fef9b66edd231df25dd2f709f634243fc300f3ce9b368fde0ebe9f003ef796ac.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/fef9b66edd231df25dd2f709f634243fc300f3ce9b368fde0ebe9f003ef796ac.txt\n-->\n<template>\n\t<AsamPageHeader>\n\t\t<template #content>\n\t\t\t<span class=\"text-large font-600 mr-3\">标题</span>\n\t\t</template>\n\n\t\t<div class=\"mt-4 text-sm font-bold\">通过 default 插槽添加内容，可按实际需要扩展。</div>\n\t</AsamPageHeader>\n</template>\n\n<script setup>\ndefineOptions({ name: 'AsamPageHeaderCapMainContentDemo' });\nimport { AsamPageHeader } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n/* Local styles keep this sample runnable without a website utility-CSS preset. */\n.text-large {\n\tfont-size: var(--asam-font-size-large);\n}\n\n.font-600 {\n\tfont-weight: 600;\n}\n\n.mr-3 {\n\tmargin-right: 0.75rem;\n}\n\n.mt-4 {\n\tmargin-top: 1rem;\n}\n\n.text-sm {\n\tfont-size: var(--asam-font-size-small);\n}\n\n.font-bold {\n\tfont-weight: 700;\n}\n</style>\n",
+			"originalSourceSha256": "463543a5577324f4be36d9e2e10a4801c951adb5fe93cf80355ac95e0664e79f",
 			"notice": {
 				"id": "fef9b66edd231df25dd2f709f634243fc300f3ce9b368fde0ebe9f003ef796ac",
 				"url": "/licenses/source-notices/fef9b66edd231df25dd2f709f634243fc300f3ce9b368fde0ebe9f003ef796ac.txt",

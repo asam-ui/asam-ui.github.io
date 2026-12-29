@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"sourceSha": "b3e4a5e99ac35eff00ca365312a0eb12844e1e0a",
+	"sourceSha": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
 	"entry": "Demo.vue",
 	"files": [
 		{
 			"name": "Demo.vue",
 			"sourcePath": "apps/website/examples/AsamDatePickerPanel/official-date-picker-panel-disabled/ts/Demo.vue",
-			"sha256": "094e8d9fa8b1499f749aa33bf4bc855d6aabe070988df10edbf85fc505ffbb6a",
-			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-71f75b376e0a5203836a73bed5dd357b219d0830a0524e31c4307cf1f3a1b980.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/71f75b376e0a5203836a73bed5dd357b219d0830a0524e31c4307cf1f3a1b980.txt\n-->\n<template>\n\t<div class=\"flex flex-col items-center demo-layout-1\">\n\t\t<AsamSwitch\n\t\t\t:model-value=\"disabled\"\n\t\t\tactive-text=\"Disabled\"\n\t\t\tinactive-text=\"已启用\"\n\t\t\t@update:model-value=\"disabled = $event === true\"\n\t\t/>\n\t\t<AsamDatePickerPanel v-model=\"value\" :disabled=\"disabled\" />\n\t</div>\n</template>\n\n<script lang=\"ts\" setup>\nimport type { AsamDatePickerPanelValue } from '@asam-ui/ui';\nimport { AsamSwitch, AsamDatePickerPanel } from '@asam-ui/ui';\ndefineOptions({ name: 'AsamDatePickerPanelofficialdatepickerpaneldisabledExample' });\n\nimport { ref } from 'vue';\n\nconst value = ref<AsamDatePickerPanelValue>();\nconst disabled = ref(true);\n</script>\n\n<style scoped>\n/* Keep layout utilities local so the downloaded SFC needs no CSS preset. */\n.flex {\n\tdisplay: flex;\n}\n.items-center {\n\talign-items: center;\n}\n.flex-col {\n\tflex-direction: column;\n}\n</style>\n\n<style scoped>\n.demo-layout-1 {\n\tgap: var(--asam-space-md);\n}\n</style>\n",
-			"originalSourceSha256": "ed0e015d31443eb340a4c3999410c702973660fc7a701c142acac6fc2844bc07",
+			"sha256": "bcd8da27c35eccd323e80723433eb8896f304865e8693dcd8b3730d0353a57bd",
+			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-71f75b376e0a5203836a73bed5dd357b219d0830a0524e31c4307cf1f3a1b980.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/71f75b376e0a5203836a73bed5dd357b219d0830a0524e31c4307cf1f3a1b980.txt\n-->\n<template>\n\t<div class=\"flex flex-col items-center demo-layout-1\">\n\t\t<AsamSwitch\n\t\t\t:model-value=\"disabled\"\n\t\t\tactive-text=\"Disabled\"\n\t\t\tinactive-text=\"已启用\"\n\t\t\t@update:model-value=\"disabled = $event === true\"\n\t\t/>\n\t\t<AsamDatePickerPanel v-model=\"value\" :disabled=\"disabled\" />\n\t</div>\n</template>\n\n<script lang=\"ts\" setup>\nimport type { AsamDatePickerPanelValue } from '@asam-ui/ui';\nimport { AsamSwitch, AsamDatePickerPanel } from '@asam-ui/ui';\ndefineOptions({ name: 'AsamDatePickerPanelofficialdatepickerpaneldisabledExample' });\n\nimport { ref } from 'vue';\n\nconst value = ref<AsamDatePickerPanelValue>();\nconst disabled = ref(true);\n</script>\n\n<style scoped>\n/* Keep layout utilities local so the downloaded SFC needs no CSS preset. */\n.flex {\n\tdisplay: flex;\n}\n\n.items-center {\n\talign-items: center;\n}\n\n.flex-col {\n\tflex-direction: column;\n}\n</style>\n\n<style scoped>\n.demo-layout-1 {\n\tgap: var(--asam-space-md);\n}\n</style>\n",
+			"originalSourceSha256": "89323990733b68d837f2b31b168e91b6d9b5f8556a7d338ca79e6567579dcdf2",
 			"notice": {
 				"id": "71f75b376e0a5203836a73bed5dd357b219d0830a0524e31c4307cf1f3a1b980",
 				"url": "/licenses/source-notices/71f75b376e0a5203836a73bed5dd357b219d0830a0524e31c4307cf1f3a1b980.txt",

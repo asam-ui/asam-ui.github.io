@@ -38,17 +38,20 @@ onScopeDispose(scope.dispose);
 .long-copy {
 	max-width: 22rem;
 }
+
 .long-copy :deep(button) {
 	max-width: 100%;
 	height: auto;
 	min-height: 2.5rem;
 	white-space: normal;
 }
-.long-copy :deep(.el-button span) {
+
+.long-copy :deep(.asam-button span) {
 	white-space: normal;
 	overflow-wrap: anywhere;
 }
-.long-copy :deep(.el-pagination) {
+
+.long-copy :deep(.asam-pagination) {
 	flex-wrap: wrap;
 }
 </style>

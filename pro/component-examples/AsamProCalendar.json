@@ -12,7 +12,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamProCalendar v-model=\"date\" label=\"工作日历\" />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamProCalendar } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nconst date = ref(new Date());\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamProCalendar v-model=\"date\" label=\"工作日历\" />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamProCalendar } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\ndefineOptions({ name: 'AsamProCalendarBasicExample' });\nconst date = ref(new Date());\n</script>\n"
 						}
 					]
 				},
@@ -22,7 +22,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamProCalendar v-model=\"date\" label=\"工作日历\" />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamProCalendar } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nconst date = ref(new Date());\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamProCalendar v-model=\"date\" label=\"工作日历\" />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamProCalendar } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\ndefineOptions({ name: 'AsamProCalendarBasicExample' });\nconst date = ref(new Date());\n</script>\n"
 						}
 					]
 				}
@@ -38,7 +38,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamProCalendar :model-value=\"new Date()\" label=\"排期日历\" readonly />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamProCalendar } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamProCalendar :model-value=\"new Date()\" label=\"排期日历\" readonly />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamProCalendar } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamProCalendarReadonlyExample' });\n</script>\n"
 						}
 					]
 				},
@@ -48,7 +48,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamProCalendar :model-value=\"new Date()\" label=\"排期日历\" readonly />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamProCalendar } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamProCalendar :model-value=\"new Date()\" label=\"排期日历\" readonly />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamProCalendar } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamProCalendarReadonlyExample' });\n</script>\n"
 						}
 					]
 				}

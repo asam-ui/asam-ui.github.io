@@ -6,8 +6,8 @@
 	},
 	"package": {
 		"name": "@asam-ui/pro",
-		"version": "2.0.1",
-		"entrySHA256": "426cb8013a2659d1752a11f195b1f8d10598056c2c8ad2f7359f9053d3567c5b"
+		"version": "3.0.0",
+		"entrySHA256": "203a71519db5992f3f6a55779539e9366efc304f12c44cba1d16b2f4ff98197f"
 	},
 	"types": [
 		{
@@ -6054,6 +6054,312 @@
 			"route": "/type-dictionary.html#type-pro-AsamProCountdownSlots"
 		},
 		{
+			"name": "AsamProDateRangeCell",
+			"kind": "interface",
+			"definition": "export interface AsamProDateRangeCell {\n    /** 业务日历上的 ISO 日期标签。周面板中为格子日期，选中、预览、禁用仍按整周计算。 */\n    date: string;\n    label: string;\n    selected: boolean;\n    preview: boolean;\n    disabled: boolean;\n}",
+			"description": "",
+			"definitionSHA256": "3c5960b22bfc247089fb979e08f5ce4092abdb7ec467a477530fbd1fcba0ed9d",
+			"references": [],
+			"components": [
+				{
+					"name": "AsamProDateRangePicker",
+					"title": "Pro 日期范围",
+					"route": "/pro/component-AsamProDateRangePicker.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamProDateRangeCell"
+		},
+		{
+			"name": "AsamProDateRangeGranularity",
+			"kind": "type",
+			"definition": "export type AsamProDateRangeGranularity = 'year' | 'quarter' | 'month' | 'week' | 'date';",
+			"description": "",
+			"definitionSHA256": "b71031d3430230b47c528282b34f2ba51a9618e3981b92965824ae20d782bf06",
+			"references": [],
+			"components": [
+				{
+					"name": "AsamProDateRangePicker",
+					"title": "Pro 日期范围",
+					"route": "/pro/component-AsamProDateRangePicker.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamProDateRangeGranularity"
+		},
+		{
+			"name": "AsamProDateRangeInput",
+			"kind": "type",
+			"definition": "export type AsamProDateRangeInput = readonly [start: ConfigType, end: ConfigType];",
+			"description": "",
+			"definitionSHA256": "0487f3de7e6d59e683126bbad8152ac57b84aa4241568094de7683d8d14a7667",
+			"references": [],
+			"components": [
+				{
+					"name": "AsamProDateRangePicker",
+					"title": "Pro 日期范围",
+					"route": "/pro/component-AsamProDateRangePicker.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamProDateRangeInput"
+		},
+		{
+			"name": "AsamProDateRangePickerEmits",
+			"kind": "interface",
+			"definition": "export interface AsamProDateRangePickerEmits {\n    'update:modelValue': [value: AsamProDateRangeValue];\n    change: [value: AsamProDateRangeValue];\n    clear: [];\n    'visible-change': [visible: boolean];\n}",
+			"description": "",
+			"definitionSHA256": "5c86bc4fe5e896b90e5e1869be6b08a8b3d036ac9569cb9201ce6b1ab459b814",
+			"references": [
+				"AsamProDateRangeValue"
+			],
+			"components": [
+				{
+					"name": "AsamProDateRangePicker",
+					"title": "Pro 日期范围",
+					"route": "/pro/component-AsamProDateRangePicker.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamProDateRangePickerEmits"
+		},
+		{
+			"name": "AsamProDateRangePickerProps",
+			"kind": "interface",
+			"definition": "export interface AsamProDateRangePickerProps {\n    modelValue?: AsamProDateRangeInput | null;\n    /** 实例创建时固定。切换粒度时请用新的 Vue key。 */\n    granularity?: AsamProDateRangeGranularity;\n    /** 空值时定位面板。 */\n    defaultDate?: ConfigType;\n    /** 未提供模型时的初始选区，首次确认才发出值事件。 */\n    defaultValue?: AsamProDateRangeInput;\n    format?: string;\n    valueFormat?: string;\n    /** Day.js 语言名。随包加载 en 和 zh-cn，其他语言可由宿主加载。 */\n    locale?: string;\n    weekRule?: AsamProDateRangeWeekRule;\n    /** IANA 时区。缺省使用浏览器时区。 */\n    timezone?: string;\n    outputTimezone?: 'business' | 'utc';\n    min?: ConfigType;\n    max?: ConfigType;\n    /** 接收业务时区可用日的首个瞬间。区间内任一天命中即拒绝提交。 */\n    disabledDate?: (day: Dayjs) => boolean;\n    /** 接收每个自然周期的实际首瞬间及粒度。 */\n    disabledPeriod?: (start: Dayjs, granularity: AsamProDateRangeGranularity) => boolean;\n    /** 区间包含的最大自然周期数。 */\n    maxSpan?: number;\n    lockStart?: boolean;\n    lockEnd?: boolean;\n    shortcuts?: readonly AsamProDateRangeShortcut[];\n    shortcutMode?: 'append' | 'replace' | 'hide';\n    shiftStep?: number;\n    separator?: string;\n    initialYear?: number;\n    size?: AsamControlSize;\n    readonly?: boolean;\n    disabled?: boolean;\n    clearable?: boolean;\n}",
+			"description": "",
+			"definitionSHA256": "38021d821db987a5f68a85770d312b9e25cca974d2d2ceb5b18aa7a85acd6a9c",
+			"references": [
+				"AsamProDateRangeInput",
+				"AsamProDateRangeGranularity",
+				"AsamProDateRangeWeekRule",
+				"AsamProDateRangeShortcut"
+			],
+			"components": [
+				{
+					"name": "AsamProDateRangePicker",
+					"title": "Pro 日期范围",
+					"route": "/pro/component-AsamProDateRangePicker.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamProDateRangePickerProps"
+		},
+		{
+			"name": "AsamProDateRangePickerSlots",
+			"kind": "interface",
+			"definition": "export interface AsamProDateRangePickerSlots {\n    cell?: (scope: AsamProDateRangeCell) => unknown;\n}",
+			"description": "",
+			"definitionSHA256": "b898b25cf37f37a39e5c1c6e20925cad83cde0b7c37c774f1acb0721666565d6",
+			"references": [
+				"AsamProDateRangeCell"
+			],
+			"components": [
+				{
+					"name": "AsamProDateRangePicker",
+					"title": "Pro 日期范围",
+					"route": "/pro/component-AsamProDateRangePicker.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamProDateRangePickerSlots"
+		},
+		{
+			"name": "AsamProDateRangeShortcut",
+			"kind": "interface",
+			"definition": "export interface AsamProDateRangeShortcut {\n    label: string;\n    /** 每次使用时接收当前业务时刻、有效粒度和周制。 */\n    value: (context: {\n        now: Dayjs;\n        granularity: AsamProDateRangeGranularity;\n        weekRule: AsamProDateRangeWeekRule;\n    }) => AsamProDateRangeInput;\n}",
+			"description": "",
+			"definitionSHA256": "1803cc221b7052c1867c3bf73039fb228a421603fe7fe2c3e6e35ac569f91d71",
+			"references": [
+				"AsamProDateRangeGranularity",
+				"AsamProDateRangeWeekRule",
+				"AsamProDateRangeInput"
+			],
+			"components": [
+				{
+					"name": "AsamProDateRangePicker",
+					"title": "Pro 日期范围",
+					"route": "/pro/component-AsamProDateRangePicker.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamProDateRangeShortcut"
+		},
+		{
+			"name": "AsamProDateRangeValue",
+			"kind": "type",
+			"definition": "export type AsamProDateRangeValue = [startInclusive: string, endInclusive: string] | null;",
+			"description": "",
+			"definitionSHA256": "25c77230a790e1ce32ff08debc8c70a6d23bff5433a2bfd76b1563fb19828c4a",
+			"references": [],
+			"components": [
+				{
+					"name": "AsamProDateRangePicker",
+					"title": "Pro 日期范围",
+					"route": "/pro/component-AsamProDateRangePicker.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamProDateRangeValue"
+		},
+		{
+			"name": "AsamProDateRangeWeekRule",
+			"kind": "type",
+			"definition": "export type AsamProDateRangeWeekRule = 'iso' | 'sunday';",
+			"description": "",
+			"definitionSHA256": "9ac752b747800a84e30654a4c921205c61a453d0f312f7bc1ac14053551ff747",
+			"references": [],
+			"components": [
+				{
+					"name": "AsamProDateRangePicker",
+					"title": "Pro 日期范围",
+					"route": "/pro/component-AsamProDateRangePicker.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamProDateRangeWeekRule"
+		},
+		{
+			"name": "AsamProDateTimeEndpoint",
+			"kind": "type",
+			"definition": "export type AsamProDateTimeEndpoint = 'start' | 'end';",
+			"description": "",
+			"definitionSHA256": "0e6d17330babbb2afb8997d6d2a272d3adfbe50d97c06e7968246c3cb05c9034",
+			"references": [],
+			"components": [],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamProDateTimeEndpoint"
+		},
+		{
+			"name": "AsamProDateTimeInput",
+			"kind": "type",
+			"definition": "export type AsamProDateTimeInput = string | Date | Dayjs | number | readonly number[] | Readonly<Record<string, number>>;",
+			"description": "数字为毫秒时间戳",
+			"definitionSHA256": "155160c125ede9f5cce7d9b2df574f3b824d63b3d439cd1ec6b07630c6e1dd79",
+			"references": [],
+			"components": [
+				{
+					"name": "AsamProDateTimeRangePicker",
+					"title": "Pro 日期时间范围",
+					"route": "/pro/component-AsamProDateTimeRangePicker.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamProDateTimeInput"
+		},
+		{
+			"name": "AsamProDateTimeRangeInput",
+			"kind": "type",
+			"definition": "export type AsamProDateTimeRangeInput = readonly [AsamProDateTimeInput, AsamProDateTimeInput];",
+			"description": "",
+			"definitionSHA256": "ad0b6bc9e6dbe6400486c92c3df9c8366119abd56dac8a34b5a77b620f6d973a",
+			"references": [
+				"AsamProDateTimeInput"
+			],
+			"components": [
+				{
+					"name": "AsamProDateTimeRangePicker",
+					"title": "Pro 日期时间范围",
+					"route": "/pro/component-AsamProDateTimeRangePicker.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamProDateTimeRangeInput"
+		},
+		{
+			"name": "AsamProDateTimeRangePickerEmits",
+			"kind": "interface",
+			"definition": "export interface AsamProDateTimeRangePickerEmits {\n    'update:modelValue': [value: AsamProDateTimeRangeValue];\n    change: [value: AsamProDateTimeRangeValue];\n    clear: [];\n    'visible-change': [visible: boolean];\n}",
+			"description": "",
+			"definitionSHA256": "f3b923d0ded65c156db175b4e6bcb6164f0866ebb5e6f767a161eb1448d9a631",
+			"references": [
+				"AsamProDateTimeRangeValue"
+			],
+			"components": [
+				{
+					"name": "AsamProDateTimeRangePicker",
+					"title": "Pro 日期时间范围",
+					"route": "/pro/component-AsamProDateTimeRangePicker.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamProDateTimeRangePickerEmits"
+		},
+		{
+			"name": "AsamProDateTimeRangePickerProps",
+			"kind": "interface",
+			"definition": "export interface AsamProDateTimeRangePickerProps {\n    readonly modelValue?: AsamProDateTimeRangeInput | null;\n    readonly defaultDate?: AsamProDateTimeInput;\n    readonly defaultValue?: AsamProDateTimeRangeInput;\n    readonly format?: string;\n    readonly valueFormat?: string;\n    readonly precision?: 'minute' | 'second';\n    /** IANA 时区，默认使用浏览器时区。 */\n    readonly timeZone?: string;\n    readonly outputTimeZone?: 'business' | 'utc';\n    readonly weekStartsOn?: 0 | 1;\n    readonly min?: AsamProDateTimeInput;\n    readonly max?: AsamProDateTimeInput;\n    /** 接收业务日期对应的实际时刻，按业务当地日历禁用整日。 */\n    readonly disabledDate?: (day: Dayjs) => boolean;\n    /** 真实经过秒数，包含零。 */\n    readonly maxSpanSeconds?: number;\n    readonly lockStart?: boolean;\n    readonly lockEnd?: boolean;\n    readonly shortcuts?: readonly AsamProDateTimeShortcut[];\n    readonly shortcutsMode?: 'append' | 'replace' | 'none';\n    /** 整段前移或后移的秒数，默认 3600。 */\n    readonly shiftStepSeconds?: number;\n    readonly rangeSeparator?: string;\n    readonly size?: AsamControlSize;\n    readonly disabled?: boolean;\n    readonly readonly?: boolean;\n    readonly clearable?: boolean;\n    readonly validateEvent?: boolean;\n}",
+			"description": "",
+			"definitionSHA256": "3c413d0cf22e81c4b4cc8614e50c62376fda17d548a2e87e2cb9a29c14f21740",
+			"references": [
+				"AsamProDateTimeRangeInput",
+				"AsamProDateTimeInput",
+				"AsamProDateTimeShortcut"
+			],
+			"components": [
+				{
+					"name": "AsamProDateTimeRangePicker",
+					"title": "Pro 日期时间范围",
+					"route": "/pro/component-AsamProDateTimeRangePicker.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamProDateTimeRangePickerProps"
+		},
+		{
+			"name": "AsamProDateTimeRangePickerSlots",
+			"kind": "interface",
+			"definition": "export interface AsamProDateTimeRangePickerSlots {\n    cell?: (props: {\n        date: Dayjs;\n        selected: boolean;\n        disabled: boolean;\n        inRange: boolean;\n    }) => unknown;\n}",
+			"description": "",
+			"definitionSHA256": "ed22f579c2a3f28fa1789535c07271529e22db5f7fd3a52f1a833a6633cbea25",
+			"references": [],
+			"components": [
+				{
+					"name": "AsamProDateTimeRangePicker",
+					"title": "Pro 日期时间范围",
+					"route": "/pro/component-AsamProDateTimeRangePicker.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamProDateTimeRangePickerSlots"
+		},
+		{
+			"name": "AsamProDateTimeRangeValue",
+			"kind": "type",
+			"definition": "export type AsamProDateTimeRangeValue = [startInclusive: string, endInclusive: string] | null;",
+			"description": "",
+			"definitionSHA256": "a4ba4f134f226e851c555f6f3317d2d555309cb4b91b09c856b58a642a7979cb",
+			"references": [],
+			"components": [
+				{
+					"name": "AsamProDateTimeRangePicker",
+					"title": "Pro 日期时间范围",
+					"route": "/pro/component-AsamProDateTimeRangePicker.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamProDateTimeRangeValue"
+		},
+		{
+			"name": "AsamProDateTimeShortcut",
+			"kind": "interface",
+			"definition": "export interface AsamProDateTimeShortcut {\n    readonly label: string;\n    readonly range: (now: Dayjs) => AsamProDateTimeRangeInput;\n}",
+			"description": "快捷项收到同一次操作的业务时区时钟",
+			"definitionSHA256": "0c7180533f103d1825d4c127ca03037c521b8cb221399efe96ab118042bf1bd9",
+			"references": [
+				"AsamProDateTimeRangeInput"
+			],
+			"components": [
+				{
+					"name": "AsamProDateTimeRangePicker",
+					"title": "Pro 日期时间范围",
+					"route": "/pro/component-AsamProDateTimeRangePicker.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamProDateTimeShortcut"
+		},
+		{
 			"name": "AsamProListProps",
 			"kind": "interface",
 			"definition": "export interface AsamProListProps<Row extends object> {\n    readonly controller: AsamListController<Row>;\n    readonly content: (row: Row) => AsamListContent;\n    readonly label: string;\n    readonly layout?: 'list' | 'grid' | 'masonry';\n    readonly minWidth?: number;\n    readonly cardSize?: AsamCardSize;\n    readonly columns?: 'auto' | number;\n    readonly maxWidth?: AsamCssSize;\n    readonly gap?: AsamCssSize;\n    readonly size?: AsamControlSize;\n    readonly selectable?: boolean;\n    /** 隐藏工具栏中的刷新按钮，错误状态仍可重试。 */\n    readonly hideRefresh?: boolean;\n    /** 隐藏正常结果的就绪提示，保留加载、空结果和错误提示。 */\n    readonly hideReadyStatus?: boolean;\n    /** 隐藏内置页码和每页条数控件，加载及累积结果由宿主管理。 */\n    readonly hidePagination?: boolean;\n    readonly disabled?: boolean;\n    readonly readonly?: boolean;\n    readonly actions?: readonly AsamListAction<Row>[];\n    readonly rowActions?: readonly AsamListAction<Row>[];\n    /** 只提交声明的远程排序，不在当前页本地排序。 */\n    readonly sorts?: readonly {\n        readonly label: string;\n        readonly value: AsamListSort | null;\n    }[];\n}",
@@ -9160,6 +9466,156 @@
 			"route": "/type-dictionary.html#type-pro-AsamTransferWriteResult"
 		},
 		{
+			"name": "AsamTreeTransferEmits",
+			"kind": "interface",
+			"definition": "export interface AsamTreeTransferEmits {\n    /** 执行移入或移回时，按数据中的叶子顺序提交右侧键。 */\n    'update:modelValue': [value: AsamTreeTransferKey[]];\n    /** 使用按钮提交移动时，返回右侧叶子、移动方向及本次移动的键。 */\n    change: [\n        value: AsamTreeTransferKey[],\n        direction: AsamTreeTransferSide,\n        movedKeys: AsamTreeTransferKey[]\n    ];\n    /** 用户改变左侧勾选时，返回当前勾选键与本次改变的键。 */\n    'left-check-change': [checkedKeys: AsamTreeTransferKey[], changedKeys: AsamTreeTransferKey[]];\n    /** 用户改变右侧勾选时，返回当前勾选键与本次改变的键。 */\n    'right-check-change': [checkedKeys: AsamTreeTransferKey[], changedKeys: AsamTreeTransferKey[]];\n}",
+			"description": "",
+			"definitionSHA256": "9d20cdb1bc60e9cf87e2664755255d3ce706e4c75184d7ed8b8143759a7ed038",
+			"references": [
+				"AsamTreeTransferKey",
+				"AsamTreeTransferSide"
+			],
+			"components": [
+				{
+					"name": "AsamTreeTransfer",
+					"title": "树形穿梭",
+					"route": "/pro/component-AsamTreeTransfer.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamTreeTransferEmits"
+		},
+		{
+			"name": "AsamTreeTransferExpose",
+			"kind": "interface",
+			"definition": "export interface AsamTreeTransferExpose {\n    /** 取得指定面板当前渲染的 AsamTree 实例。 */\n    getTree: (side: AsamTreeTransferSide) => AsamTreeInstance | undefined;\n    /** 使用原始业务键查找当前面板、当前搜索结果中的树节点。 */\n    getTreeNode: (side: AsamTreeTransferSide, key: AsamTreeTransferKey) => ReturnType<AsamTreeInstance['getNode']> | undefined;\n    /** 清空指定面板搜索，保留勾选与已选值。 */\n    clearQuery: (side: AsamTreeTransferSide) => void;\n}",
+			"description": "",
+			"definitionSHA256": "36a07d4cdc9c8c47c618ce165272964f5cfda8ea2342c6f9157b5b6e2d0f2946",
+			"references": [
+				"AsamTreeTransferSide",
+				"AsamTreeTransferKey"
+			],
+			"components": [
+				{
+					"name": "AsamTreeTransfer",
+					"title": "树形穿梭",
+					"route": "/pro/component-AsamTreeTransfer.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamTreeTransferExpose"
+		},
+		{
+			"name": "AsamTreeTransferKey",
+			"kind": "type",
+			"definition": "export type AsamTreeTransferKey = string | number;",
+			"description": "节点键在整棵树内唯一，字符串键和数字键分别识别",
+			"definitionSHA256": "92ea76d91059f259c75e9e317dab791e7a534d702fbb3507c00e7419ff0ae910",
+			"references": [],
+			"components": [
+				{
+					"name": "AsamTreeTransfer",
+					"title": "树形穿梭",
+					"route": "/pro/component-AsamTreeTransfer.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamTreeTransferKey"
+		},
+		{
+			"name": "AsamTreeTransferNode",
+			"kind": "interface",
+			"definition": "export interface AsamTreeTransferNode {\n    key: AsamTreeTransferKey;\n    label: string;\n    /** 省略或为空时，该节点为叶子。 */\n    children?: readonly AsamTreeTransferNode[];\n    /** 禁用分支时，其后代也不可移动。 */\n    disabled?: boolean;\n}",
+			"description": "",
+			"definitionSHA256": "6dbe3c9af01b2596e9978be727dc571a0e6a5ba296bd90fa48015c35849250ce",
+			"references": [
+				"AsamTreeTransferKey"
+			],
+			"components": [
+				{
+					"name": "AsamTreeTransfer",
+					"title": "树形穿梭",
+					"route": "/pro/component-AsamTreeTransfer.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamTreeTransferNode"
+		},
+		{
+			"name": "AsamTreeTransferProps",
+			"kind": "interface",
+			"definition": "export interface AsamTreeTransferProps {\n    /** 完整本地树。两侧按已选叶子自动保留对应的祖先路径。 */\n    data: readonly AsamTreeTransferNode[];\n    /** 右侧叶子的键。面板内勾选独立暂存。 */\n    modelValue: readonly AsamTreeTransferKey[];\n    /** 按左、右顺序指定箭头旁的文案。省略或留空时只显示箭头。 */\n    buttonTexts?: readonly [string, string];\n    /** 按左、右顺序指定标题，也用于面板及搜索框的可访问名称。 */\n    titles?: readonly [string, string];\n    /** 是否显示双侧搜索，默认开启。 */\n    filterable?: boolean;\n    /** 左侧树的展示参数和节点事件监听。 */\n    leftTreeProps?: AsamTreeTransferTreeProps;\n    /** 右侧树的展示参数和节点事件监听。 */\n    rightTreeProps?: AsamTreeTransferTreeProps;\n}",
+			"description": "",
+			"definitionSHA256": "ddad43fcc9f9ceb5c44880ed446f4773fd54c311724b820e0763f3ec55685092",
+			"references": [
+				"AsamTreeTransferNode",
+				"AsamTreeTransferKey",
+				"AsamTreeTransferTreeProps"
+			],
+			"components": [
+				{
+					"name": "AsamTreeTransfer",
+					"title": "树形穿梭",
+					"route": "/pro/component-AsamTreeTransfer.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamTreeTransferProps"
+		},
+		{
+			"name": "AsamTreeTransferSide",
+			"kind": "type",
+			"definition": "export type AsamTreeTransferSide = 'left' | 'right';",
+			"description": "",
+			"definitionSHA256": "2e16aaf1eda109620ef15d6cc0139393026d69ec25182abc2e172059315c7a2b",
+			"references": [],
+			"components": [
+				{
+					"name": "AsamTreeTransfer",
+					"title": "树形穿梭",
+					"route": "/pro/component-AsamTreeTransfer.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamTreeTransferSide"
+		},
+		{
+			"name": "AsamTreeTransferSlots",
+			"kind": "interface",
+			"definition": "export interface AsamTreeTransferSlots {\n    /** 替换左侧完整标题区，包括默认灰底和内边距。 */\n    'left-title'?: (scope: {\n        title: string;\n    }) => unknown;\n    /** 替换右侧完整标题区，包括默认灰底和内边距。 */\n    'right-title'?: (scope: {\n        title: string;\n    }) => unknown;\n    /** 替换移回按钮的内容。 */\n    'move-left'?: () => unknown;\n    /** 替换移入按钮的内容。 */\n    'move-right'?: () => unknown;\n}",
+			"description": "",
+			"definitionSHA256": "490b6de2fb40d08483e41db2786c03206ab7480dd486f92e2bf539ebbd7a6c36",
+			"references": [],
+			"components": [
+				{
+					"name": "AsamTreeTransfer",
+					"title": "树形穿梭",
+					"route": "/pro/component-AsamTreeTransfer.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamTreeTransferSlots"
+		},
+		{
+			"name": "AsamTreeTransferTreeProps",
+			"kind": "type",
+			"definition": "export type AsamTreeTransferTreeProps = Pick<AsamTreeProps, 'accordion' | 'indent' | 'highlightCurrent' | 'defaultExpandAll' | 'expandOnClickNode' | 'renderAfterExpand' | 'emptyText'> & {\n    /** 使用原始业务键。需要只展开指定分支时，将 defaultExpandAll 设为 false。 */\n    defaultExpandedKeys?: readonly AsamTreeTransferKey[];\n    onNodeClick?: AsamTreeProps['onNode-click'];\n    onNodeExpand?: AsamTreeProps['onNode-expand'];\n    onNodeCollapse?: AsamTreeProps['onNode-collapse'];\n    onCurrentChange?: AsamTreeProps['onCurrent-change'];\n    onNodeContextmenu?: AsamTreeProps['onNode-contextmenu'];\n};",
+			"description": "每侧树可配置的展示参数和节点监听",
+			"definitionSHA256": "13db37edbcb543f7bd35e132f0966b2c8a68e35dd390536b2f3097d25f93dc89",
+			"references": [
+				"AsamTreeTransferKey"
+			],
+			"components": [
+				{
+					"name": "AsamTreeTransfer",
+					"title": "树形穿梭",
+					"route": "/pro/component-AsamTreeTransfer.html"
+				}
+			],
+			"dependencies": [],
+			"route": "/type-dictionary.html#type-pro-AsamTreeTransferTreeProps"
+		},
+		{
 			"name": "AsamTrendProps",
 			"kind": "interface",
 			"definition": "export interface AsamTrendProps extends AsamNumberDisplayProps {\n    direction: 'up' | 'down' | 'flat';\n    /** 上涨不一定是好事；语义与方向独立。 */\n    tone?: 'positive' | 'negative' | 'neutral';\n    label?: string;\n}",
@@ -10065,8 +10521,8 @@
 			"kind": "value",
 			"importable": true,
 			"publicName": "asamProVersion",
-			"definition": "/** 当前 Pro 包版本，供消费端识别实际安装版本。 */\nexport declare const asamProVersion = \"2.0.1\";",
-			"definitionSHA256": "f1e3bd1b63fb3219ae74b265ad510e3da2be1abde2a8dc0dcc41c465a49266f1"
+			"definition": "/** 当前 Pro 包版本，供消费端识别实际安装版本。 */\nexport declare const asamProVersion = \"3.0.0\";",
+			"definitionSHA256": "d6c7a9c7aee4b0759d9f5040f1eda123b25c074df65350d397bd24e98332f87a"
 		},
 		{
 			"id": "dist/templates/crud/Types.d.ts#AsamCrudWriteConfigKey",

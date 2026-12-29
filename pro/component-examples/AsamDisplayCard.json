@@ -12,7 +12,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<AsamCardGroup label=\"项目进展卡片\">\n\t\t<AsamDisplayCard title=\"项目进展\" description=\"本周计划\">\n\t\t\t<p>完成交互设计与评审。</p>\n\t\t\t<template #footer>更新于今天</template>\n\t\t</AsamDisplayCard>\n\t</AsamCardGroup>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamCardGroup, AsamDisplayCard } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<AsamCardGroup label=\"项目进展卡片\">\n\t\t<AsamDisplayCard title=\"项目进展\" description=\"本周计划\">\n\t\t\t<p>完成交互设计与评审。</p>\n\t\t\t<template #footer>更新于今天</template>\n\t\t</AsamDisplayCard>\n\t</AsamCardGroup>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamCardGroup, AsamDisplayCard } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamDisplayCardBasicExample' });\n</script>\n"
 						}
 					]
 				},
@@ -22,7 +22,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<AsamCardGroup label=\"项目进展卡片\">\n\t\t<AsamDisplayCard title=\"项目进展\" description=\"本周计划\">\n\t\t\t<p>完成交互设计与评审。</p>\n\t\t\t<template #footer>更新于今天</template>\n\t\t</AsamDisplayCard>\n\t</AsamCardGroup>\n</template>\n\n<script setup>\nimport { AsamCardGroup, AsamDisplayCard } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<AsamCardGroup label=\"项目进展卡片\">\n\t\t<AsamDisplayCard title=\"项目进展\" description=\"本周计划\">\n\t\t\t<p>完成交互设计与评审。</p>\n\t\t\t<template #footer>更新于今天</template>\n\t\t</AsamDisplayCard>\n\t</AsamCardGroup>\n</template>\n\n<script setup>\nimport { AsamCardGroup, AsamDisplayCard } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamDisplayCardBasicExample' });\n</script>\n"
 						}
 					]
 				}
@@ -38,7 +38,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<AsamCardGroup label=\"加载状态卡片\">\n\t\t<AsamDisplayCard title=\"加载中\" status=\"loading\" />\n\t</AsamCardGroup>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamCardGroup, AsamDisplayCard } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<AsamCardGroup label=\"加载状态卡片\">\n\t\t<AsamDisplayCard title=\"加载中\" status=\"loading\" />\n\t</AsamCardGroup>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamCardGroup, AsamDisplayCard } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamDisplayCardLoadingExample' });\n</script>\n"
 						}
 					]
 				},
@@ -48,7 +48,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<AsamCardGroup label=\"加载状态卡片\">\n\t\t<AsamDisplayCard title=\"加载中\" status=\"loading\" />\n\t</AsamCardGroup>\n</template>\n\n<script setup>\nimport { AsamCardGroup, AsamDisplayCard } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<AsamCardGroup label=\"加载状态卡片\">\n\t\t<AsamDisplayCard title=\"加载中\" status=\"loading\" />\n\t</AsamCardGroup>\n</template>\n\n<script setup>\nimport { AsamCardGroup, AsamDisplayCard } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamDisplayCardLoadingExample' });\n</script>\n"
 						}
 					]
 				}
@@ -64,7 +64,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<AsamCardGroup label=\"空状态卡片\">\n\t\t<AsamDisplayCard title=\"暂无数据\" status=\"empty\" />\n\t</AsamCardGroup>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamCardGroup, AsamDisplayCard } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<AsamCardGroup label=\"空状态卡片\">\n\t\t<AsamDisplayCard title=\"暂无数据\" status=\"empty\" />\n\t</AsamCardGroup>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamCardGroup, AsamDisplayCard } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamDisplayCardEmptyExample' });\n</script>\n"
 						}
 					]
 				},
@@ -74,7 +74,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<AsamCardGroup label=\"空状态卡片\">\n\t\t<AsamDisplayCard title=\"暂无数据\" status=\"empty\" />\n\t</AsamCardGroup>\n</template>\n\n<script setup>\nimport { AsamCardGroup, AsamDisplayCard } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<AsamCardGroup label=\"空状态卡片\">\n\t\t<AsamDisplayCard title=\"暂无数据\" status=\"empty\" />\n\t</AsamCardGroup>\n</template>\n\n<script setup>\nimport { AsamCardGroup, AsamDisplayCard } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamDisplayCardEmptyExample' });\n</script>\n"
 						}
 					]
 				}
@@ -90,7 +90,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<AsamCardGroup label=\"错误状态卡片\">\n\t\t<AsamDisplayCard title=\"读取失败\" status=\"error\" error-text=\"请稍后重试\" />\n\t</AsamCardGroup>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamCardGroup, AsamDisplayCard } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<AsamCardGroup label=\"错误状态卡片\">\n\t\t<AsamDisplayCard title=\"读取失败\" status=\"error\" error-text=\"请稍后重试\" />\n\t</AsamCardGroup>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamCardGroup, AsamDisplayCard } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamDisplayCardErrorExample' });\n</script>\n"
 						}
 					]
 				},
@@ -100,7 +100,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<AsamCardGroup label=\"错误状态卡片\">\n\t\t<AsamDisplayCard title=\"读取失败\" status=\"error\" error-text=\"请稍后重试\" />\n\t</AsamCardGroup>\n</template>\n\n<script setup>\nimport { AsamCardGroup, AsamDisplayCard } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<AsamCardGroup label=\"错误状态卡片\">\n\t\t<AsamDisplayCard title=\"读取失败\" status=\"error\" error-text=\"请稍后重试\" />\n\t</AsamCardGroup>\n</template>\n\n<script setup>\nimport { AsamCardGroup, AsamDisplayCard } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamDisplayCardErrorExample' });\n</script>\n"
 						}
 					]
 				}

@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"sourceSha": "b3e4a5e99ac35eff00ca365312a0eb12844e1e0a",
+	"sourceSha": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
 	"entry": "Demo.vue",
 	"files": [
 		{
 			"name": "Demo.vue",
 			"sourcePath": "apps/website/examples/AsamLink/cap-underline/ts/Demo.vue",
-			"sha256": "7744a81fc96d65438726f6cb531a75ec92ae8478017721aec595a64ca175baa8",
-			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-b04113875cea0856e48110af4c2a07b6f74f012465081f914941c99db39e929c.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/b04113875cea0856e48110af4c2a07b6f74f012465081f914941c99db39e929c.txt\n-->\n<template>\n\t<div>\n\t\t<AsamLink>default</AsamLink>\n\t\t<AsamLink underline=\"always\">always</AsamLink>\n\t\t<AsamLink underline=\"hover\">hover</AsamLink>\n\t\t<AsamLink underline=\"never\">never</AsamLink>\n\t</div>\n</template>\n\n<script lang=\"ts\" setup>\ndefineOptions({ name: 'AsamLinkCapUnderlineDemo' });\nimport { AsamLink } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n.el-link {\n\tmargin-right: 8px;\n}\n</style>\n",
-			"originalSourceSha256": "b0b5b6586a44448011f9c1786fba5a91e3e6e8ddc81a6b15e5bc99e315c6a104",
+			"sha256": "875e4fa9b4c46a92ad37f76b0c64fd78775fb81b199fc00798f7bb91bf9777ba",
+			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-b04113875cea0856e48110af4c2a07b6f74f012465081f914941c99db39e929c.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/b04113875cea0856e48110af4c2a07b6f74f012465081f914941c99db39e929c.txt\n-->\n<template>\n\t<div>\n\t\t<AsamLink>default</AsamLink>\n\t\t<AsamLink underline=\"always\">always</AsamLink>\n\t\t<AsamLink underline=\"hover\">hover</AsamLink>\n\t\t<AsamLink underline=\"never\">never</AsamLink>\n\t</div>\n</template>\n\n<script lang=\"ts\" setup>\ndefineOptions({ name: 'AsamLinkCapUnderlineDemo' });\nimport { AsamLink } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n.asam-link {\n\tmargin-right: 8px;\n}\n</style>\n",
+			"originalSourceSha256": "24b5c04563c148141f38799be23237b1f09b44ae0c5b18b9b5a4a23c7c0c8719",
 			"notice": {
 				"id": "b04113875cea0856e48110af4c2a07b6f74f012465081f914941c99db39e929c",
 				"url": "/licenses/source-notices/b04113875cea0856e48110af4c2a07b6f74f012465081f914941c99db39e929c.txt",

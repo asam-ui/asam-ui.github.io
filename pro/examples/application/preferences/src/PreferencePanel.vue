@@ -55,14 +55,17 @@ const modes = [
 	background: var(--asam-color-surface);
 	color: var(--asam-color-text-primary);
 }
+
 .preference-actions {
 	display: flex;
 	flex-wrap: wrap;
 	gap: 8px;
 }
+
 .preference-panel :is(h4, p) {
 	margin: 0;
 }
+
 .preference-result {
 	overflow-wrap: anywhere;
 }

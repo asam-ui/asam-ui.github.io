@@ -12,7 +12,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamButton type=\"primary\" @click=\"open\">编辑项目</AsamButton>\n\t\t<AsamFormDrawer :controller=\"controller\" title=\"编辑项目\" size=\"default\" />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamFormDrawer } from '@asam-ui/pro/components';\nimport { useProjectEditor } from './shared/project-editor.js';\n\nconst { controller, open } = useProjectEditor();\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamButton type=\"primary\" @click=\"open\">编辑项目</AsamButton>\n\t\t<AsamFormDrawer :controller=\"controller\" title=\"编辑项目\" size=\"default\" />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamFormDrawer } from '@asam-ui/pro/components';\nimport { useProjectEditor } from './shared/project-editor.js';\ndefineOptions({ name: 'AsamFormDrawerBasicExample' });\n\nconst { controller, open } = useProjectEditor();\n</script>\n"
 						},
 						{
 							"name": "shared/project-editor.ts",
@@ -30,7 +30,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamButton type=\"primary\" @click=\"open\">编辑项目</AsamButton>\n\t\t<AsamFormDrawer :controller=\"controller\" title=\"编辑项目\" size=\"default\" />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamFormDrawer } from '@asam-ui/pro/components';\nimport { useProjectEditor } from './shared/project-editor.js';\nconst { controller, open } = useProjectEditor();\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamButton type=\"primary\" @click=\"open\">编辑项目</AsamButton>\n\t\t<AsamFormDrawer :controller=\"controller\" title=\"编辑项目\" size=\"default\" />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamFormDrawer } from '@asam-ui/pro/components';\nimport { useProjectEditor } from './shared/project-editor.js';\ndefineOptions({ name: 'AsamFormDrawerBasicExample' });\nconst { controller, open } = useProjectEditor();\n</script>\n"
 						},
 						{
 							"name": "shared/project-editor.js",
@@ -54,7 +54,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamButton type=\"primary\" @click=\"open\">编辑项目</AsamButton>\n\t\t<AsamFormDrawer :controller=\"controller\" title=\"编辑项目\" size=\"small\" />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamFormDrawer } from '@asam-ui/pro/components';\nimport { useProjectEditor } from './shared/project-editor.js';\n\nconst { controller, open } = useProjectEditor();\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamButton type=\"primary\" @click=\"open\">编辑项目</AsamButton>\n\t\t<AsamFormDrawer :controller=\"controller\" title=\"编辑项目\" size=\"small\" />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamFormDrawer } from '@asam-ui/pro/components';\nimport { useProjectEditor } from './shared/project-editor.js';\ndefineOptions({ name: 'AsamFormDrawerSizeExample' });\n\nconst { controller, open } = useProjectEditor();\n</script>\n"
 						},
 						{
 							"name": "shared/project-editor.ts",
@@ -72,7 +72,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamButton type=\"primary\" @click=\"open\">编辑项目</AsamButton>\n\t\t<AsamFormDrawer :controller=\"controller\" title=\"编辑项目\" size=\"small\" />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamFormDrawer } from '@asam-ui/pro/components';\nimport { useProjectEditor } from './shared/project-editor.js';\nconst { controller, open } = useProjectEditor();\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamButton type=\"primary\" @click=\"open\">编辑项目</AsamButton>\n\t\t<AsamFormDrawer :controller=\"controller\" title=\"编辑项目\" size=\"small\" />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamFormDrawer } from '@asam-ui/pro/components';\nimport { useProjectEditor } from './shared/project-editor.js';\ndefineOptions({ name: 'AsamFormDrawerSizeExample' });\nconst { controller, open } = useProjectEditor();\n</script>\n"
 						},
 						{
 							"name": "shared/project-editor.js",

@@ -1,0 +1,214 @@
+{
+	"schemaVersion": 1,
+	"component": "AsamTreeTransfer",
+	"demos": [
+		{
+			"id": "basic",
+			"title": "部门与团队穿梭",
+			"variants": [
+				{
+					"language": "ts",
+					"entryName": "Demo.vue",
+					"files": [
+						{
+							"name": "Demo.vue",
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamTreeTransfer v-model=\"selected\" :data=\"departments\" />\n\t\t<p class=\"tree-transfer-model\" aria-live=\"polite\">\n\t\t\t已选叶子键 <code>{{ JSON.stringify(selected) }}</code>\n\t\t</p>\n\t\t<div>\n\t\t\t<AsamButton native-type=\"button\" @click=\"restoreSelection\"> 恢复预选 </AsamButton>\n\t\t</div>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamTreeTransfer } from '@asam-ui/pro/components';\nimport type { AsamTreeTransferKey, AsamTreeTransferNode } from '@asam-ui/pro/components';\nimport { AsamButton } from '@asam-ui/ui';\nimport { ref } from 'vue';\ndefineOptions({ name: 'AsamTreeTransferBasicExample' });\n\nconst departments: AsamTreeTransferNode[] = [\n\t{\n\t\tkey: 'engineering',\n\t\tlabel: '研发部',\n\t\tchildren: [\n\t\t\t{ key: 'frontend', label: '前端组' },\n\t\t\t{ key: 'backend', label: '后端组' }\n\t\t]\n\t},\n\t{\n\t\tkey: 'operations',\n\t\tlabel: '运营部',\n\t\tchildren: [\n\t\t\t{ key: 'support', label: '支持组' },\n\t\t\t{ key: 'audit', label: '审计组', disabled: true }\n\t\t]\n\t}\n];\n\nconst initialSelection: AsamTreeTransferKey[] = ['support'];\nconst selected = ref([...initialSelection]);\n\nfunction restoreSelection() {\n\tselected.value = [...initialSelection];\n}\n</script>\n\n<style scoped>\n.tree-transfer-model {\n\tmargin: 0;\n\tcolor: var(--asam-color-text-secondary);\n\toverflow-wrap: anywhere;\n}\n</style>\n"
+						}
+					]
+				},
+				{
+					"language": "js",
+					"entryName": "Demo.vue",
+					"files": [
+						{
+							"name": "Demo.vue",
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamTreeTransfer v-model=\"selected\" :data=\"departments\" />\n\t\t<p class=\"tree-transfer-model\" aria-live=\"polite\">\n\t\t\t已选叶子键 <code>{{ JSON.stringify(selected) }}</code>\n\t\t</p>\n\t\t<div>\n\t\t\t<AsamButton native-type=\"button\" @click=\"restoreSelection\"> 恢复预选 </AsamButton>\n\t\t</div>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamTreeTransfer } from '@asam-ui/pro/components';\nimport { AsamButton } from '@asam-ui/ui';\nimport { ref } from 'vue';\ndefineOptions({ name: 'AsamTreeTransferBasicExample' });\nconst departments = [\n\t{\n\t\tkey: 'engineering',\n\t\tlabel: '研发部',\n\t\tchildren: [\n\t\t\t{ key: 'frontend', label: '前端组' },\n\t\t\t{ key: 'backend', label: '后端组' }\n\t\t]\n\t},\n\t{\n\t\tkey: 'operations',\n\t\tlabel: '运营部',\n\t\tchildren: [\n\t\t\t{ key: 'support', label: '支持组' },\n\t\t\t{ key: 'audit', label: '审计组', disabled: true }\n\t\t]\n\t}\n];\nconst initialSelection = ['support'];\nconst selected = ref([...initialSelection]);\nfunction restoreSelection() {\n\tselected.value = [...initialSelection];\n}\n</script>\n\n<style scoped>\n.tree-transfer-model {\n\tmargin: 0;\n\tcolor: var(--asam-color-text-secondary);\n\toverflow-wrap: anywhere;\n}\n</style>\n"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "empty-selection",
+			"title": "从空选择开始",
+			"variants": [
+				{
+					"language": "ts",
+					"entryName": "Demo.vue",
+					"files": [
+						{
+							"name": "Demo.vue",
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamTreeTransfer v-model=\"selected\" :data=\"departments\" />\n\t\t<p aria-live=\"polite\">\n\t\t\t已选叶子键 <code>{{ JSON.stringify(selected) }}</code>\n\t\t</p>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamTreeTransfer } from '@asam-ui/pro/components';\nimport type { AsamTreeTransferKey, AsamTreeTransferNode } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\n\nconst departments: AsamTreeTransferNode[] = [\n\t{\n\t\tkey: 'engineering',\n\t\tlabel: '研发部',\n\t\tchildren: [\n\t\t\t{ key: 'frontend', label: '前端组' },\n\t\t\t{ key: 'backend', label: '后端组' }\n\t\t]\n\t},\n\t{\n\t\tkey: 'design',\n\t\tlabel: '设计部',\n\t\tchildren: [{ key: 'experience', label: '体验组' }]\n\t}\n];\nconst selected = ref<AsamTreeTransferKey[]>([]);\n</script>\n"
+						}
+					]
+				},
+				{
+					"language": "js",
+					"entryName": "Demo.vue",
+					"files": [
+						{
+							"name": "Demo.vue",
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamTreeTransfer v-model=\"selected\" :data=\"departments\" />\n\t\t<p aria-live=\"polite\">\n\t\t\t已选叶子键 <code>{{ JSON.stringify(selected) }}</code>\n\t\t</p>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamTreeTransfer } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nconst departments = [\n\t{\n\t\tkey: 'engineering',\n\t\tlabel: '研发部',\n\t\tchildren: [\n\t\t\t{ key: 'frontend', label: '前端组' },\n\t\t\t{ key: 'backend', label: '后端组' }\n\t\t]\n\t},\n\t{\n\t\tkey: 'design',\n\t\tlabel: '设计部',\n\t\tchildren: [{ key: 'experience', label: '体验组' }]\n\t}\n];\nconst selected = ref([]);\n</script>\n"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "disabled-branches",
+			"title": "禁用叶子与整支锁定",
+			"variants": [
+				{
+					"language": "ts",
+					"entryName": "Demo.vue",
+					"files": [
+						{
+							"name": "Demo.vue",
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamTreeTransfer v-model=\"selected\" :data=\"departments\" />\n\t\t<p aria-live=\"polite\">\n\t\t\t已选叶子键 <code>{{ JSON.stringify(selected) }}</code>\n\t\t</p>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamTreeTransfer } from '@asam-ui/pro/components';\nimport type { AsamTreeTransferKey, AsamTreeTransferNode } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\n\nconst departments: AsamTreeTransferNode[] = [\n\t{\n\t\tkey: 'business',\n\t\tlabel: '业务部',\n\t\tchildren: [\n\t\t\t{ key: 'sales', label: '销售组' },\n\t\t\t{ key: 'compliance', label: '合规组', disabled: true }\n\t\t]\n\t},\n\t{\n\t\tkey: 'archive',\n\t\tlabel: '归档部',\n\t\tdisabled: true,\n\t\tchildren: [\n\t\t\t{ key: 'history', label: '历史项目' },\n\t\t\t{ key: 'records', label: '归档资料' }\n\t\t]\n\t}\n];\nconst selected = ref<AsamTreeTransferKey[]>(['records']);\n</script>\n"
+						}
+					]
+				},
+				{
+					"language": "js",
+					"entryName": "Demo.vue",
+					"files": [
+						{
+							"name": "Demo.vue",
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamTreeTransfer v-model=\"selected\" :data=\"departments\" />\n\t\t<p aria-live=\"polite\">\n\t\t\t已选叶子键 <code>{{ JSON.stringify(selected) }}</code>\n\t\t</p>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamTreeTransfer } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nconst departments = [\n\t{\n\t\tkey: 'business',\n\t\tlabel: '业务部',\n\t\tchildren: [\n\t\t\t{ key: 'sales', label: '销售组' },\n\t\t\t{ key: 'compliance', label: '合规组', disabled: true }\n\t\t]\n\t},\n\t{\n\t\tkey: 'archive',\n\t\tlabel: '归档部',\n\t\tdisabled: true,\n\t\tchildren: [\n\t\t\t{ key: 'history', label: '历史项目' },\n\t\t\t{ key: 'records', label: '归档资料' }\n\t\t]\n\t}\n];\nconst selected = ref(['records']);\n</script>\n"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "nested-search",
+			"title": "多层树与双侧搜索",
+			"variants": [
+				{
+					"language": "ts",
+					"entryName": "Demo.vue",
+					"files": [
+						{
+							"name": "Demo.vue",
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamTreeTransfer v-model=\"selected\" :data=\"organization\" />\n\t\t<p aria-live=\"polite\">\n\t\t\t已选叶子键 <code>{{ JSON.stringify(selected) }}</code>\n\t\t</p>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamTreeTransfer } from '@asam-ui/pro/components';\nimport type { AsamTreeTransferKey, AsamTreeTransferNode } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\n\nconst organization: AsamTreeTransferNode[] = [\n\t{\n\t\tkey: 'platform',\n\t\tlabel: '企业平台',\n\t\tchildren: [\n\t\t\t{\n\t\t\t\tkey: 'engineering',\n\t\t\t\tlabel: '研发部',\n\t\t\t\tchildren: [\n\t\t\t\t\t{ key: 'front-platform', label: '前端平台' },\n\t\t\t\t\t{ key: 'backend-service', label: '后端服务' }\n\t\t\t\t]\n\t\t\t}\n\t\t]\n\t},\n\t{\n\t\tkey: 'operations',\n\t\tlabel: '运营中心',\n\t\tchildren: [\n\t\t\t{\n\t\t\t\tkey: 'support',\n\t\t\t\tlabel: '支持部',\n\t\t\t\tchildren: [\n\t\t\t\t\t{ key: 'customer-support', label: '客户支持' },\n\t\t\t\t\t{ key: 'data-operations', label: '数据运营' }\n\t\t\t\t]\n\t\t\t}\n\t\t]\n\t}\n];\nconst selected = ref<AsamTreeTransferKey[]>(['customer-support', 'data-operations']);\n</script>\n"
+						}
+					]
+				},
+				{
+					"language": "js",
+					"entryName": "Demo.vue",
+					"files": [
+						{
+							"name": "Demo.vue",
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamTreeTransfer v-model=\"selected\" :data=\"organization\" />\n\t\t<p aria-live=\"polite\">\n\t\t\t已选叶子键 <code>{{ JSON.stringify(selected) }}</code>\n\t\t</p>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamTreeTransfer } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nconst organization = [\n\t{\n\t\tkey: 'platform',\n\t\tlabel: '企业平台',\n\t\tchildren: [\n\t\t\t{\n\t\t\t\tkey: 'engineering',\n\t\t\t\tlabel: '研发部',\n\t\t\t\tchildren: [\n\t\t\t\t\t{ key: 'front-platform', label: '前端平台' },\n\t\t\t\t\t{ key: 'backend-service', label: '后端服务' }\n\t\t\t\t]\n\t\t\t}\n\t\t]\n\t},\n\t{\n\t\tkey: 'operations',\n\t\tlabel: '运营中心',\n\t\tchildren: [\n\t\t\t{\n\t\t\t\tkey: 'support',\n\t\t\t\tlabel: '支持部',\n\t\t\t\tchildren: [\n\t\t\t\t\t{ key: 'customer-support', label: '客户支持' },\n\t\t\t\t\t{ key: 'data-operations', label: '数据运营' }\n\t\t\t\t]\n\t\t\t}\n\t\t]\n\t}\n];\nconst selected = ref(['customer-support', 'data-operations']);\n</script>\n"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "controlled-value",
+			"title": "外部赋值与键的类型",
+			"variants": [
+				{
+					"language": "ts",
+					"entryName": "Demo.vue",
+					"files": [
+						{
+							"name": "Demo.vue",
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamTreeTransfer\n\t\t\tv-model=\"selected\"\n\t\t\t:data=\"departments\"\n\t\t\t@update:model-value=\"updateCount++\"\n\t\t/>\n\t\t<div class=\"controlled-actions\">\n\t\t\t<AsamButton native-type=\"button\" @click=\"restoreSelection\">外部选中两个组</AsamButton>\n\t\t\t<AsamButton native-type=\"button\" @click=\"clearSelection\">清空已选</AsamButton>\n\t\t</div>\n\t\t<p aria-live=\"polite\">\n\t\t\t已选叶子键 <code>{{ JSON.stringify(selected) }}</code>\n\t\t</p>\n\t\t<p>\n\t\t\t组件提交次数 <strong>{{ updateCount }}</strong>\n\t\t</p>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamTreeTransfer } from '@asam-ui/pro/components';\nimport type { AsamTreeTransferKey, AsamTreeTransferNode } from '@asam-ui/pro/components';\nimport { AsamButton } from '@asam-ui/ui';\nimport { ref, shallowRef } from 'vue';\n\nconst departments: AsamTreeTransferNode[] = [\n\t{\n\t\tkey: 'departments',\n\t\tlabel: '协作部门',\n\t\tchildren: [\n\t\t\t{ key: 1, label: '数字键团队' },\n\t\t\t{ key: '1', label: '字符串键团队' }\n\t\t]\n\t}\n];\nconst selected = ref<AsamTreeTransferKey[]>([]);\nconst updateCount = shallowRef(0);\n\nfunction restoreSelection() {\n\tselected.value = [1, '1'];\n}\n\nfunction clearSelection() {\n\tselected.value = [];\n}\n</script>\n\n<style scoped>\n.controlled-actions {\n\tdisplay: flex;\n\tflex-wrap: wrap;\n\tgap: var(--asam-spacing-2, 8px);\n}\n\n.controlled-actions > * {\n\tmargin-inline-start: 0;\n}\n</style>\n"
+						}
+					]
+				},
+				{
+					"language": "js",
+					"entryName": "Demo.vue",
+					"files": [
+						{
+							"name": "Demo.vue",
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamTreeTransfer\n\t\t\tv-model=\"selected\"\n\t\t\t:data=\"departments\"\n\t\t\t@update:model-value=\"updateCount++\"\n\t\t/>\n\t\t<div class=\"controlled-actions\">\n\t\t\t<AsamButton native-type=\"button\" @click=\"restoreSelection\">外部选中两个组</AsamButton>\n\t\t\t<AsamButton native-type=\"button\" @click=\"clearSelection\">清空已选</AsamButton>\n\t\t</div>\n\t\t<p aria-live=\"polite\">\n\t\t\t已选叶子键 <code>{{ JSON.stringify(selected) }}</code>\n\t\t</p>\n\t\t<p>\n\t\t\t组件提交次数 <strong>{{ updateCount }}</strong>\n\t\t</p>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamTreeTransfer } from '@asam-ui/pro/components';\nimport { AsamButton } from '@asam-ui/ui';\nimport { ref, shallowRef } from 'vue';\nconst departments = [\n\t{\n\t\tkey: 'departments',\n\t\tlabel: '协作部门',\n\t\tchildren: [\n\t\t\t{ key: 1, label: '数字键团队' },\n\t\t\t{ key: '1', label: '字符串键团队' }\n\t\t]\n\t}\n];\nconst selected = ref([]);\nconst updateCount = shallowRef(0);\nfunction restoreSelection() {\n\tselected.value = [1, '1'];\n}\nfunction clearSelection() {\n\tselected.value = [];\n}\n</script>\n\n<style scoped>\n.controlled-actions {\n\tdisplay: flex;\n\tflex-wrap: wrap;\n\tgap: var(--asam-spacing-2, 8px);\n}\n\n.controlled-actions > * {\n\tmargin-inline-start: 0;\n}\n</style>\n"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "custom-buttons",
+			"title": "自定义穿梭按钮",
+			"variants": [
+				{
+					"language": "ts",
+					"entryName": "Demo.vue",
+					"files": [
+						{
+							"name": "Demo.vue",
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamTreeTransfer v-model=\"selected\" :data=\"teams\" :button-texts=\"['撤回', '加入']\">\n\t\t\t<template #move-right>\n\t\t\t\t<span>加入项目组</span>\n\t\t\t</template>\n\t\t</AsamTreeTransfer>\n\t\t<p aria-live=\"polite\">\n\t\t\t已选叶子键 <code>{{ JSON.stringify(selected) }}</code>\n\t\t</p>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamTreeTransfer } from '@asam-ui/pro/components';\nimport type { AsamTreeTransferKey, AsamTreeTransferNode } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\n\nconst teams: AsamTreeTransferNode[] = [\n\t{\n\t\tkey: 'product',\n\t\tlabel: '产品部',\n\t\tchildren: [\n\t\t\t{ key: 'research', label: '用户研究组' },\n\t\t\t{ key: 'design', label: '设计组' }\n\t\t]\n\t}\n];\nconst selected = ref<AsamTreeTransferKey[]>(['design']);\n</script>\n"
+						}
+					]
+				},
+				{
+					"language": "js",
+					"entryName": "Demo.vue",
+					"files": [
+						{
+							"name": "Demo.vue",
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamTreeTransfer v-model=\"selected\" :data=\"teams\" :button-texts=\"['撤回', '加入']\">\n\t\t\t<template #move-right>\n\t\t\t\t<span>加入项目组</span>\n\t\t\t</template>\n\t\t</AsamTreeTransfer>\n\t\t<p aria-live=\"polite\">\n\t\t\t已选叶子键 <code>{{ JSON.stringify(selected) }}</code>\n\t\t</p>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamTreeTransfer } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nconst teams = [\n\t{\n\t\tkey: 'product',\n\t\tlabel: '产品部',\n\t\tchildren: [\n\t\t\t{ key: 'research', label: '用户研究组' },\n\t\t\t{ key: 'design', label: '设计组' }\n\t\t]\n\t}\n];\nconst selected = ref(['design']);\n</script>\n"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "custom-titles",
+			"title": "自定义两侧标题区",
+			"variants": [
+				{
+					"language": "ts",
+					"entryName": "Demo.vue",
+					"files": [
+						{
+							"name": "Demo.vue",
+							"source": "<template>\n\t<AsamTreeTransfer v-model=\"selected\" :data=\"teams\" :titles=\"['候选团队', '参与团队']\">\n\t\t<template #left-title=\"{ title }\">\n\t\t\t<div class=\"team-panel-title\">\n\t\t\t\t<strong>{{ title }}</strong>\n\t\t\t\t<span>勾选后加入项目</span>\n\t\t\t</div>\n\t\t</template>\n\t\t<template #right-title=\"{ title }\">\n\t\t\t<div class=\"team-panel-title\">\n\t\t\t\t<strong>{{ title }}</strong>\n\t\t\t\t<span>已选 {{ selected.length }} 组</span>\n\t\t\t</div>\n\t\t</template>\n\t</AsamTreeTransfer>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamTreeTransfer } from '@asam-ui/pro/components';\nimport type { AsamTreeTransferKey, AsamTreeTransferNode } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\n\nconst teams: AsamTreeTransferNode[] = [\n\t{\n\t\tkey: 'product',\n\t\tlabel: '产品部',\n\t\tchildren: [\n\t\t\t{ key: 'research', label: '用户研究组' },\n\t\t\t{ key: 'design', label: '设计组' }\n\t\t]\n\t}\n];\nconst selected = ref<AsamTreeTransferKey[]>(['design']);\n</script>\n\n<style scoped>\n.team-panel-title {\n\tdisplay: flex;\n\tflex-wrap: wrap;\n\talign-items: baseline;\n\tjustify-content: space-between;\n\tgap: var(--asam-spacing-2, 8px);\n\tpadding: var(--asam-spacing-3, 12px);\n}\n\n.team-panel-title span {\n\tcolor: var(--asam-color-text-secondary);\n\tfont-size: var(--asam-typography-font-size-sm);\n}\n</style>\n"
+						}
+					]
+				},
+				{
+					"language": "js",
+					"entryName": "Demo.vue",
+					"files": [
+						{
+							"name": "Demo.vue",
+							"source": "<template>\n\t<AsamTreeTransfer v-model=\"selected\" :data=\"teams\" :titles=\"['候选团队', '参与团队']\">\n\t\t<template #left-title=\"{ title }\">\n\t\t\t<div class=\"team-panel-title\">\n\t\t\t\t<strong>{{ title }}</strong>\n\t\t\t\t<span>勾选后加入项目</span>\n\t\t\t</div>\n\t\t</template>\n\t\t<template #right-title=\"{ title }\">\n\t\t\t<div class=\"team-panel-title\">\n\t\t\t\t<strong>{{ title }}</strong>\n\t\t\t\t<span>已选 {{ selected.length }} 组</span>\n\t\t\t</div>\n\t\t</template>\n\t</AsamTreeTransfer>\n</template>\n\n<script setup>\nimport { AsamTreeTransfer } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nconst teams = [\n\t{\n\t\tkey: 'product',\n\t\tlabel: '产品部',\n\t\tchildren: [\n\t\t\t{ key: 'research', label: '用户研究组' },\n\t\t\t{ key: 'design', label: '设计组' }\n\t\t]\n\t}\n];\nconst selected = ref(['design']);\n</script>\n\n<style scoped>\n.team-panel-title {\n\tdisplay: flex;\n\tflex-wrap: wrap;\n\talign-items: baseline;\n\tjustify-content: space-between;\n\tgap: var(--asam-spacing-2, 8px);\n\tpadding: var(--asam-spacing-3, 12px);\n}\n\n.team-panel-title span {\n\tcolor: var(--asam-color-text-secondary);\n\tfont-size: var(--asam-typography-font-size-sm);\n}\n</style>\n"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "tree-instance",
+			"title": "配置左右树、监听事件和调用实例",
+			"variants": [
+				{
+					"language": "ts",
+					"entryName": "Demo.vue",
+					"files": [
+						{
+							"name": "Demo.vue",
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamTreeTransfer\n\t\t\tref=\"transfer\"\n\t\t\tv-model=\"selected\"\n\t\t\t:data=\"teams\"\n\t\t\t:left-tree-props=\"leftTreeProps\"\n\t\t\t:right-tree-props=\"rightTreeProps\"\n\t\t/>\n\t\t<div>\n\t\t\t<AsamButton native-type=\"button\" @click=\"highlightResearch\">\n\t\t\t\t高亮左侧用户研究组\n\t\t\t</AsamButton>\n\t\t</div>\n\t\t<p aria-live=\"polite\">{{ feedback }}</p>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamTreeTransfer } from '@asam-ui/pro/components';\nimport type {\n\tAsamTreeTransferExpose,\n\tAsamTreeTransferKey,\n\tAsamTreeTransferNode,\n\tAsamTreeTransferTreeProps\n} from '@asam-ui/pro/components';\nimport { AsamButton } from '@asam-ui/ui';\nimport { nextTick, ref, shallowRef, useTemplateRef } from 'vue';\n\nconst teams: AsamTreeTransferNode[] = [\n\t{\n\t\tkey: 'product',\n\t\tlabel: '产品部',\n\t\tchildren: [\n\t\t\t{ key: 'research', label: '用户研究组' },\n\t\t\t{ key: 'design', label: '设计组' }\n\t\t]\n\t}\n];\nconst selected = ref<AsamTreeTransferKey[]>(['design']);\nconst transfer = useTemplateRef<AsamTreeTransferExpose>('transfer');\nconst feedback = shallowRef('点击任一节点行的空白处，查看回调收到的业务键。');\n\nconst leftTreeProps: AsamTreeTransferTreeProps = {\n\tindent: 24,\n\thighlightCurrent: true,\n\tdefaultExpandAll: false,\n\tdefaultExpandedKeys: ['product'],\n\texpandOnClickNode: false,\n\tonNodeClick(node) {\n\t\tfeedback.value = `点击左树：${node.label}（${node.key}）`;\n\t}\n};\nconst rightTreeProps: AsamTreeTransferTreeProps = {\n\tindent: 12,\n\tdefaultExpandAll: true,\n\tonNodeClick(node) {\n\t\tfeedback.value = `点击右树：${node.label}（${node.key}）`;\n\t}\n};\n\nasync function highlightResearch() {\n\tconst instance = transfer.value;\n\tinstance?.clearQuery('left');\n\tawait nextTick();\n\tconst tree = instance?.getTree('left');\n\tconst node = instance?.getTreeNode('left', 'research');\n\tif (!tree || !node) {\n\t\tfeedback.value = '用户研究组当前不在左树。';\n\t\treturn;\n\t}\n\ttree.setCurrentKey(node.data.id);\n\tfeedback.value = `已高亮：${node.data.label}`;\n}\n</script>\n"
+						}
+					]
+				},
+				{
+					"language": "js",
+					"entryName": "Demo.vue",
+					"files": [
+						{
+							"name": "Demo.vue",
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamTreeTransfer\n\t\t\tref=\"transfer\"\n\t\t\tv-model=\"selected\"\n\t\t\t:data=\"teams\"\n\t\t\t:left-tree-props=\"leftTreeProps\"\n\t\t\t:right-tree-props=\"rightTreeProps\"\n\t\t/>\n\t\t<div>\n\t\t\t<AsamButton native-type=\"button\" @click=\"highlightResearch\">\n\t\t\t\t高亮左侧用户研究组\n\t\t\t</AsamButton>\n\t\t</div>\n\t\t<p aria-live=\"polite\">{{ feedback }}</p>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamTreeTransfer } from '@asam-ui/pro/components';\nimport { AsamButton } from '@asam-ui/ui';\nimport { nextTick, ref, shallowRef, useTemplateRef } from 'vue';\nconst teams = [\n\t{\n\t\tkey: 'product',\n\t\tlabel: '产品部',\n\t\tchildren: [\n\t\t\t{ key: 'research', label: '用户研究组' },\n\t\t\t{ key: 'design', label: '设计组' }\n\t\t]\n\t}\n];\nconst selected = ref(['design']);\nconst transfer = useTemplateRef('transfer');\nconst feedback = shallowRef('点击任一节点行的空白处，查看回调收到的业务键。');\nconst leftTreeProps = {\n\tindent: 24,\n\thighlightCurrent: true,\n\tdefaultExpandAll: false,\n\tdefaultExpandedKeys: ['product'],\n\texpandOnClickNode: false,\n\tonNodeClick(node) {\n\t\tfeedback.value = `点击左树：${node.label}（${node.key}）`;\n\t}\n};\nconst rightTreeProps = {\n\tindent: 12,\n\tdefaultExpandAll: true,\n\tonNodeClick(node) {\n\t\tfeedback.value = `点击右树：${node.label}（${node.key}）`;\n\t}\n};\nasync function highlightResearch() {\n\tconst instance = transfer.value;\n\tinstance?.clearQuery('left');\n\tawait nextTick();\n\tconst tree = instance?.getTree('left');\n\tconst node = instance?.getTreeNode('left', 'research');\n\tif (!tree || !node) {\n\t\tfeedback.value = '用户研究组当前不在左树。';\n\t\treturn;\n\t}\n\ttree.setCurrentKey(node.data.id);\n\tfeedback.value = `已高亮：${node.data.label}`;\n}\n</script>\n"
+						}
+					]
+				}
+			]
+		}
+	]
+}

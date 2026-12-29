@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"sourceSha": "b3e4a5e99ac35eff00ca365312a0eb12844e1e0a",
+	"sourceSha": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
 	"entry": "Demo.vue",
 	"files": [
 		{
 			"name": "Demo.vue",
 			"sourcePath": "apps/website/examples/AsamTooltip/ep2147-theme/ts/Demo.vue",
-			"sha256": "ae51a7d0135dfaa2970d4efd9039ce9620a1ea6cfbc7563503d4d3d736aed9f9",
-			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-093f8d95b00d57c3cabb255dc199457b70efefc99359bc50fc354688251394e5.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/093f8d95b00d57c3cabb255dc199457b70efefc99359bc50fc354688251394e5.txt\n-->\n<template>\n\t<AsamTooltip content=\"顶部居中\" placement=\"top\">\n\t\t<AsamButton type=\"default\">深色</AsamButton>\n\t</AsamTooltip>\n\t<AsamTooltip content=\"底部居中\" placement=\"bottom\" effect=\"light\">\n\t\t<AsamButton type=\"default\">浅色</AsamButton>\n\t</AsamTooltip>\n\n\t<AsamTooltip content=\"底部居中\" effect=\"customized\">\n\t\t<AsamButton type=\"default\">自定义主题</AsamButton>\n\t</AsamTooltip>\n</template>\n\n<script lang=\"ts\" setup>\nimport { AsamButton, AsamTooltip } from '@asam-ui/ui';\n</script>\n\n<style>\n.el-popper.is-customized {\n\t/* Set padding to ensure the height is 32px */\n\tpadding: 6px 12px;\n\tbackground: linear-gradient(90deg, rgb(159 229 151), rgb(204 229 129));\n}\n\n.el-popper.is-customized .el-popper__arrow::before {\n\tbackground: linear-gradient(45deg, #b2e68d, #bce689);\n\tright: 0;\n}\n</style>\n",
-			"originalSourceSha256": "c3e9a8d8bc976c1c3fbc6194bb30b0cbb6e9364bd60f162320b8515380e59c96",
+			"sha256": "9cefabb182707fded4dfce4d9d1c916646ed88afb7feb7e7d2ced8d21bb6ce91",
+			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-093f8d95b00d57c3cabb255dc199457b70efefc99359bc50fc354688251394e5.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/093f8d95b00d57c3cabb255dc199457b70efefc99359bc50fc354688251394e5.txt\n-->\n<template>\n\t<AsamTooltip content=\"顶部居中\" placement=\"top\">\n\t\t<AsamButton type=\"default\">深色</AsamButton>\n\t</AsamTooltip>\n\t<AsamTooltip content=\"底部居中\" placement=\"bottom\" effect=\"light\">\n\t\t<AsamButton type=\"default\">浅色</AsamButton>\n\t</AsamTooltip>\n\n\t<AsamTooltip content=\"底部居中\" effect=\"customized\">\n\t\t<AsamButton type=\"default\">自定义主题</AsamButton>\n\t</AsamTooltip>\n</template>\n\n<script lang=\"ts\" setup>\nimport { AsamButton, AsamTooltip } from '@asam-ui/ui';\n</script>\n\n<style>\n.asam-popper.is-customized {\n\t/* Set padding to ensure the height is 32px */\n\tpadding: 6px 12px;\n\tbackground: linear-gradient(90deg, rgb(159 229 151), rgb(204 229 129));\n}\n\n.asam-popper.is-customized [class~='asam-popper__arrow']::before {\n\tbackground: linear-gradient(45deg, #b2e68d, #bce689);\n\tright: 0;\n}\n</style>\n",
+			"originalSourceSha256": "6f8f7c473ac873efc1b503bcf7d75b59ef2ce3d0cb5432aa2270fef6b4d15ce3",
 			"notice": {
 				"id": "093f8d95b00d57c3cabb255dc199457b70efefc99359bc50fc354688251394e5",
 				"url": "/licenses/source-notices/093f8d95b00d57c3cabb255dc199457b70efefc99359bc50fc354688251394e5.txt",

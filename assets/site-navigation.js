@@ -324,6 +324,21 @@
 			if (!response.ok || new URL(response.url).origin !== location.origin)
 				throw new Error('页面请求失败');
 			const next = new DOMParser().parseFromString(await response.text(), 'text/html');
+			(function restoreSourceData(root) {
+	const originals = root.querySelectorAll('script[data-asam-source-key]');
+	const references = root.querySelectorAll('script[data-asam-source-ref]');
+	const sources = new Map();
+	for (const original of originals) {
+		sources.set(original.getAttribute('data-asam-source-key'), original.textContent);
+		original.removeAttribute('data-asam-source-key');
+	}
+	for (const reference of references) {
+		const source = sources.get(reference.getAttribute('data-asam-source-ref'));
+		if (source === undefined) throw new Error('Missing shared example source');
+		reference.textContent = source;
+		reference.removeAttribute('data-asam-source-ref');
+	}
+})(next);
 			const incoming = next.querySelector('#site-view');
 			const header = document.querySelector('[data-site-component="header"]');
 			const nextHeader = next.querySelector('[data-site-component="header"]');

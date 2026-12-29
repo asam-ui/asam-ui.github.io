@@ -1,5 +1,5 @@
 <template>
-	<main class="login-template login-tech" data-theme="dark">
+	<main class="login-template login-tech">
 		<header>
 			<div class="login-wordmark">
 				{{ brandTitle }}<span>{{ i18n.t('app.templates.account.wordmark') }}</span>
@@ -17,7 +17,7 @@
 			<p class="login-location">{{ i18n.t('app.templates.account.entry') }}</p>
 			<h1>{{ title }}</h1>
 			<p class="login-description">{{ description }}</p>
-			<AsamBaseForm
+			<form
 				class="login-form"
 				novalidate
 				:aria-busy="pending"
@@ -103,7 +103,7 @@
 					:disabled="locked"
 					>{{ i18n.t(pending ? 'pro.form.loginPending' : 'pro.form.login') }}</AsamButton
 				>
-			</AsamBaseForm>
+			</form>
 			<div v-if="showRegistration" class="login-alternate">
 				<span>{{ i18n.t('app.templates.account.noAccount') }}</span>
 				<AsamButton
@@ -118,7 +118,6 @@
 	</main>
 </template>
 <script lang="ts">
-import { AsamBaseForm } from '@asam-ui/ui';
 import type {} from '@asam-ui/ui/i18n';
 /** Local message declarations travel with this single SFC. */
 declare module '@asam-ui/ui/i18n' {
@@ -159,7 +158,7 @@ import type { PropType } from 'vue';
 export default defineComponent({
 	name: 'TechAccountLogin',
 	inheritAttrs: false,
-	components: { AsamBaseForm, AsamInput, AsamPassword, AsamButton },
+	components: { AsamInput, AsamPassword, AsamButton },
 	props: {
 		authenticate: {
 			type: Function as PropType<
@@ -410,7 +409,7 @@ export default defineComponent({
 	--login-ink: var(--asam-color-text-primary, #242933);
 	--login-muted: var(--asam-color-text-secondary, #5d687a);
 	--login-line: var(--asam-color-border, #d5dbe2);
-	--login-accent: var(--asam-semantic-primary-foreground);
+	--login-accent: var(--asam-color-primary, #2e66ce);
 	box-sizing: border-box;
 	min-height: 100dvh;
 	padding: 40px max(32px, calc((100% - 1184px) / 2));
@@ -487,7 +486,7 @@ p {
 	font-size: 14px;
 	line-height: 1.5;
 }
-.login-field :deep(.el-input) {
+.login-field :deep(.asam-input) {
 	width: 100%;
 }
 .login-submit {
@@ -499,7 +498,7 @@ p {
 	margin: 0;
 }
 .login-error {
-	color: var(--asam-semantic-danger-foreground);
+	color: var(--asam-color-danger, #a12630);
 	overflow-wrap: anywhere;
 	font-size: 14px;
 }
@@ -514,7 +513,7 @@ p {
 	font-size: 14px;
 	color: var(--login-muted);
 }
-.login-alternate :deep(.el-button) {
+.login-alternate :deep(.asam-button) {
 	margin: 0;
 }
 .login-submit:focus-visible,
@@ -540,6 +539,29 @@ p {
 }
 
 .login-tech {
+	--login-canvas: #0c141f;
+	--login-surface: #152130;
+	--login-ink: #edf3fa;
+	--login-muted: #b2bfce;
+	--login-line: #37475a;
+	--login-accent: #8fc9f4;
+	--asam-color-text-primary: #edf3fa;
+	--asam-color-text-secondary: #b2bfce;
+	--asam-color-text-regular: #d2dce7;
+	--asam-color-surface-page: #0c141f;
+	--asam-color-surface: #152130;
+	--asam-color-surface-muted: #1b2c40;
+	--asam-color-surface-soft: #1b344e;
+	--asam-bg-color: #152130;
+	--asam-fill-color-blank: #152130;
+	--asam-text-color-primary: #edf3fa;
+	--asam-text-color-regular: #d2dce7;
+	--asam-text-color-placeholder: #adb9c8;
+	--asam-border-color: #566579;
+	--asam-color-primary: #91c9f2;
+	--asam-color-danger: #ffb2b9;
+	grid-template-columns: minmax(260px, 1fr) minmax(340px, 520px);
+	column-gap: 80px;
 	background-image:
 		linear-gradient(#8fc9f407 1px, transparent 1px),
 		linear-gradient(90deg, #8fc9f407 1px, transparent 1px);
@@ -555,7 +577,7 @@ header {
 	border: 1px solid var(--login-line);
 	border-radius: 24px;
 	background: var(--login-surface);
-	box-shadow: inset 0 0 0 6px color-mix(in srgb, var(--login-ink) 3%, transparent);
+	box-shadow: inset 0 0 0 6px #ffffff03;
 }
 .login-aside {
 	grid-column: 1;

@@ -80,7 +80,13 @@
 }
 
 .pro-docs
-	input[type='search']:not(.el-input__inner, .cd-demo-preview *, .el-overlay *, .el-popper *) {
+	input[type='search']:not(
+		[class~='el-input__inner'],
+		[class~='asam-input__inner'],
+		.cd-demo-preview *,
+		:is(.el-overlay, .asam-overlay) *,
+		:is(.el-popper, .asam-popper) *
+	) {
 	display: block;
 	width: 100%;
 	padding: 0.7rem;
@@ -91,17 +97,32 @@
 	border-radius: 0.35rem;
 }
 
-.pro-docs details:not(.cd-demo-preview *, .el-overlay *, .el-popper *) {
+.pro-docs
+	details:not(
+		.cd-demo-preview *,
+		:is(.el-overlay, .asam-overlay) *,
+		:is(.el-popper, .asam-popper) *
+	) {
 	margin: 1rem 0;
 	min-width: 0;
 }
 
-.pro-docs summary:not(.cd-demo-preview *, .el-overlay *, .el-popper *) {
+.pro-docs
+	summary:not(
+		.cd-demo-preview *,
+		:is(.el-overlay, .asam-overlay) *,
+		:is(.el-popper, .asam-popper) *
+	) {
 	cursor: pointer;
 	overflow-wrap: anywhere;
 }
 
-.pro-docs pre:not(.cd-demo-preview *, .el-overlay *, .el-popper *) {
+.pro-docs
+	pre:not(
+		.cd-demo-preview *,
+		:is(.el-overlay, .asam-overlay) *,
+		:is(.el-popper, .asam-popper) *
+	) {
 	max-width: 100%;
 	overflow: auto;
 	font-size: 0.8rem;
@@ -135,11 +156,6 @@
 	border: 1px solid var(--border);
 	border-radius: 12px;
 	background: var(--page);
-}
-
-.pro-template-card .pro-family-preview {
-	border: 0;
-	border-radius: 0;
 }
 
 .pro-template-card-body {
@@ -221,6 +237,11 @@
 	border-radius: 0.5rem;
 }
 
+.pro-template-card .pro-family-preview {
+	border: 0;
+	border-radius: 0;
+}
+
 .pro-docs .pro-preview-status {
 	position: absolute;
 	inset: 0;
@@ -252,8 +273,8 @@
 		[class^='el-'],
 		[class*=' el-'],
 		.cd-demo-preview *,
-		.el-overlay *,
-		.el-popper *
+		:is(.el-overlay, .asam-overlay) *,
+		:is(.el-popper, .asam-popper) *
 	) {
 	outline: 2px solid var(--asam-color-primary, #315eec);
 	outline-offset: 3px;
@@ -339,6 +360,144 @@
 .pro-filter-row [role='status'] {
 	padding-bottom: 6px;
 	color: var(--muted);
+}
+
+/* 延续正文内联分步申请的联系人、邮箱和可空备注宽度。 */
+[data-template-inline-mount][data-template-runtime='forms']
+	.forms-page[data-page='P07']
+	.forms-field:is([data-field='contact'], [data-field='email'], [data-field='nullable'])
+	> .asam-field
+	> .asam-input-control {
+	--asam-layout-control-width: 100%;
+}
+
+/* 保持 V2-037 正文内嵌筛选卡与官网独立预览的兼容样式一致。 */
+[data-template-inline-mount][data-template-runtime='visualization']
+	.viz-page
+	> .asam-pro-search-card-compact.asam-card {
+	border: 1px solid var(--asam-border-color-light);
+	border-radius: 4px;
+	background-color: var(--asam-fill-color-blank);
+}
+
+[data-template-inline-mount][data-template-runtime='visualization']
+	.viz-page
+	> .asam-pro-search-card-compact.asam-card
+	.asam-pro-search-actions
+	.asam-pro-message-button {
+	padding-block: var(--asam-space-xs, 4px);
+}
+
+/* 延续 V2-037 官网暗色内嵌预览的图例勾形颜色。 */
+html[data-theme='dark']
+	[data-template-inline-mount][data-template-runtime='visualization']
+	.viz-shell
+	.viz-chart
+	.asam-form-section
+	.asam-checkbox.asam-checkbox-item {
+	--asam-checkbox-checked-icon-color: var(--asam-color-white);
+}
+
+/* 延续官网分析工作区的指标卡边框和圆角。 */
+[data-template-inline-mount][data-template-runtime='analysis-workspace']
+	.analysis-page
+	> .analysis-metrics
+	> .asam-display-card.asam-card {
+	border: 1px solid var(--asam-border-color-light);
+	border-radius: 4px;
+}
+
+/* 延续 V2-037 指标卡描边及当前导航项的悬停填色。 */
+[data-template-inline-mount][data-template-runtime='visualization']
+	.viz-shell
+	> .viz-page
+	> .asam-card-group
+	> .asam-display-card.asam-card:has(.asam-statistic-card) {
+	border: 1px solid var(--asam-border-color-light);
+	border-radius: 4px;
+}
+
+[data-template-inline-mount][data-template-runtime='visualization']
+	.viz-shell
+	> nav
+	> .asam-button.is-text.is-has-bg[aria-current='page']:hover:not(.is-disabled, :active) {
+	background-color: var(--asam-color-surface-muted);
+}
+
+/* 延续官网分析工作区热门指标表的单元格间距。 */
+[data-template-inline-mount][data-template-runtime='analysis-workspace']
+	.analysis-page
+	> .analysis-equal-grid
+	> .analysis-section.asam-card
+	[class~='asam-table__el-table']
+	.cell {
+	padding-inline: 12px;
+	line-height: 23px;
+}
+
+/* 延续官网分析工作区内容卡片的边框和圆角。 */
+[data-template-inline-mount][data-template-runtime='analysis-workspace']
+	.analysis-page
+	> :is(.analysis-main-grid, .analysis-equal-grid)
+	> .analysis-section.asam-card {
+	border: 1px solid var(--asam-border-color-light);
+	border-radius: 4px;
+}
+
+/* 延续官网监控工作区两张图表卡的边框和圆角。 */
+[data-template-inline-mount][data-template-runtime='monitor-workspace']
+	.business-monitor
+	> :is(.monitor-main-grid, .monitor-equal-grid)
+	> .monitor-section.asam-card:has(.viz-chart) {
+	border: 1px solid var(--asam-border-color-light);
+	border-radius: 4px;
+}
+
+/* 恢复官网登录工作台大号账号和密码字段的发布间距。 */
+[data-template-inline-mount][data-template-runtime='login-workspace']
+	.login-workspace-panel
+	[class~='asam-form-item--large']:has(input:is([name='username'], [name='password'])) {
+	--asam-native-form-item-margin-bottom: 22px;
+}
+
+[data-template-inline-mount][data-template-runtime='login-workspace']
+	.login-workspace-panel
+	[class~='asam-form-item--large']
+	[class~='asam-input__wrapper']:has(> input:is([name='username'], [name='password'])) {
+	padding-inline: 15px;
+}
+
+/* 延续官网监控工作区目标进度和热门任务卡的边框和圆角。 */
+[data-template-inline-mount][data-template-runtime='monitor-workspace']
+	.business-monitor
+	> :is(.monitor-main-grid, .monitor-equal-grid)
+	> .monitor-section.asam-card:is(.monitor-goal, :has([class~='asam-table__el-table'])) {
+	border: 1px solid var(--asam-border-color-light);
+	border-radius: 4px;
+}
+
+/* 延续档案和资产目录在官网桌面内嵌预览中的卡片边框与圆角。 */
+@media (width >= 768px) {
+	[data-template-inline-mount]:is(
+			[data-template-runtime='basic-profile'],
+			[data-template-runtime='advanced-profile']
+		)
+		.basic-profile-page
+		:is(.profile-object, [data-profile-section='fields']).asam-card,
+	[data-template-inline-mount][data-template-runtime='crud']
+		.asam-crud
+		:is(.asam-crud-query, .asam-crud-content).asam-card {
+		border: 1px solid var(--asam-border-color-light);
+		border-radius: 4px;
+	}
+
+	/* 延续 Social 桌面内嵌预览中查询卡的发布圆角。 */
+	[data-template-inline-mount][data-template-runtime='social']
+		.social-page
+		.social-feed
+		.social-query.asam-pro-search-card-compact.asam-card {
+		border-radius: 4px;
+	}
 }
 
 .pro-preview-fallback {

@@ -3,8 +3,8 @@
 	"projects": [
 		{
 			"language": "ts",
-			"project": "https://asam-ui.cn/downloads/releases/c28986dde3665d302c3868cfd38a760391c7820b50824b8486a231486dc05612/pro/examples/templates/welcome.zip",
-			"source": "https://asam-ui.cn/downloads/releases/c28986dde3665d302c3868cfd38a760391c7820b50824b8486a231486dc05612/pro/examples/templates/welcome-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/welcome.zip",
+			"source": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/welcome-source.zip",
 			"files": [
 				{
 					"path": "templates/scaffold/app/AboutPage.vue",
@@ -13,13 +13,13 @@
 				},
 				{
 					"path": "templates/scaffold/app/App.vue",
-					"bytes": 6004,
-					"sha256": "9ae93e447b13e5cd70c8cbd1360c92ee134e203d6e74e6d4dbd20761cee86bdd"
+					"bytes": 6055,
+					"sha256": "dd93705cb2a9817ca1eb116154d86d87d8807823c96d9e3305a8bec8b73d99e3"
 				},
 				{
 					"path": "templates/scaffold/app/DataPage.vue",
-					"bytes": 7880,
-					"sha256": "bc88f0cdf8b9f0d812ea576704fec8f5f8099fd6662abbaa6c9ec9c536daab15"
+					"bytes": 7807,
+					"sha256": "83998905ceb33070da5b30c71604d99d15b773f9477adfb1a5ff292bba0dfc61"
 				},
 				{
 					"path": "templates/scaffold/app/I18n.ts",
@@ -28,18 +28,18 @@
 				},
 				{
 					"path": "templates/scaffold/app/I18nEn.ts",
-					"bytes": 6001,
-					"sha256": "31be30a6fb848ee99befbac9becde5d2cd838deb66a9892e01fd53e089ef976b"
+					"bytes": 5176,
+					"sha256": "c262df21a5cc3afde1d85e6f6c75f9f43f05b25b9df7b9f130b63178205eb4fb"
 				},
 				{
 					"path": "templates/scaffold/app/I18nParameters.ts",
-					"bytes": 4537,
-					"sha256": "173018fe34e3fff05d1e783d1fcecdc7d05a9fe7a723ac4b37e29ac9947931dd"
+					"bytes": 4144,
+					"sha256": "e75f31a07ae6c3fdbb97e7353055c86a22f33deca2220759a0eea65e411453d9"
 				},
 				{
 					"path": "templates/scaffold/app/I18nZh.ts",
-					"bytes": 5617,
-					"sha256": "d8dc3a3631a867a63f1e2c2950f7cdd264f1baca4764eb1b9b5644d1b985e46c"
+					"bytes": 4837,
+					"sha256": "f105376cd9bdc7dc7a5f6d046c281614025f1ae25fa47517c2105a195ea33513"
 				},
 				{
 					"path": "templates/scaffold/app/Mock.ts",
@@ -48,18 +48,13 @@
 				},
 				{
 					"path": "templates/scaffold/app/WelcomePage.vue",
-					"bytes": 6557,
-					"sha256": "5a5d83a013e288030e333d24f4c90538738ee255b085f4971056c05b9e33b317"
-				},
-				{
-					"path": "templates/scaffold/app/WorkspaceGuide.vue",
-					"bytes": 1615,
-					"sha256": "6ee75995145b034b9b86f0c3256f0cb9f675baa8028a386162df11e236057619"
+					"bytes": 6526,
+					"sha256": "5cfbc59f15310f2ddd1cc4d2899b6dec065f0031331f88a2ac510144cdf4ccb2"
 				},
 				{
 					"path": "templates/scaffold/app/application.ts",
-					"bytes": 6344,
-					"sha256": "cf209bb9f84de53d4dd74ae0355d40066b7a08edce3b26948056eda310b90b7a"
+					"bytes": 5590,
+					"sha256": "93e3bb572c94901de9c35b38952063c403ebb429c883aac3f477412e4053b153"
 				},
 				{
 					"path": "templates/scaffold/app/context.ts",
@@ -78,38 +73,38 @@
 				},
 				{
 					"path": "package.json",
-					"bytes": 1134,
-					"sha256": "72db51e6e66cdbe563130ffab3029a9fcbfda47385eaeb445ae80cc698f1ea45"
+					"bytes": 1124,
+					"sha256": "d5a7639d6f40db7c4925667a6f78a65a9f99854b535a663d5eba05dd6f516693"
 				},
 				{
 					"path": "pnpm-lock.yaml",
-					"bytes": 68309,
-					"sha256": "4b9547398483ea7fef2df08f9cb296c2951e8a21a940fb15801b46c5849762bf"
+					"bytes": 68716,
+					"sha256": "a423154910c4bb0a1b6fb9fde0f5a39ccec792efecb8bc86a38236cae7307e16"
 				},
 				{
-					"path": "vendor/ui-158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88.tgz",
-					"bytes": 1282110,
-					"sha256": "158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88"
+					"path": "vendor/ui-db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342.tgz",
+					"bytes": 1336246,
+					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
 				},
 				{
-					"path": "vendor/pro-f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e.tgz",
-					"bytes": 483458,
-					"sha256": "f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e"
+					"path": "vendor/pro-839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f.tgz",
+					"bytes": 531566,
+					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
 				},
 				{
-					"path": "vendor/yudao-6b6ea135b08cbd6d9f182f6e57b7ba4eb527d70ac8ba82b442be523dd735332c.tgz",
-					"bytes": 5208,
-					"sha256": "6b6ea135b08cbd6d9f182f6e57b7ba4eb527d70ac8ba82b442be523dd735332c"
+					"path": "vendor/yudao-c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55.tgz",
+					"bytes": 5378,
+					"sha256": "c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55"
 				},
 				{
-					"path": "vendor/icons-feec5d6e09a546ba2c2ded6d69fc138df9454859356a2ce07c0006be30af2f84.tgz",
-					"bytes": 114588,
-					"sha256": "feec5d6e09a546ba2c2ded6d69fc138df9454859356a2ce07c0006be30af2f84"
+					"path": "vendor/icons-1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1.tgz",
+					"bytes": 113418,
+					"sha256": "1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1"
 				},
 				{
-					"path": "vendor/maps-96e0cecc3cefeca5a504ba9228e79ff2d86458f79d2f53afcc90da0a0984a892.tgz",
-					"bytes": 105688,
-					"sha256": "96e0cecc3cefeca5a504ba9228e79ff2d86458f79d2f53afcc90da0a0984a892"
+					"path": "vendor/maps-1dc37acaf452821a29651dfa9764fda1204fefcb4ab0cffbc0975a8753c6176f.tgz",
+					"bytes": 105518,
+					"sha256": "1dc37acaf452821a29651dfa9764fda1204fefcb4ab0cffbc0975a8753c6176f"
 				},
 				{
 					"path": "pnpm-workspace.yaml",
@@ -165,13 +160,13 @@
 				},
 				{
 					"path": "templates/scaffold/app/App.vue",
-					"bytes": 6004,
-					"sha256": "9ae93e447b13e5cd70c8cbd1360c92ee134e203d6e74e6d4dbd20761cee86bdd"
+					"bytes": 6055,
+					"sha256": "dd93705cb2a9817ca1eb116154d86d87d8807823c96d9e3305a8bec8b73d99e3"
 				},
 				{
 					"path": "templates/scaffold/app/DataPage.vue",
-					"bytes": 7880,
-					"sha256": "bc88f0cdf8b9f0d812ea576704fec8f5f8099fd6662abbaa6c9ec9c536daab15"
+					"bytes": 7807,
+					"sha256": "83998905ceb33070da5b30c71604d99d15b773f9477adfb1a5ff292bba0dfc61"
 				},
 				{
 					"path": "templates/scaffold/app/I18n.ts",
@@ -180,18 +175,18 @@
 				},
 				{
 					"path": "templates/scaffold/app/I18nEn.ts",
-					"bytes": 6001,
-					"sha256": "31be30a6fb848ee99befbac9becde5d2cd838deb66a9892e01fd53e089ef976b"
+					"bytes": 5176,
+					"sha256": "c262df21a5cc3afde1d85e6f6c75f9f43f05b25b9df7b9f130b63178205eb4fb"
 				},
 				{
 					"path": "templates/scaffold/app/I18nParameters.ts",
-					"bytes": 4537,
-					"sha256": "173018fe34e3fff05d1e783d1fcecdc7d05a9fe7a723ac4b37e29ac9947931dd"
+					"bytes": 4144,
+					"sha256": "e75f31a07ae6c3fdbb97e7353055c86a22f33deca2220759a0eea65e411453d9"
 				},
 				{
 					"path": "templates/scaffold/app/I18nZh.ts",
-					"bytes": 5617,
-					"sha256": "d8dc3a3631a867a63f1e2c2950f7cdd264f1baca4764eb1b9b5644d1b985e46c"
+					"bytes": 4837,
+					"sha256": "f105376cd9bdc7dc7a5f6d046c281614025f1ae25fa47517c2105a195ea33513"
 				},
 				{
 					"path": "templates/scaffold/app/Mock.ts",
@@ -200,18 +195,13 @@
 				},
 				{
 					"path": "templates/scaffold/app/WelcomePage.vue",
-					"bytes": 6557,
-					"sha256": "5a5d83a013e288030e333d24f4c90538738ee255b085f4971056c05b9e33b317"
-				},
-				{
-					"path": "templates/scaffold/app/WorkspaceGuide.vue",
-					"bytes": 1615,
-					"sha256": "6ee75995145b034b9b86f0c3256f0cb9f675baa8028a386162df11e236057619"
+					"bytes": 6526,
+					"sha256": "5cfbc59f15310f2ddd1cc4d2899b6dec065f0031331f88a2ac510144cdf4ccb2"
 				},
 				{
 					"path": "templates/scaffold/app/application.ts",
-					"bytes": 6344,
-					"sha256": "cf209bb9f84de53d4dd74ae0355d40066b7a08edce3b26948056eda310b90b7a"
+					"bytes": 5590,
+					"sha256": "93e3bb572c94901de9c35b38952063c403ebb429c883aac3f477412e4053b153"
 				},
 				{
 					"path": "templates/scaffold/app/context.ts",
@@ -232,8 +222,8 @@
 		},
 		{
 			"language": "js",
-			"project": "https://asam-ui.cn/downloads/releases/c28986dde3665d302c3868cfd38a760391c7820b50824b8486a231486dc05612/pro/examples/templates/welcome-js.zip",
-			"source": "https://asam-ui.cn/downloads/releases/c28986dde3665d302c3868cfd38a760391c7820b50824b8486a231486dc05612/pro/examples/templates/welcome-js-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/welcome-js.zip",
+			"source": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/welcome-js-source.zip",
 			"files": [
 				{
 					"path": "templates/scaffold/app/AboutPage.vue",
@@ -242,13 +232,13 @@
 				},
 				{
 					"path": "templates/scaffold/app/App.vue",
-					"bytes": 5873,
-					"sha256": "e44b56d43d30b921017fa514bc6e2158e665e24507e35c61621d1e4a696215ef"
+					"bytes": 5899,
+					"sha256": "8aecee83ebeb6d5f7153dcda11ba33de9b5490387dbe5f01b646f77e3afcdfbb"
 				},
 				{
 					"path": "templates/scaffold/app/DataPage.vue",
-					"bytes": 7506,
-					"sha256": "acb447a132cd0a7a6f97e98f311b3b463ab8f0d49ae6c0f9ee60d821433fcb27"
+					"bytes": 7545,
+					"sha256": "937e6d2b6ae7071764cf56821ba3ab50af5c6f21b6b269ed317b232d4df14bc7"
 				},
 				{
 					"path": "templates/scaffold/app/I18n.js",
@@ -257,8 +247,8 @@
 				},
 				{
 					"path": "templates/scaffold/app/I18nEn.js",
-					"bytes": 5763,
-					"sha256": "0e848304d54e9953be64fb249c573733c2ce73d74d892935d5033d4e02e21b5d"
+					"bytes": 4938,
+					"sha256": "104c6c235a1b541589be20198e5f170120379a861c694cc623d3aca92d2203f7"
 				},
 				{
 					"path": "templates/scaffold/app/I18nParameters.js",
@@ -267,8 +257,8 @@
 				},
 				{
 					"path": "templates/scaffold/app/I18nZh.js",
-					"bytes": 5379,
-					"sha256": "2d61198aaa08c516d2cf742db9450e03c75047cf179a3002cfe888acf781f41a"
+					"bytes": 4599,
+					"sha256": "d1f234fab0732cded3e6d7893a9e43e2184f82339954c453cca528d37741f356"
 				},
 				{
 					"path": "templates/scaffold/app/Mock.js",
@@ -277,18 +267,13 @@
 				},
 				{
 					"path": "templates/scaffold/app/WelcomePage.vue",
-					"bytes": 6486,
-					"sha256": "13aa7c898c6fca053a6900bb27e4571560f0e4fbd2df402ed52175213781dec6"
-				},
-				{
-					"path": "templates/scaffold/app/WorkspaceGuide.vue",
-					"bytes": 1583,
-					"sha256": "fdcbee5e3748ade544e8e9aa12a529dd335d1d7c7cb58cec1aea37a171ba47af"
+					"bytes": 6455,
+					"sha256": "c7000da99373daf4ef848581dc7cd5a860789d7de2e3295633c9b2c8083679f0"
 				},
 				{
 					"path": "templates/scaffold/app/application.js",
-					"bytes": 5794,
-					"sha256": "6ddc56bb57fca638fc79dd00d907521a2372332c80a1da452c81bccef6197afc"
+					"bytes": 5058,
+					"sha256": "36b41a67e5d5af093aa93083d96bd324c3aaf8db392e266195f387aba62d3e6c"
 				},
 				{
 					"path": "templates/scaffold/app/context.js",
@@ -307,38 +292,38 @@
 				},
 				{
 					"path": "package.json",
-					"bytes": 1134,
-					"sha256": "72db51e6e66cdbe563130ffab3029a9fcbfda47385eaeb445ae80cc698f1ea45"
+					"bytes": 1124,
+					"sha256": "d5a7639d6f40db7c4925667a6f78a65a9f99854b535a663d5eba05dd6f516693"
 				},
 				{
 					"path": "pnpm-lock.yaml",
-					"bytes": 68309,
-					"sha256": "4b9547398483ea7fef2df08f9cb296c2951e8a21a940fb15801b46c5849762bf"
+					"bytes": 68716,
+					"sha256": "a423154910c4bb0a1b6fb9fde0f5a39ccec792efecb8bc86a38236cae7307e16"
 				},
 				{
-					"path": "vendor/ui-158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88.tgz",
-					"bytes": 1282110,
-					"sha256": "158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88"
+					"path": "vendor/ui-db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342.tgz",
+					"bytes": 1336246,
+					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
 				},
 				{
-					"path": "vendor/pro-f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e.tgz",
-					"bytes": 483458,
-					"sha256": "f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e"
+					"path": "vendor/pro-839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f.tgz",
+					"bytes": 531566,
+					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
 				},
 				{
-					"path": "vendor/yudao-6b6ea135b08cbd6d9f182f6e57b7ba4eb527d70ac8ba82b442be523dd735332c.tgz",
-					"bytes": 5208,
-					"sha256": "6b6ea135b08cbd6d9f182f6e57b7ba4eb527d70ac8ba82b442be523dd735332c"
+					"path": "vendor/yudao-c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55.tgz",
+					"bytes": 5378,
+					"sha256": "c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55"
 				},
 				{
-					"path": "vendor/icons-feec5d6e09a546ba2c2ded6d69fc138df9454859356a2ce07c0006be30af2f84.tgz",
-					"bytes": 114588,
-					"sha256": "feec5d6e09a546ba2c2ded6d69fc138df9454859356a2ce07c0006be30af2f84"
+					"path": "vendor/icons-1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1.tgz",
+					"bytes": 113418,
+					"sha256": "1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1"
 				},
 				{
-					"path": "vendor/maps-96e0cecc3cefeca5a504ba9228e79ff2d86458f79d2f53afcc90da0a0984a892.tgz",
-					"bytes": 105688,
-					"sha256": "96e0cecc3cefeca5a504ba9228e79ff2d86458f79d2f53afcc90da0a0984a892"
+					"path": "vendor/maps-1dc37acaf452821a29651dfa9764fda1204fefcb4ab0cffbc0975a8753c6176f.tgz",
+					"bytes": 105518,
+					"sha256": "1dc37acaf452821a29651dfa9764fda1204fefcb4ab0cffbc0975a8753c6176f"
 				},
 				{
 					"path": "pnpm-workspace.yaml",
@@ -394,13 +379,13 @@
 				},
 				{
 					"path": "templates/scaffold/app/App.vue",
-					"bytes": 5873,
-					"sha256": "e44b56d43d30b921017fa514bc6e2158e665e24507e35c61621d1e4a696215ef"
+					"bytes": 5899,
+					"sha256": "8aecee83ebeb6d5f7153dcda11ba33de9b5490387dbe5f01b646f77e3afcdfbb"
 				},
 				{
 					"path": "templates/scaffold/app/DataPage.vue",
-					"bytes": 7506,
-					"sha256": "acb447a132cd0a7a6f97e98f311b3b463ab8f0d49ae6c0f9ee60d821433fcb27"
+					"bytes": 7545,
+					"sha256": "937e6d2b6ae7071764cf56821ba3ab50af5c6f21b6b269ed317b232d4df14bc7"
 				},
 				{
 					"path": "templates/scaffold/app/I18n.js",
@@ -409,8 +394,8 @@
 				},
 				{
 					"path": "templates/scaffold/app/I18nEn.js",
-					"bytes": 5763,
-					"sha256": "0e848304d54e9953be64fb249c573733c2ce73d74d892935d5033d4e02e21b5d"
+					"bytes": 4938,
+					"sha256": "104c6c235a1b541589be20198e5f170120379a861c694cc623d3aca92d2203f7"
 				},
 				{
 					"path": "templates/scaffold/app/I18nParameters.js",
@@ -419,8 +404,8 @@
 				},
 				{
 					"path": "templates/scaffold/app/I18nZh.js",
-					"bytes": 5379,
-					"sha256": "2d61198aaa08c516d2cf742db9450e03c75047cf179a3002cfe888acf781f41a"
+					"bytes": 4599,
+					"sha256": "d1f234fab0732cded3e6d7893a9e43e2184f82339954c453cca528d37741f356"
 				},
 				{
 					"path": "templates/scaffold/app/Mock.js",
@@ -429,18 +414,13 @@
 				},
 				{
 					"path": "templates/scaffold/app/WelcomePage.vue",
-					"bytes": 6486,
-					"sha256": "13aa7c898c6fca053a6900bb27e4571560f0e4fbd2df402ed52175213781dec6"
-				},
-				{
-					"path": "templates/scaffold/app/WorkspaceGuide.vue",
-					"bytes": 1583,
-					"sha256": "fdcbee5e3748ade544e8e9aa12a529dd335d1d7c7cb58cec1aea37a171ba47af"
+					"bytes": 6455,
+					"sha256": "c7000da99373daf4ef848581dc7cd5a860789d7de2e3295633c9b2c8083679f0"
 				},
 				{
 					"path": "templates/scaffold/app/application.js",
-					"bytes": 5794,
-					"sha256": "6ddc56bb57fca638fc79dd00d907521a2372332c80a1da452c81bccef6197afc"
+					"bytes": 5058,
+					"sha256": "36b41a67e5d5af093aa93083d96bd324c3aaf8db392e266195f387aba62d3e6c"
 				},
 				{
 					"path": "templates/scaffold/app/context.js",

@@ -4,15 +4,15 @@
 		{
 			"id": "ui-basic",
 			"title": "基础中英切换",
-			"version": "2.0",
+			"version": "3.0",
 			"preview": "/pro/i18n-example.html?example=ui-basic",
 			"complete": "/pro/examples/i18n/ui-basic.zip",
 			"source": "/pro/examples/i18n/ui-basic-source.zip",
 			"packages": [
 				{
 					"name": "@asam-ui/ui",
-					"version": "2.0.1",
-					"sha256": "158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88"
+					"version": "3.0.0",
+					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
 				}
 			],
 			"files": [
@@ -33,28 +33,28 @@
 		{
 			"id": "ui-pro",
 			"title": "UI 与 Pro 同步切换",
-			"version": "2.0",
+			"version": "3.0",
 			"preview": "/pro/i18n-example.html?example=ui-pro",
 			"complete": "/pro/examples/i18n/ui-pro.zip",
 			"source": "/pro/examples/i18n/ui-pro-source.zip",
 			"packages": [
 				{
 					"name": "@asam-ui/ui",
-					"version": "2.0.1",
-					"sha256": "158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88"
+					"version": "3.0.0",
+					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
 				},
 				{
 					"name": "@asam-ui/pro",
-					"version": "2.0.1",
-					"sha256": "f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e"
+					"version": "3.0.0",
+					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
 				}
 			],
 			"files": [
 				{
 					"name": "App.vue",
 					"path": "/pro/examples/i18n/ui-pro/src/App.vue",
-					"bytes": 1160,
-					"sha256": "13fa517ee48d1c06e8a7d85e4fb725d08ba6205d8617513e1477386fff3889ec"
+					"bytes": 1161,
+					"sha256": "1883ae871e4b0051f5a87cc2c1b91ab0e30a091f825a570e9edabac2a7cb644b"
 				},
 				{
 					"name": "main.ts",
@@ -73,15 +73,15 @@
 		{
 			"id": "isolation",
 			"title": "嵌套与两个根隔离",
-			"version": "2.0",
+			"version": "3.0",
 			"preview": "/pro/i18n-example.html?example=isolation",
 			"complete": "/pro/examples/i18n/isolation.zip",
 			"source": "/pro/examples/i18n/isolation-source.zip",
 			"packages": [
 				{
 					"name": "@asam-ui/ui",
-					"version": "2.0.1",
-					"sha256": "158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88"
+					"version": "3.0.0",
+					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
 				}
 			],
 			"files": [
@@ -114,20 +114,20 @@
 		{
 			"id": "override",
 			"title": "只覆盖一条文案",
-			"version": "2.0",
+			"version": "3.0",
 			"preview": "/pro/i18n-example.html?example=override",
 			"complete": "/pro/examples/i18n/override.zip",
 			"source": "/pro/examples/i18n/override-source.zip",
 			"packages": [
 				{
 					"name": "@asam-ui/ui",
-					"version": "2.0.1",
-					"sha256": "158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88"
+					"version": "3.0.0",
+					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
 				},
 				{
 					"name": "@asam-ui/pro",
-					"version": "2.0.1",
-					"sha256": "f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e"
+					"version": "3.0.0",
+					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
 				}
 			],
 			"files": [
@@ -148,20 +148,20 @@
 		{
 			"id": "third-language",
 			"title": "注册第三语言",
-			"version": "2.0",
+			"version": "3.0",
 			"preview": "/pro/i18n-example.html?example=third-language",
 			"complete": "/pro/examples/i18n/third-language.zip",
 			"source": "/pro/examples/i18n/third-language-source.zip",
 			"packages": [
 				{
 					"name": "@asam-ui/ui",
-					"version": "2.0.1",
-					"sha256": "158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88"
+					"version": "3.0.0",
+					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
 				},
 				{
 					"name": "@asam-ui/pro",
-					"version": "2.0.1",
-					"sha256": "f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e"
+					"version": "3.0.0",
+					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
 				}
 			],
 			"files": [
@@ -182,20 +182,20 @@
 		{
 			"id": "host-bridge",
 			"title": "读取宿主业务语言",
-			"version": "2.0",
+			"version": "3.0",
 			"preview": "/pro/i18n-example.html?example=host-bridge",
 			"complete": "/pro/examples/i18n/host-bridge.zip",
 			"source": "/pro/examples/i18n/host-bridge-source.zip",
 			"packages": [
 				{
 					"name": "@asam-ui/ui",
-					"version": "2.0.1",
-					"sha256": "158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88"
+					"version": "3.0.0",
+					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
 				},
 				{
 					"name": "@asam-ui/pro",
-					"version": "2.0.1",
-					"sha256": "f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e"
+					"version": "3.0.0",
+					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
 				}
 			],
 			"files": [
@@ -222,20 +222,20 @@
 		{
 			"id": "preferences",
 			"title": "偏好持久化与恢复",
-			"version": "2.0",
+			"version": "3.0",
 			"preview": "/pro/i18n-example.html?example=preferences",
 			"complete": "/pro/examples/i18n/preferences.zip",
 			"source": "/pro/examples/i18n/preferences-source.zip",
 			"packages": [
 				{
 					"name": "@asam-ui/ui",
-					"version": "2.0.1",
-					"sha256": "158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88"
+					"version": "3.0.0",
+					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
 				},
 				{
 					"name": "@asam-ui/pro",
-					"version": "2.0.1",
-					"sha256": "f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e"
+					"version": "3.0.0",
+					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
 				}
 			],
 			"files": [
@@ -256,20 +256,20 @@
 		{
 			"id": "outside-message",
 			"title": "组件外已有消息",
-			"version": "2.0",
+			"version": "3.0",
 			"preview": "/pro/i18n-example.html?example=outside-message",
 			"complete": "/pro/examples/i18n/outside-message.zip",
 			"source": "/pro/examples/i18n/outside-message-source.zip",
 			"packages": [
 				{
 					"name": "@asam-ui/ui",
-					"version": "2.0.1",
-					"sha256": "158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88"
+					"version": "3.0.0",
+					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
 				},
 				{
 					"name": "@asam-ui/pro",
-					"version": "2.0.1",
-					"sha256": "f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e"
+					"version": "3.0.0",
+					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
 				}
 			],
 			"files": [
@@ -296,23 +296,23 @@
 		{
 			"id": "aria-long",
 			"title": "长英文与 ARIA",
-			"version": "2.0",
+			"version": "3.0",
 			"preview": "/pro/i18n-example.html?example=aria-long",
 			"complete": "/pro/examples/i18n/aria-long.zip",
 			"source": "/pro/examples/i18n/aria-long-source.zip",
 			"packages": [
 				{
 					"name": "@asam-ui/ui",
-					"version": "2.0.1",
-					"sha256": "158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88"
+					"version": "3.0.0",
+					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
 				}
 			],
 			"files": [
 				{
 					"name": "App.vue",
 					"path": "/pro/examples/i18n/aria-long/src/App.vue",
-					"bytes": 1430,
-					"sha256": "8663ee25e6ca0224a6e3de6f42b54c505a5eee6f51129cad744959ce0e7c1704"
+					"bytes": 1437,
+					"sha256": "5b13a76f5b84a3a9b319caf91c4c5a2a0335feea2a98c296e37b9803b2a2351d"
 				},
 				{
 					"name": "main.ts",
@@ -325,20 +325,20 @@
 		{
 			"id": "ssr",
 			"title": "SSR 核心接入",
-			"version": "2.0",
+			"version": "3.0",
 			"preview": "/pro/i18n-example.html?example=ssr",
 			"complete": "/pro/examples/i18n/ssr.zip",
 			"source": "/pro/examples/i18n/ssr-source.zip",
 			"packages": [
 				{
 					"name": "@asam-ui/ui",
-					"version": "2.0.1",
-					"sha256": "158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88"
+					"version": "3.0.0",
+					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
 				},
 				{
 					"name": "@asam-ui/pro",
-					"version": "2.0.1",
-					"sha256": "f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e"
+					"version": "3.0.0",
+					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
 				}
 			],
 			"files": [
@@ -395,13 +395,13 @@
 	"downloads": [
 		{
 			"path": "pro/examples/i18n/ui-basic.zip",
-			"bytes": 1421031,
-			"sha256": "f074ae246a08eb0bfca7f0de9f0293968090434f01244c4be3cc537995672734"
+			"bytes": 1360598,
+			"sha256": "854a7513cfdb1ce89aff4236213602ed2058fdcaf7a730151ab5fa5103a7eb52"
 		},
 		{
 			"path": "pro/examples/i18n/ui-basic-source.zip",
-			"bytes": 6712,
-			"sha256": "bb9ce499eac7d5fbb0d6cdeada6d60a5b4e1413a83863bcd25b7f94904bebe1d"
+			"bytes": 6857,
+			"sha256": "0244d93a6ab7973641e9cc5a5dcfbbc844a89d175747e528e8e3ddead3a2c518"
 		},
 		{
 			"path": "pro/examples/i18n/ui-basic/src/App.vue",
@@ -415,18 +415,18 @@
 		},
 		{
 			"path": "pro/examples/i18n/ui-pro.zip",
-			"bytes": 2016490,
-			"sha256": "baa7dcbe7bdbbe4f1df64cb945f9205346d3780ec706af0f9fee9532764c2a88"
+			"bytes": 2117545,
+			"sha256": "4e7db0b292d9f07eb593ac3cd5ce9340ecc798c5fdd883451de7ac78c95ca96a"
 		},
 		{
 			"path": "pro/examples/i18n/ui-pro-source.zip",
-			"bytes": 5150,
-			"sha256": "810a3f1b6bd6f58891bbde71a660b4d467fae088853d3eea630330ffe284ab2d"
+			"bytes": 5292,
+			"sha256": "3f4656017b0ea93c0aaafa50be237efc9f9b2eeb7ed3ed6eff9abab7b70b988d"
 		},
 		{
 			"path": "pro/examples/i18n/ui-pro/src/App.vue",
-			"bytes": 1160,
-			"sha256": "13fa517ee48d1c06e8a7d85e4fb725d08ba6205d8617513e1477386fff3889ec"
+			"bytes": 1161,
+			"sha256": "1883ae871e4b0051f5a87cc2c1b91ab0e30a091f825a570e9edabac2a7cb644b"
 		},
 		{
 			"path": "pro/examples/i18n/ui-pro/src/main.ts",
@@ -440,13 +440,13 @@
 		},
 		{
 			"path": "pro/examples/i18n/isolation.zip",
-			"bytes": 1421871,
-			"sha256": "cb3af93dfd13e2043501a9d30e86c3cf1830e76d400ac7b68c1b3ebb9fbefe48"
+			"bytes": 1361432,
+			"sha256": "70dd0db5b73ed76ba53c2e68b2109a747daa58777d42ec5647603e772cb74691"
 		},
 		{
 			"path": "pro/examples/i18n/isolation-source.zip",
-			"bytes": 7418,
-			"sha256": "8e4b6fe0341a53a48c64f99c6fd7d3cbf704ad2fbb534a0a00823e241c856f35"
+			"bytes": 7560,
+			"sha256": "70744d21ffb10b02469e2107bc8bef1f4c30df743bc212327750effbc894f894"
 		},
 		{
 			"path": "pro/examples/i18n/isolation/src/App.vue",
@@ -470,13 +470,13 @@
 		},
 		{
 			"path": "pro/examples/i18n/override.zip",
-			"bytes": 2015457,
-			"sha256": "c11a98a47179d9f655c0a34c657d1c22f61e0101ce9580a9fec299c9dc81da4e"
+			"bytes": 2116509,
+			"sha256": "400f6e2a99ad91a573c546bfea6b3922fd4b94864871851ec799508fadfc6dac"
 		},
 		{
 			"path": "pro/examples/i18n/override-source.zip",
-			"bytes": 4176,
-			"sha256": "d1f2093903a1c644a2a4f00fb2f721ea0cf37f29313f6503ddba9acda810e058"
+			"bytes": 4321,
+			"sha256": "f13ee7c59839b34b7acbe8ac247b05e28bc3b74bf908129eed494ad8f5a9fb41"
 		},
 		{
 			"path": "pro/examples/i18n/override/src/App.vue",
@@ -490,13 +490,13 @@
 		},
 		{
 			"path": "pro/examples/i18n/third-language.zip",
-			"bytes": 2015633,
-			"sha256": "3a126806a9ea7479c2fe03b1a6a142578d1a9c2e813fcc7c7a3da850194c5f4f"
+			"bytes": 2116683,
+			"sha256": "27cf749a9f3c4cde35701f2aaf87dbd4454ee79d8c59b4b01719147df60f79ed"
 		},
 		{
 			"path": "pro/examples/i18n/third-language-source.zip",
-			"bytes": 4351,
-			"sha256": "a0f42129db0aab982a7999e5f6e568f1ddd77d88e3aca13b7b344489e4312598"
+			"bytes": 4496,
+			"sha256": "ba8b40a02c9e0a914abc6cc993b3bfd28055fa0243d466f8f4a5b74c26750c9f"
 		},
 		{
 			"path": "pro/examples/i18n/third-language/src/App.vue",
@@ -510,13 +510,13 @@
 		},
 		{
 			"path": "pro/examples/i18n/host-bridge.zip",
-			"bytes": 2015867,
-			"sha256": "89e3b5cacf7eed067d3c100f7e25a8c10639161267ba19c911150cdb444274ee"
+			"bytes": 2116917,
+			"sha256": "bb39f35e1d61308c1d4e12d11c306be5b53cac34ade8aad4eac236fde5824d94"
 		},
 		{
 			"path": "pro/examples/i18n/host-bridge-source.zip",
-			"bytes": 4522,
-			"sha256": "300beb40c570ef1d7b79072c0494a0b23d2d960cffc6c7004096073e65118c10"
+			"bytes": 4666,
+			"sha256": "660401e58857bc3b7c8e0060821eaee9e8d7cd306eb1efbb5350db5ac5a88da0"
 		},
 		{
 			"path": "pro/examples/i18n/host-bridge/src/App.vue",
@@ -535,13 +535,13 @@
 		},
 		{
 			"path": "pro/examples/i18n/preferences.zip",
-			"bytes": 2015736,
-			"sha256": "e0238d807d6f67202e99611c8b7fc2eed79ec674be1a61beef8281ea111dc141"
+			"bytes": 2116788,
+			"sha256": "7bc39540db7f06f213e6292ce0d7719c7890bb9d4f8f6151202534681d2602c1"
 		},
 		{
 			"path": "pro/examples/i18n/preferences-source.zip",
-			"bytes": 4454,
-			"sha256": "47103b1aea3b218acbe9c3d288f28131b09c3eaf70e2ba785ca77b1a788f0cd7"
+			"bytes": 4599,
+			"sha256": "c51da533570cd522e1f36563b1c0a44361922598f560a62351d36f5a8981d144"
 		},
 		{
 			"path": "pro/examples/i18n/preferences/src/App.vue",
@@ -555,13 +555,13 @@
 		},
 		{
 			"path": "pro/examples/i18n/outside-message.zip",
-			"bytes": 2016071,
-			"sha256": "f32707b52af8f68a8f7c257b48b0e533794705b733aee5113701cd185d6cb857"
+			"bytes": 2117118,
+			"sha256": "b7a67d32b513ace03ddad3f2dff0fc3b02973ec2c3e59900c6cab295200d5877"
 		},
 		{
 			"path": "pro/examples/i18n/outside-message-source.zip",
-			"bytes": 4723,
-			"sha256": "e213e0af01a17e6ec33bc9e46efc6d65e4edd68712a46f1fc2a8db2c48688ac3"
+			"bytes": 4865,
+			"sha256": "954aef6596d6453df12ceeaf33e3cf5478813d2b5f2297804ef9ef072502b2e9"
 		},
 		{
 			"path": "pro/examples/i18n/outside-message/src/App.vue",
@@ -580,18 +580,18 @@
 		},
 		{
 			"path": "pro/examples/i18n/aria-long.zip",
-			"bytes": 1421237,
-			"sha256": "99530fefb416d63b8654a4a8ee3a08558ee94b583973183192130f9191d80243"
+			"bytes": 1360806,
+			"sha256": "b4778c17ed6722c267b32c124afd0963f68f0ca8fc622fd73816193a2c8a3dbc"
 		},
 		{
 			"path": "pro/examples/i18n/aria-long-source.zip",
-			"bytes": 6914,
-			"sha256": "34d1d3b5f2b9f23d35765d1dad033f9bd702c336f00151e701a9583e3b6dc84d"
+			"bytes": 7063,
+			"sha256": "d615175dd17d145e81a34f09263c7a133f9fb3a019ed81813f81360ba5951107"
 		},
 		{
 			"path": "pro/examples/i18n/aria-long/src/App.vue",
-			"bytes": 1430,
-			"sha256": "8663ee25e6ca0224a6e3de6f42b54c505a5eee6f51129cad744959ce0e7c1704"
+			"bytes": 1437,
+			"sha256": "5b13a76f5b84a3a9b319caf91c4c5a2a0335feea2a98c296e37b9803b2a2351d"
 		},
 		{
 			"path": "pro/examples/i18n/aria-long/src/main.ts",
@@ -600,13 +600,13 @@
 		},
 		{
 			"path": "pro/examples/i18n/ssr.zip",
-			"bytes": 2016158,
-			"sha256": "26714a9d107ad789693ef33d8510597174b04f4d4b2179e2955f7073dd65cb07"
+			"bytes": 2117208,
+			"sha256": "4e5326625d13101b06e87f91add226ff97cfdf5ef77172787cf16f6620fa6fd3"
 		},
 		{
 			"path": "pro/examples/i18n/ssr-source.zip",
-			"bytes": 4821,
-			"sha256": "4933e4229e119f5b0098dd756b69086bb8ff67a4b0fee042f2d9e015ce472b99"
+			"bytes": 4961,
+			"sha256": "c0ed1294a24e5af19ed2a4f4c2d8f856a5f08f81ead357f9dde72f91a545e6f3"
 		},
 		{
 			"path": "pro/examples/i18n/ssr/src/App.vue",

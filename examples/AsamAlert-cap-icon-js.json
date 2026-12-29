@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"sourceSha": "b3e4a5e99ac35eff00ca365312a0eb12844e1e0a",
+	"sourceSha": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
 	"entry": "Demo.vue",
 	"files": [
 		{
 			"name": "Demo.vue",
 			"sourcePath": "apps/website/examples/AsamAlert/cap-icon/js/Demo.vue",
-			"sha256": "8063b57b1f2d7fc9f21ec4ec7961379d0915bbf98439606808873ec94490e046",
-			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-ea19b69c68346ae3682eec73c4e79021d0e0179fb0ec80679c160424b9a004b1.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/ea19b69c68346ae3682eec73c4e79021d0e0179fb0ec80679c160424b9a004b1.txt\n-->\n<template>\n\t<div style=\"max-width: 600px\">\n\t\t<AsamAlert title=\"主要提示\" type=\"primary\" show-icon />\n\t\t<AsamAlert title=\"成功提示\" type=\"success\" show-icon />\n\t\t<AsamAlert title=\"信息提示\" type=\"info\" show-icon />\n\t\t<AsamAlert title=\"警告提示\" type=\"warning\" show-icon />\n\t\t<AsamAlert title=\"错误提示\" type=\"error\" show-icon />\n\t\t<AsamAlert title=\"带自定义图标的错误提示\" type=\"error\" show-icon>\n\t\t\t<template #icon>\n\t\t\t\t<Bell />\n\t\t\t</template>\n\t\t</AsamAlert>\n\t</div>\n</template>\n\n<script setup>\ndefineOptions({ name: 'AsamAlertCapIconDemo' });\nimport { AsamAlert } from '@asam-ui/ui';\nimport { Bell } from '@asam-ui/icons-vue';\n</script>\n\n<style scoped>\n.el-alert {\n\tmargin: 20px 0 0;\n}\n\n.el-alert:first-child {\n\tmargin: 0;\n}\n</style>\n",
-			"originalSourceSha256": "7ba1476a9a9d47d42fed7c4ae627531ca9728605a3021174ecfe8ce71cac8ffc",
+			"sha256": "7564fbb15b58e4bd99abc450b1f01944e8c4a95f10015bf27116381ecb9d54b3",
+			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-ea19b69c68346ae3682eec73c4e79021d0e0179fb0ec80679c160424b9a004b1.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/ea19b69c68346ae3682eec73c4e79021d0e0179fb0ec80679c160424b9a004b1.txt\n-->\n<template>\n\t<div style=\"max-width: 600px\">\n\t\t<AsamAlert title=\"主要提示\" type=\"primary\" show-icon />\n\t\t<AsamAlert title=\"成功提示\" type=\"success\" show-icon />\n\t\t<AsamAlert title=\"信息提示\" type=\"info\" show-icon />\n\t\t<AsamAlert title=\"警告提示\" type=\"warning\" show-icon />\n\t\t<AsamAlert title=\"错误提示\" type=\"error\" show-icon />\n\t\t<AsamAlert title=\"带自定义图标的错误提示\" type=\"error\" show-icon>\n\t\t\t<template #icon>\n\t\t\t\t<Bell />\n\t\t\t</template>\n\t\t</AsamAlert>\n\t</div>\n</template>\n\n<script setup>\ndefineOptions({ name: 'AsamAlertCapIconDemo' });\nimport { AsamAlert } from '@asam-ui/ui';\nimport { Bell } from '@asam-ui/icons-vue';\n</script>\n\n<style scoped>\n.asam-alert {\n\tmargin: 20px 0 0;\n}\n\n.asam-alert:first-child {\n\tmargin: 0;\n}\n</style>\n",
+			"originalSourceSha256": "73b03fe6103742a13c9bd4318581d9ec7cde0fac437fd948a8269afccc96d056",
 			"notice": {
 				"id": "ea19b69c68346ae3682eec73c4e79021d0e0179fb0ec80679c160424b9a004b1",
 				"url": "/licenses/source-notices/ea19b69c68346ae3682eec73c4e79021d0e0179fb0ec80679c160424b9a004b1.txt",

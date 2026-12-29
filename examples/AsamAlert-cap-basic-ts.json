@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"sourceSha": "b3e4a5e99ac35eff00ca365312a0eb12844e1e0a",
+	"sourceSha": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
 	"entry": "Demo.vue",
 	"files": [
 		{
 			"name": "Demo.vue",
 			"sourcePath": "apps/website/examples/AsamAlert/cap-basic/ts/Demo.vue",
-			"sha256": "430236fd448e23c30f9de47ac9d7bedd9ff304df2be3bf9728b1d28714ccb67a",
-			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-c27fcd63753734868ce46ae42b77a4e12a7d301387af7588c882bd2457f69aa2.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/c27fcd63753734868ce46ae42b77a4e12a7d301387af7588c882bd2457f69aa2.txt\n-->\n<template>\n\t<div style=\"max-width: 600px\">\n\t\t<AsamAlert title=\"主要提示\" type=\"primary\" />\n\t\t<AsamAlert title=\"成功提示\" type=\"success\" />\n\t\t<AsamAlert title=\"信息提示\" type=\"info\" />\n\t\t<AsamAlert title=\"警告提示\" type=\"warning\" />\n\t\t<AsamAlert title=\"错误提示\" type=\"error\" />\n\t</div>\n</template>\n\n<script lang=\"ts\" setup>\ndefineOptions({ name: 'AsamAlertCapBasicDemo' });\nimport { AsamAlert } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n.el-alert {\n\tmargin: 20px 0 0;\n}\n\n.el-alert:first-child {\n\tmargin: 0;\n}\n</style>\n",
-			"originalSourceSha256": "443a4b6fd3c649a0c4bcb4101524e2eaae43663bd838a83119532fc6e78fd521",
+			"sha256": "14f79d5cca5a6e856f3e832950c78900d774a7e366b643b32ce71a2219c3b3d0",
+			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-c27fcd63753734868ce46ae42b77a4e12a7d301387af7588c882bd2457f69aa2.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/c27fcd63753734868ce46ae42b77a4e12a7d301387af7588c882bd2457f69aa2.txt\n-->\n<template>\n\t<div style=\"max-width: 600px\">\n\t\t<AsamAlert title=\"主要提示\" type=\"primary\" />\n\t\t<AsamAlert title=\"成功提示\" type=\"success\" />\n\t\t<AsamAlert title=\"信息提示\" type=\"info\" />\n\t\t<AsamAlert title=\"警告提示\" type=\"warning\" />\n\t\t<AsamAlert title=\"错误提示\" type=\"error\" />\n\t</div>\n</template>\n\n<script lang=\"ts\" setup>\ndefineOptions({ name: 'AsamAlertCapBasicDemo' });\nimport { AsamAlert } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n.asam-alert {\n\tmargin: 20px 0 0;\n}\n\n.asam-alert:first-child {\n\tmargin: 0;\n}\n</style>\n",
+			"originalSourceSha256": "d1dcb6dc8d7f1143b3cb9d932c1c227a90612ccb2c142db5d49f9e7ff65439a1",
 			"notice": {
 				"id": "c27fcd63753734868ce46ae42b77a4e12a7d301387af7588c882bd2457f69aa2",
 				"url": "/licenses/source-notices/c27fcd63753734868ce46ae42b77a4e12a7d301387af7588c882bd2457f69aa2.txt",

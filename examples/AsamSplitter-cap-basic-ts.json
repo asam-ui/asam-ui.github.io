@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"sourceSha": "b3e4a5e99ac35eff00ca365312a0eb12844e1e0a",
+	"sourceSha": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
 	"entry": "Demo.vue",
 	"files": [
 		{
 			"name": "Demo.vue",
 			"sourcePath": "apps/website/examples/AsamSplitter/cap-basic/ts/Demo.vue",
-			"sha256": "632edb55fb59a6b9fcd3caf0d997f864f673e644f92f9e2c127df4c8ebdd0f4d",
-			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-d5a93174ba260a27fc0e15086e8371d579f6438184e421f5196847d83602455e.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/d5a93174ba260a27fc0e15086e8371d579f6438184e421f5196847d83602455e.txt\n-->\n<template>\n\t<div style=\"height: 250px; box-shadow: var(--el-border-color-light) 0 0 10px\">\n\t\t<AsamSplitter>\n\t\t\t<AsamSplitterPanel size=\"30%\">\n\t\t\t\t<div class=\"demo-panel\">1</div>\n\t\t\t</AsamSplitterPanel>\n\t\t\t<AsamSplitterPanel :min=\"200\">\n\t\t\t\t<div class=\"demo-panel\">2</div>\n\t\t\t</AsamSplitterPanel>\n\t\t</AsamSplitter>\n\t</div>\n</template>\n\n<script lang=\"ts\" setup>\ndefineOptions({ name: 'AsamSplitterCapBasicDemo' });\nimport { AsamSplitter, AsamSplitterPanel } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n.demo-panel {\n\tdisplay: flex;\n\talign-items: center;\n\tjustify-content: center;\n\theight: 100%;\n}\n</style>\n",
-			"originalSourceSha256": "a8de36d8094c80a2ef57026700d8919c31535db38b6d1f45646242a65ad7e50a",
+			"sha256": "44d198335ccfee60073f27fa743d58411a49daf87fe8c14d95a263587f39133d",
+			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-d5a93174ba260a27fc0e15086e8371d579f6438184e421f5196847d83602455e.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/d5a93174ba260a27fc0e15086e8371d579f6438184e421f5196847d83602455e.txt\n-->\n<template>\n\t<div style=\"height: 250px; box-shadow: var(--asam-border-color-light) 0 0 10px\">\n\t\t<AsamSplitter>\n\t\t\t<AsamSplitterPanel size=\"30%\">\n\t\t\t\t<div class=\"demo-panel\">1</div>\n\t\t\t</AsamSplitterPanel>\n\t\t\t<AsamSplitterPanel :min=\"200\">\n\t\t\t\t<div class=\"demo-panel\">2</div>\n\t\t\t</AsamSplitterPanel>\n\t\t</AsamSplitter>\n\t</div>\n</template>\n\n<script lang=\"ts\" setup>\ndefineOptions({ name: 'AsamSplitterCapBasicDemo' });\nimport { AsamSplitter, AsamSplitterPanel } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n.demo-panel {\n\tdisplay: flex;\n\talign-items: center;\n\tjustify-content: center;\n\theight: 100%;\n}\n</style>\n",
+			"originalSourceSha256": "d79959ab06ecb701339a50f98b163b5632991a24dc18b9c89b6e6c6e52ea2a92",
 			"notice": {
 				"id": "d5a93174ba260a27fc0e15086e8371d579f6438184e421f5196847d83602455e",
 				"url": "/licenses/source-notices/d5a93174ba260a27fc0e15086e8371d579f6438184e421f5196847d83602455e.txt",

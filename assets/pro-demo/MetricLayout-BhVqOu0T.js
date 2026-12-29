@@ -1,0 +1,1 @@
+import{Lr as e,cr as t,ir as n,zn as r}from"./Index-BBF6ARg2.js";function i(i){let a=e(1440),o=r(()=>a.value<700?1:a.value<1100?2:4),s;return t(()=>{let e=i.value;if(!e)return;let t=()=>{a.value=e.getBoundingClientRect().width};t(),s=new ResizeObserver(t),s.observe(e)}),n(()=>s?.disconnect()),{width:a,columns:o}}export{i as t};

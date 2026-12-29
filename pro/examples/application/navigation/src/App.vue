@@ -118,9 +118,10 @@ defineExpose({ controller, lifecycle });
 	gap: 8px;
 	padding: 12px;
 }
+
 .navigation-example {
-	background: var(--el-bg-color-page);
-	color: var(--el-text-color-primary);
+	background: var(--asam-bg-color-page);
+	color: var(--asam-text-color-primary);
 	min-height: 100%;
 }
 </style>

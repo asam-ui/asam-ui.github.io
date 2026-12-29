@@ -3,7 +3,7 @@
 	"packages": [
 		{
 			"package": "@asam-ui/ui",
-			"version": "2.0.1",
+			"version": "3.0.0",
 			"entry": "@asam-ui/ui/i18n",
 			"declaration": "dist/i18n/index.d.ts",
 			"entrySHA256": "5bf700731c804c6c94f13ac044af6f102bfee3922a2dceae2383c6f692c0a9c4",
@@ -168,7 +168,7 @@
 		},
 		{
 			"package": "@asam-ui/pro",
-			"version": "2.0.1",
+			"version": "3.0.0",
 			"entry": "@asam-ui/pro/i18n",
 			"declaration": "dist/i18n/index.d.ts",
 			"entrySHA256": "170fd3f348a8cef87148d84192ce3229984adb47418aaee0782b32b330661497",

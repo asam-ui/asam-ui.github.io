@@ -1,0 +1,1 @@
+import{Ir as e,Jn as t,Un as n,dr as r,qn as i}from"./i18n-CJTJI6vg-Cev93UWy.js";import{S as a}from"./components-D8Fdm-wW-BZrdzDpr.js";var o={class:`pro-example-stack`},s=t({name:`AsamNumberDisplayBasicExample`,__name:`Demo`,setup(t){return(t,s)=>(r(),n(`div`,o,[i(e(a),{value:12345.678,precision:2,prefix:`¥`,unit:`元`}),i(e(a),{value:.126,precision:3})]))}});export{s as default};

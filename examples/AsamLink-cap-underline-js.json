@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"sourceSha": "b3e4a5e99ac35eff00ca365312a0eb12844e1e0a",
+	"sourceSha": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
 	"entry": "Demo.vue",
 	"files": [
 		{
 			"name": "Demo.vue",
 			"sourcePath": "apps/website/examples/AsamLink/cap-underline/js/Demo.vue",
-			"sha256": "2b4c2ce291d4154a4e0811bcb2bf3ec932d71ba226c9d2dab172387a6c9c1a14",
-			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-b04113875cea0856e48110af4c2a07b6f74f012465081f914941c99db39e929c.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/b04113875cea0856e48110af4c2a07b6f74f012465081f914941c99db39e929c.txt\n-->\n<template>\n\t<div>\n\t\t<AsamLink>default</AsamLink>\n\t\t<AsamLink underline=\"always\">always</AsamLink>\n\t\t<AsamLink underline=\"hover\">hover</AsamLink>\n\t\t<AsamLink underline=\"never\">never</AsamLink>\n\t</div>\n</template>\n\n<script setup>\ndefineOptions({ name: 'AsamLinkCapUnderlineDemo' });\nimport { AsamLink } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n.el-link {\n\tmargin-right: 8px;\n}\n</style>\n",
-			"originalSourceSha256": "dbbadddd4b14e028c8cce218b9d2691efb3c39f66cd64ffb96ea056ca4d1be9f",
+			"sha256": "9da1bd53b827a93b434db3d844bd5a49cb2bf65864fa9cf2ba5423640690ccad",
+			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-b04113875cea0856e48110af4c2a07b6f74f012465081f914941c99db39e929c.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/b04113875cea0856e48110af4c2a07b6f74f012465081f914941c99db39e929c.txt\n-->\n<template>\n\t<div>\n\t\t<AsamLink>default</AsamLink>\n\t\t<AsamLink underline=\"always\">always</AsamLink>\n\t\t<AsamLink underline=\"hover\">hover</AsamLink>\n\t\t<AsamLink underline=\"never\">never</AsamLink>\n\t</div>\n</template>\n\n<script setup>\ndefineOptions({ name: 'AsamLinkCapUnderlineDemo' });\nimport { AsamLink } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n.asam-link {\n\tmargin-right: 8px;\n}\n</style>\n",
+			"originalSourceSha256": "4a1ee07773c1d925f5fed2c00b7aaf074bdbf49eb8917a0915fbe2cc79464b00",
 			"notice": {
 				"id": "b04113875cea0856e48110af4c2a07b6f74f012465081f914941c99db39e929c",
 				"url": "/licenses/source-notices/b04113875cea0856e48110af4c2a07b6f74f012465081f914941c99db39e929c.txt",

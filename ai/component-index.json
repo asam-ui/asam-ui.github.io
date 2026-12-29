@@ -1,6 +1,6 @@
 {
-	"version": "2.0.1",
-	"docsVersion": "b3e4a5e99ac35eff00ca365312a0eb12844e1e0a",
+	"version": "3.0.0",
+	"docsVersion": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
 	"exports": {
 		".": {
 			"types": "./dist/index.d.ts",
@@ -1614,7 +1614,7 @@
 			"kind": "component",
 			"category": "数据展示",
 			"input": "apps/website/content/components/AsamTable.json",
-			"bodySha256": "3e28568895e05bfd2a79fca2c232d50d32e2a2d182a093cddf010c3f17004c3c",
+			"bodySha256": "b3cee15b11fb2dfd2cde508b6eec3654c3c98c3413b6e9d156ef1d77b876a465",
 			"api": [
 				{
 					"kind": "types",
@@ -3030,7 +3030,7 @@
 			"kind": "component",
 			"category": "虚拟滚动",
 			"input": "apps/website/content/components/AsamDynamicSizeGrid.json",
-			"bodySha256": "eb253149066b6cfd54abd1c1909a504b52d0a9ad856093d88f48223e309c0c41",
+			"bodySha256": "35291eacc928c89637bd18d1a4dee89b6696b252752e0524c09b3acad909e6f7",
 			"api": [
 				{
 					"kind": "props",
@@ -8212,7 +8212,7 @@
 			"kind": "service",
 			"category": "服务",
 			"input": "apps/website/content/components/AsamNotification.json",
-			"bodySha256": "7091671dfbe8c7a66efe6b645cf3ab435b73dbd696a8525191c37ca6579da520",
+			"bodySha256": "a24d641452ceae792d9bd7f70b7acfe8ddf81fe3ec32c62ae68874ab16f0bc05",
 			"api": [
 				{
 					"kind": "service",
@@ -10213,7 +10213,7 @@
 			"kind": "component",
 			"category": "选择与表单",
 			"input": "apps/website/content/components/AsamDateTimePicker.json",
-			"bodySha256": "e9797f93d6726510ec12c4578b7e7d4eab12bc7653db3f25689a185654782129",
+			"bodySha256": "53d156479a2ba614a1a7697eec32b97b8b739ed212e4a14f20655369baaf8014",
 			"api": [
 				{
 					"kind": "props",
@@ -10242,7 +10242,6 @@
 			],
 			"related": [
 				"AsamDatePicker",
-				"AsamDateTimeRangePicker",
 				"AsamConfigProvider"
 			],
 			"demos": [
@@ -10258,7 +10257,7 @@
 			"kind": "component",
 			"category": "选择与表单",
 			"input": "apps/website/content/components/AsamDateTimeRangePicker.json",
-			"bodySha256": "5f33e53357976fa142491152c183516e4123dfa2b44fc02a2372855c746c95fb",
+			"bodySha256": "5592dee258e1fdaefeeb3e07dfe3b3a25d16beb8fbe675e1464cb8a5ce783165",
 			"api": [
 				{
 					"kind": "props",
@@ -10285,7 +10284,6 @@
 			"inherits": [],
 			"related": [
 				"AsamDatePicker",
-				"AsamDateTimePicker",
 				"AsamConfigProvider"
 			],
 			"demos": [
@@ -10552,7 +10550,7 @@
 			"kind": "component",
 			"category": "数据组件",
 			"input": "apps/website/content/components/AsamDictSelect.json",
-			"bodySha256": "e8d5b3c05f6ada3df2554695f5f636f180e0f2cd42ea57cef2409e0e31c0597e",
+			"bodySha256": "17351ab7a4c75eb963230b86f7368135a527fd1cea52f4dd3b8996c2458ed103",
 			"api": [
 				{
 					"kind": "props",

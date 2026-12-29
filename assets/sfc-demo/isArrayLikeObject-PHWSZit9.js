@@ -1,0 +1,1 @@
+import{Cr as e,Er as t,_r as n,jr as r,vr as i}from"./sfc-demo.js";function a(n,r){return e(i(n,r,t),n+``)}function o(e){return r(e)&&n(e)}export{a as n,o as t};

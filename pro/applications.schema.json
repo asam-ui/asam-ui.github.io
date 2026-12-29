@@ -3,6 +3,7 @@
 	"id": "applications",
 	"productRoute": "/list/search/applications",
 	"components": [
+		"AsamSearchForm",
 		"AsamCard",
 		"AsamProList",
 		"AsamInput",

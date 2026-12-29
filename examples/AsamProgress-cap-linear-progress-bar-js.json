@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"sourceSha": "b3e4a5e99ac35eff00ca365312a0eb12844e1e0a",
+	"sourceSha": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
 	"entry": "Demo.vue",
 	"files": [
 		{
 			"name": "Demo.vue",
 			"sourcePath": "apps/website/examples/AsamProgress/cap-linear-progress-bar/js/Demo.vue",
-			"sha256": "bea698a77508cc5cf661f7c2399c1c0df691e8e55665d287afa4e703a14e50b0",
-			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-f73ca26514349f807ef044d6c1644408b43ad98e3f4dbfd997c0bb448ed1ef04.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/f73ca26514349f807ef044d6c1644408b43ad98e3f4dbfd997c0bb448ed1ef04.txt\n-->\n<template>\n\t<div class=\"demo-progress\">\n\t\t<AsamProgress :percentage=\"50\" />\n\t\t<AsamProgress :percentage=\"100\" :format=\"format\" />\n\t\t<AsamProgress :percentage=\"100\" status=\"success\" />\n\t\t<AsamProgress :percentage=\"100\" status=\"warning\" />\n\t\t<AsamProgress :percentage=\"50\" status=\"exception\" />\n\t</div>\n</template>\n\n<script setup>\ndefineOptions({ name: 'AsamProgressCapLinearProgressBarDemo' });\nimport { AsamProgress } from '@asam-ui/ui';\nconst format = (percentage) => (percentage === 100 ? '完整进度' : `${percentage}%`);\n</script>\n\n<style scoped>\n/* stylelint-disable selector-class-pattern -- Base-component BEM selectors are required for this demonstration. */\n\n.demo-progress .el-progress--line {\n\tmargin-bottom: 15px;\n\tmax-width: 600px;\n}\n\n/* stylelint-enable selector-class-pattern */\n</style>\n",
-			"originalSourceSha256": "143c2df816c91c47a1186fbefd5a196a078597b2b17edaa72b1da818bb83c417",
+			"sha256": "0a878afeb248b4547e3cf85124c488817829885da3c5fedc0fe37e45d7530692",
+			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-f73ca26514349f807ef044d6c1644408b43ad98e3f4dbfd997c0bb448ed1ef04.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/f73ca26514349f807ef044d6c1644408b43ad98e3f4dbfd997c0bb448ed1ef04.txt\n-->\n<template>\n\t<div class=\"demo-progress\">\n\t\t<AsamProgress :percentage=\"50\" />\n\t\t<AsamProgress :percentage=\"100\" :format=\"format\" />\n\t\t<AsamProgress :percentage=\"100\" status=\"success\" />\n\t\t<AsamProgress :percentage=\"100\" status=\"warning\" />\n\t\t<AsamProgress :percentage=\"50\" status=\"exception\" />\n\t</div>\n</template>\n\n<script setup>\ndefineOptions({ name: 'AsamProgressCapLinearProgressBarDemo' });\nimport { AsamProgress } from '@asam-ui/ui';\nconst format = (percentage) => (percentage === 100 ? '完整进度' : `${percentage}%`);\n</script>\n\n<style scoped>\n/* stylelint-disable selector-class-pattern -- Base-component BEM selectors are required for this demonstration. */\n\n.demo-progress .asam-progress--line {\n\tmargin-bottom: 15px;\n\tmax-width: 600px;\n}\n\n/* stylelint-enable selector-class-pattern */\n</style>\n",
+			"originalSourceSha256": "a1ff008fc35e9207270dddae75910cc39f147a63158f6b53ca2baf3f6589279f",
 			"notice": {
 				"id": "f73ca26514349f807ef044d6c1644408b43ad98e3f4dbfd997c0bb448ed1ef04",
 				"url": "/licenses/source-notices/f73ca26514349f807ef044d6c1644408b43ad98e3f4dbfd997c0bb448ed1ef04.txt",

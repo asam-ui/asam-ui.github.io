@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"sourceSha": "b3e4a5e99ac35eff00ca365312a0eb12844e1e0a",
+	"sourceSha": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
 	"entry": "Demo.vue",
 	"files": [
 		{
 			"name": "Demo.vue",
 			"sourcePath": "apps/website/examples/AsamProgress/cap-internal-percentage/ts/Demo.vue",
-			"sha256": "5a8b66fe4d287de7ff4308fb5bff363ecb9b7db7a58f12e157cd1503c6d5e87e",
-			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-0e5cc3c25fd1943c9f566a5a7052dac338f184e5f17192f00edf254bbfba049c.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/0e5cc3c25fd1943c9f566a5a7052dac338f184e5f17192f00edf254bbfba049c.txt\n-->\n<template>\n\t<div class=\"demo-progress\">\n\t\t<AsamProgress :text-inside=\"true\" :stroke-width=\"26\" :percentage=\"70\" />\n\t\t<AsamProgress :text-inside=\"true\" :stroke-width=\"24\" :percentage=\"100\" status=\"success\" />\n\t\t<AsamProgress :text-inside=\"true\" :stroke-width=\"22\" :percentage=\"80\" status=\"warning\" />\n\t\t<AsamProgress :text-inside=\"true\" :stroke-width=\"20\" :percentage=\"50\" status=\"exception\" />\n\t</div>\n</template>\n\n<script lang=\"ts\" setup>\ndefineOptions({ name: 'AsamProgressCapInternalPercentageDemo' });\nimport { AsamProgress } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n/* stylelint-disable selector-class-pattern -- Base-component BEM selectors are required for this demonstration. */\n\n.demo-progress .el-progress--line {\n\tmargin-bottom: 15px;\n\tmax-width: 600px;\n}\n\n/* stylelint-enable selector-class-pattern */\n</style>\n",
-			"originalSourceSha256": "69bea5c6275f2406cfd0f737ed859aa0614b7bf2629a4362c6049f272093d00e",
+			"sha256": "30eece53d9d88b98a995c65e1a90c3d67622771942a1595d97378c4c00af7727",
+			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-0e5cc3c25fd1943c9f566a5a7052dac338f184e5f17192f00edf254bbfba049c.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/0e5cc3c25fd1943c9f566a5a7052dac338f184e5f17192f00edf254bbfba049c.txt\n-->\n<template>\n\t<div class=\"demo-progress\">\n\t\t<AsamProgress :text-inside=\"true\" :stroke-width=\"26\" :percentage=\"70\" />\n\t\t<AsamProgress :text-inside=\"true\" :stroke-width=\"24\" :percentage=\"100\" status=\"success\" />\n\t\t<AsamProgress :text-inside=\"true\" :stroke-width=\"22\" :percentage=\"80\" status=\"warning\" />\n\t\t<AsamProgress :text-inside=\"true\" :stroke-width=\"20\" :percentage=\"50\" status=\"exception\" />\n\t</div>\n</template>\n\n<script lang=\"ts\" setup>\ndefineOptions({ name: 'AsamProgressCapInternalPercentageDemo' });\nimport { AsamProgress } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n/* stylelint-disable selector-class-pattern -- Base-component BEM selectors are required for this demonstration. */\n\n.demo-progress .asam-progress--line {\n\tmargin-bottom: 15px;\n\tmax-width: 600px;\n}\n\n/* stylelint-enable selector-class-pattern */\n</style>\n",
+			"originalSourceSha256": "14b6a1d6fef595f3b46bd7e0bedef022e66630910e90057cb77252ffbdb7ec1c",
 			"notice": {
 				"id": "0e5cc3c25fd1943c9f566a5a7052dac338f184e5f17192f00edf254bbfba049c",
 				"url": "/licenses/source-notices/0e5cc3c25fd1943c9f566a5a7052dac338f184e5f17192f00edf254bbfba049c.txt",

@@ -1,0 +1,1 @@
+import"./vue.esm-bundler-5NdF0u5k.js";import{i as e,u as t}from"./sfc-demo.js";var n=Object.assign(e(t),{install(e){e.component(`AsamCollapseTransition`,n)}});export{n as t};

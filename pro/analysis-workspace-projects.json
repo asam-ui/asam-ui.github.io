@@ -3,8 +3,8 @@
 	"projects": [
 		{
 			"language": "ts",
-			"project": "https://asam-ui.cn/downloads/releases/c28986dde3665d302c3868cfd38a760391c7820b50824b8486a231486dc05612/pro/examples/templates/analysis-workspace.zip",
-			"source": "https://asam-ui.cn/downloads/releases/c28986dde3665d302c3868cfd38a760391c7820b50824b8486a231486dc05612/pro/examples/templates/analysis-workspace-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/analysis-workspace.zip",
+			"source": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/analysis-workspace-source.zip",
 			"files": [
 				{
 					"path": "templates/cards/Models.ts",
@@ -12,19 +12,14 @@
 					"sha256": "3b5a0b60d364837b906d7237ba20455efbaaaada8fd9cafd1c43b1a14ada1f14"
 				},
 				{
-					"path": "templates/dashboard/MetricLayout.ts",
-					"bytes": 681,
-					"sha256": "cb9a2f7daf82391c043a43a47b2931026e737d939f5db284430565ce3875b6bb"
-				},
-				{
 					"path": "templates/dashboard/analysis/AnalysisPage.vue",
-					"bytes": 9919,
-					"sha256": "c1aefe81f91bba44f6b4128827232228c3610c62a7d3caea8ee75c5731f7bbd8"
+					"bytes": 9918,
+					"sha256": "793201ea375858821d0f7b8186e24946a8b27b5b30fb1c105253f74d8ddbf0e8"
 				},
 				{
 					"path": "templates/dashboard/analysis/App.vue",
 					"bytes": 6028,
-					"sha256": "bed9e9a6d66965e33b37472d683ffdca8f938509c96b4c5b43e640947b818893"
+					"sha256": "d34e5606592219df2fdcb30636f1c1b7a45edb49f41b7aaf8b8c9d40f21ebc79"
 				},
 				{
 					"path": "templates/dashboard/analysis/Data.ts",
@@ -40,6 +35,11 @@
 					"path": "templates/dashboard/analysis/I18n.ts",
 					"bytes": 3646,
 					"sha256": "967bf1a4617a01fa2fa34cd90300188eed88bc84ee1cd200c03467791ce367b3"
+				},
+				{
+					"path": "templates/dashboard/analysis/MetricLayout.ts",
+					"bytes": 681,
+					"sha256": "cb9a2f7daf82391c043a43a47b2931026e737d939f5db284430565ce3875b6bb"
 				},
 				{
 					"path": "templates/dashboard/analysis/State.ts",
@@ -58,8 +58,8 @@
 				},
 				{
 					"path": "templates/visualization/ChartHost.vue",
-					"bytes": 11011,
-					"sha256": "29fa4c68e15a641e2e731cc809869887e0677397dedd77e8c87f12802006c2cb"
+					"bytes": 11014,
+					"sha256": "64ffbf444bbdc0df4ef5be11e1ff346cd0c4c14aac9dbfe3330aee88d56453ce"
 				},
 				{
 					"path": "templates/visualization/Data.ts",
@@ -78,8 +78,8 @@
 				},
 				{
 					"path": "templates/visualization/Style.css",
-					"bytes": 4416,
-					"sha256": "0502afbd011c9c51958eef046ad2f79b20f1b22d2bcc313afe9724cf2b5bfd45"
+					"bytes": 4712,
+					"sha256": "8e8b99992c08e1d0179535d7cd44d9b3e18ec5548d265e8dad08839c1c639e3e"
 				},
 				{
 					"path": "templates/visualization/Types.ts",
@@ -118,38 +118,38 @@
 				},
 				{
 					"path": "package.json",
-					"bytes": 1134,
-					"sha256": "72db51e6e66cdbe563130ffab3029a9fcbfda47385eaeb445ae80cc698f1ea45"
+					"bytes": 1124,
+					"sha256": "d5a7639d6f40db7c4925667a6f78a65a9f99854b535a663d5eba05dd6f516693"
 				},
 				{
 					"path": "pnpm-lock.yaml",
-					"bytes": 68309,
-					"sha256": "4b9547398483ea7fef2df08f9cb296c2951e8a21a940fb15801b46c5849762bf"
+					"bytes": 68716,
+					"sha256": "a423154910c4bb0a1b6fb9fde0f5a39ccec792efecb8bc86a38236cae7307e16"
 				},
 				{
-					"path": "vendor/ui-158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88.tgz",
-					"bytes": 1282110,
-					"sha256": "158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88"
+					"path": "vendor/ui-db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342.tgz",
+					"bytes": 1336246,
+					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
 				},
 				{
-					"path": "vendor/pro-f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e.tgz",
-					"bytes": 483458,
-					"sha256": "f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e"
+					"path": "vendor/pro-839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f.tgz",
+					"bytes": 531566,
+					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
 				},
 				{
-					"path": "vendor/yudao-6b6ea135b08cbd6d9f182f6e57b7ba4eb527d70ac8ba82b442be523dd735332c.tgz",
-					"bytes": 5208,
-					"sha256": "6b6ea135b08cbd6d9f182f6e57b7ba4eb527d70ac8ba82b442be523dd735332c"
+					"path": "vendor/yudao-c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55.tgz",
+					"bytes": 5378,
+					"sha256": "c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55"
 				},
 				{
-					"path": "vendor/icons-feec5d6e09a546ba2c2ded6d69fc138df9454859356a2ce07c0006be30af2f84.tgz",
-					"bytes": 114588,
-					"sha256": "feec5d6e09a546ba2c2ded6d69fc138df9454859356a2ce07c0006be30af2f84"
+					"path": "vendor/icons-1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1.tgz",
+					"bytes": 113418,
+					"sha256": "1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1"
 				},
 				{
-					"path": "vendor/maps-96e0cecc3cefeca5a504ba9228e79ff2d86458f79d2f53afcc90da0a0984a892.tgz",
-					"bytes": 105688,
-					"sha256": "96e0cecc3cefeca5a504ba9228e79ff2d86458f79d2f53afcc90da0a0984a892"
+					"path": "vendor/maps-1dc37acaf452821a29651dfa9764fda1204fefcb4ab0cffbc0975a8753c6176f.tgz",
+					"bytes": 105518,
+					"sha256": "1dc37acaf452821a29651dfa9764fda1204fefcb4ab0cffbc0975a8753c6176f"
 				},
 				{
 					"path": "pnpm-workspace.yaml",
@@ -200,8 +200,8 @@
 		},
 		{
 			"language": "js",
-			"project": "https://asam-ui.cn/downloads/releases/c28986dde3665d302c3868cfd38a760391c7820b50824b8486a231486dc05612/pro/examples/templates/analysis-workspace-js.zip",
-			"source": "https://asam-ui.cn/downloads/releases/c28986dde3665d302c3868cfd38a760391c7820b50824b8486a231486dc05612/pro/examples/templates/analysis-workspace-js-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/analysis-workspace-js.zip",
+			"source": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/analysis-workspace-js-source.zip",
 			"files": [
 				{
 					"path": "templates/cards/Models.js",
@@ -209,19 +209,14 @@
 					"sha256": "abccaaa889a5732f556ae38ceb3a6975d02360555f65b3c5c4cd99977c73d841"
 				},
 				{
-					"path": "templates/dashboard/MetricLayout.js",
-					"bytes": 583,
-					"sha256": "935bcebc43297de463ea8da20c7afd0dbda5fcc2da7d37df8f7cfebe3897223c"
-				},
-				{
 					"path": "templates/dashboard/analysis/AnalysisPage.vue",
-					"bytes": 9626,
-					"sha256": "f6d2200d18a16d568c974a71a5b2aa46e76a85a1a4ae31aa7e46498239471a8d"
+					"bytes": 9625,
+					"sha256": "c5513a9674bc219be6041674d15e2be240df9c44a5ffc39ca368197eb6a66fc9"
 				},
 				{
 					"path": "templates/dashboard/analysis/App.vue",
 					"bytes": 5937,
-					"sha256": "d1ed1ffba4ce8ef0145bfc0f86dc961d5c3b0ce1ed29bd658d9d1d42e1c1b2f9"
+					"sha256": "b6fae6d7ac15f69a20cc7a33a8ed294e5e63d547e62b1bae62fec68cb81238bc"
 				},
 				{
 					"path": "templates/dashboard/analysis/Data.js",
@@ -237,6 +232,11 @@
 					"path": "templates/dashboard/analysis/I18n.js",
 					"bytes": 3157,
 					"sha256": "09e67ee9f632a9de0ea688c5ea0a477a25a3a9321141f9a2bf4c433563e0aa98"
+				},
+				{
+					"path": "templates/dashboard/analysis/MetricLayout.js",
+					"bytes": 583,
+					"sha256": "935bcebc43297de463ea8da20c7afd0dbda5fcc2da7d37df8f7cfebe3897223c"
 				},
 				{
 					"path": "templates/dashboard/analysis/State.js",
@@ -255,8 +255,8 @@
 				},
 				{
 					"path": "templates/visualization/ChartHost.vue",
-					"bytes": 10754,
-					"sha256": "f741012309668a994dac472399ccb7b275593e886edad9e5ae33aeff05ad3f03"
+					"bytes": 10757,
+					"sha256": "6d82f8f2994062fd44122638c352d2060aebdfa34fb51586e413b5a5024a79ba"
 				},
 				{
 					"path": "templates/visualization/Data.js",
@@ -275,8 +275,8 @@
 				},
 				{
 					"path": "templates/visualization/Style.css",
-					"bytes": 4416,
-					"sha256": "0502afbd011c9c51958eef046ad2f79b20f1b22d2bcc313afe9724cf2b5bfd45"
+					"bytes": 4712,
+					"sha256": "8e8b99992c08e1d0179535d7cd44d9b3e18ec5548d265e8dad08839c1c639e3e"
 				},
 				{
 					"path": "templates/visualization/Types.js",
@@ -315,38 +315,38 @@
 				},
 				{
 					"path": "package.json",
-					"bytes": 1134,
-					"sha256": "72db51e6e66cdbe563130ffab3029a9fcbfda47385eaeb445ae80cc698f1ea45"
+					"bytes": 1124,
+					"sha256": "d5a7639d6f40db7c4925667a6f78a65a9f99854b535a663d5eba05dd6f516693"
 				},
 				{
 					"path": "pnpm-lock.yaml",
-					"bytes": 68309,
-					"sha256": "4b9547398483ea7fef2df08f9cb296c2951e8a21a940fb15801b46c5849762bf"
+					"bytes": 68716,
+					"sha256": "a423154910c4bb0a1b6fb9fde0f5a39ccec792efecb8bc86a38236cae7307e16"
 				},
 				{
-					"path": "vendor/ui-158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88.tgz",
-					"bytes": 1282110,
-					"sha256": "158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88"
+					"path": "vendor/ui-db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342.tgz",
+					"bytes": 1336246,
+					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
 				},
 				{
-					"path": "vendor/pro-f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e.tgz",
-					"bytes": 483458,
-					"sha256": "f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e"
+					"path": "vendor/pro-839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f.tgz",
+					"bytes": 531566,
+					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
 				},
 				{
-					"path": "vendor/yudao-6b6ea135b08cbd6d9f182f6e57b7ba4eb527d70ac8ba82b442be523dd735332c.tgz",
-					"bytes": 5208,
-					"sha256": "6b6ea135b08cbd6d9f182f6e57b7ba4eb527d70ac8ba82b442be523dd735332c"
+					"path": "vendor/yudao-c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55.tgz",
+					"bytes": 5378,
+					"sha256": "c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55"
 				},
 				{
-					"path": "vendor/icons-feec5d6e09a546ba2c2ded6d69fc138df9454859356a2ce07c0006be30af2f84.tgz",
-					"bytes": 114588,
-					"sha256": "feec5d6e09a546ba2c2ded6d69fc138df9454859356a2ce07c0006be30af2f84"
+					"path": "vendor/icons-1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1.tgz",
+					"bytes": 113418,
+					"sha256": "1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1"
 				},
 				{
-					"path": "vendor/maps-96e0cecc3cefeca5a504ba9228e79ff2d86458f79d2f53afcc90da0a0984a892.tgz",
-					"bytes": 105688,
-					"sha256": "96e0cecc3cefeca5a504ba9228e79ff2d86458f79d2f53afcc90da0a0984a892"
+					"path": "vendor/maps-1dc37acaf452821a29651dfa9764fda1204fefcb4ab0cffbc0975a8753c6176f.tgz",
+					"bytes": 105518,
+					"sha256": "1dc37acaf452821a29651dfa9764fda1204fefcb4ab0cffbc0975a8753c6176f"
 				},
 				{
 					"path": "pnpm-workspace.yaml",

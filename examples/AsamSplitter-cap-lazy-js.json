@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"sourceSha": "b3e4a5e99ac35eff00ca365312a0eb12844e1e0a",
+	"sourceSha": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
 	"entry": "Demo.vue",
 	"files": [
 		{
 			"name": "Demo.vue",
 			"sourcePath": "apps/website/examples/AsamSplitter/cap-lazy/js/Demo.vue",
-			"sha256": "e533fd0328c30e4088d3978086d12dc6373c1f411f8678f52f437cb68626c339",
-			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-b1636cb04865281e161279c59e16cdc498ff6a4d11a13f49f6e8f15942b8d5cf.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/b1636cb04865281e161279c59e16cdc498ff6a4d11a13f49f6e8f15942b8d5cf.txt\n-->\n<template>\n\t<div style=\"height: 250px; box-shadow: var(--el-border-color-light) 0 0 10px\">\n\t\t<AsamSplitter lazy>\n\t\t\t<AsamSplitterPanel collapsible min=\"50\">\n\t\t\t\t<div class=\"demo-panel\">1</div>\n\t\t\t</AsamSplitterPanel>\n\t\t\t<AsamSplitterPanel collapsible>\n\t\t\t\t<div class=\"demo-panel\">2</div>\n\t\t\t</AsamSplitterPanel>\n\t\t\t<AsamSplitterPanel collapsible>\n\t\t\t\t<div class=\"demo-panel\">3</div>\n\t\t\t</AsamSplitterPanel>\n\t\t</AsamSplitter>\n\t</div>\n</template>\n\n<script setup>\ndefineOptions({ name: 'AsamSplitterCapLazyDemo' });\nimport { AsamSplitter, AsamSplitterPanel } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n.demo-panel {\n\tdisplay: flex;\n\talign-items: center;\n\tjustify-content: center;\n\theight: 100%;\n}\n</style>\n",
-			"originalSourceSha256": "70d0f33dd8c276e2408a9987970563df7e479ae913d9665fa2eca69c216e6515",
+			"sha256": "feca6ae64877c2aaa9365a7fa556d84213eb09e14471661026125c86baeced8d",
+			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-b1636cb04865281e161279c59e16cdc498ff6a4d11a13f49f6e8f15942b8d5cf.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/b1636cb04865281e161279c59e16cdc498ff6a4d11a13f49f6e8f15942b8d5cf.txt\n-->\n<template>\n\t<div style=\"height: 250px; box-shadow: var(--asam-border-color-light) 0 0 10px\">\n\t\t<AsamSplitter lazy>\n\t\t\t<AsamSplitterPanel collapsible min=\"50\">\n\t\t\t\t<div class=\"demo-panel\">1</div>\n\t\t\t</AsamSplitterPanel>\n\t\t\t<AsamSplitterPanel collapsible>\n\t\t\t\t<div class=\"demo-panel\">2</div>\n\t\t\t</AsamSplitterPanel>\n\t\t\t<AsamSplitterPanel collapsible>\n\t\t\t\t<div class=\"demo-panel\">3</div>\n\t\t\t</AsamSplitterPanel>\n\t\t</AsamSplitter>\n\t</div>\n</template>\n\n<script setup>\ndefineOptions({ name: 'AsamSplitterCapLazyDemo' });\nimport { AsamSplitter, AsamSplitterPanel } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n.demo-panel {\n\tdisplay: flex;\n\talign-items: center;\n\tjustify-content: center;\n\theight: 100%;\n}\n</style>\n",
+			"originalSourceSha256": "6094d050d4179daffc07467e9af2eb61afbadb65a61553233a5927a0abd4ea46",
 			"notice": {
 				"id": "b1636cb04865281e161279c59e16cdc498ff6a4d11a13f49f6e8f15942b8d5cf",
 				"url": "/licenses/source-notices/b1636cb04865281e161279c59e16cdc498ff6a4d11a13f49f6e8f15942b8d5cf.txt",

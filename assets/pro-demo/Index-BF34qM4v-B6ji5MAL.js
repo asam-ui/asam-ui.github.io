@@ -1,0 +1,1 @@
+import{Nt as e,Pt as t,s as n}from"./Index-BBF6ARg2.js";var r=Object.assign(n(t),{install(e){e.component(`AsamCollapseItem`,r)}}),i=Object.assign(n(e),{CollapseItem:r,install(e){e.component(`AsamCollapse`,i)}});export{r as n,i as t};

@@ -1,0 +1,1 @@
+import{Ir as e,Jn as t,Un as n,dr as r,qn as i}from"./i18n-CJTJI6vg-Cev93UWy.js";import{S as a}from"./components-D8Fdm-wW-BZrdzDpr.js";var o={class:`pro-example-stack`},s=t({name:`AsamNumberDisplayEmptyExample`,__name:`Demo`,setup(t){return(t,s)=>(r(),n(`div`,o,[i(e(a),{value:0,unit:`项`}),i(e(a),{value:null,placeholder:`暂无数据`})]))}});export{s as default};

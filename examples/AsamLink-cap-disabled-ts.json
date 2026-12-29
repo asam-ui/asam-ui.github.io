@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"sourceSha": "b3e4a5e99ac35eff00ca365312a0eb12844e1e0a",
+	"sourceSha": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
 	"entry": "Demo.vue",
 	"files": [
 		{
 			"name": "Demo.vue",
 			"sourcePath": "apps/website/examples/AsamLink/cap-disabled/ts/Demo.vue",
-			"sha256": "90dc676fbedf4a7a2b6a42ef02b5326e37729bd4e2a17d8714e09fd75c18b34c",
-			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-3be55307a9b4de165554344165c03f371e20ad7690e8f193f15b6cf2690b1dc7.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/3be55307a9b4de165554344165c03f371e20ad7690e8f193f15b6cf2690b1dc7.txt\n-->\n<template>\n\t<div>\n\t\t<AsamLink disabled>default</AsamLink>\n\t\t<AsamLink type=\"primary\" disabled>primary</AsamLink>\n\t\t<AsamLink type=\"success\" disabled>success</AsamLink>\n\t\t<AsamLink type=\"warning\" disabled>warning</AsamLink>\n\t\t<AsamLink type=\"danger\" disabled>danger</AsamLink>\n\t\t<AsamLink type=\"info\" disabled>info</AsamLink>\n\t</div>\n</template>\n\n<script lang=\"ts\" setup>\ndefineOptions({ name: 'AsamLinkCapDisabledDemo' });\nimport { AsamLink } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n.el-link {\n\tmargin-right: 8px;\n}\n</style>\n",
-			"originalSourceSha256": "70b73cf26bd91c08f6f6f52b43c1371bcd8d5237f7327eaf203c64cf6a411fa1",
+			"sha256": "8290d49f8308023e015c41c15d055b1ddebf44a88e8754efee7462629690172e",
+			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-3be55307a9b4de165554344165c03f371e20ad7690e8f193f15b6cf2690b1dc7.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/3be55307a9b4de165554344165c03f371e20ad7690e8f193f15b6cf2690b1dc7.txt\n-->\n<template>\n\t<div>\n\t\t<AsamLink disabled>default</AsamLink>\n\t\t<AsamLink type=\"primary\" disabled>primary</AsamLink>\n\t\t<AsamLink type=\"success\" disabled>success</AsamLink>\n\t\t<AsamLink type=\"warning\" disabled>warning</AsamLink>\n\t\t<AsamLink type=\"danger\" disabled>danger</AsamLink>\n\t\t<AsamLink type=\"info\" disabled>info</AsamLink>\n\t</div>\n</template>\n\n<script lang=\"ts\" setup>\ndefineOptions({ name: 'AsamLinkCapDisabledDemo' });\nimport { AsamLink } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n.asam-link {\n\tmargin-right: 8px;\n}\n</style>\n",
+			"originalSourceSha256": "6e65384e2a5aebc7b1fabc23a15d683c675f4d88650ab99ea053e4c17beb9db0",
 			"notice": {
 				"id": "3be55307a9b4de165554344165c03f371e20ad7690e8f193f15b6cf2690b1dc7",
 				"url": "/licenses/source-notices/3be55307a9b4de165554344165c03f371e20ad7690e8f193f15b6cf2690b1dc7.txt",

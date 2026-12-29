@@ -65,9 +65,24 @@
 	outline-offset: 3px;
 }
 
-.ai-content table {
+.ai-content table:not(:where(.cd-demo-preview *)) {
 	display: block;
 	overflow-x: auto;
+}
+
+/* 英文官网的自动布局示例沿用发布版表体宽度，由组件自身负责滚动。 */
+@media (width >= 768px) {
+	html:lang(en)
+		.ai-content
+		[data-demo='AsamTable/usage-table-layout']
+		.cd-demo-preview
+		[class~='asam-table--layout-auto']
+		table[class~='asam-table__body'] {
+		display: block;
+	}
+}
+
+.ai-content table {
 	border-collapse: collapse;
 	width: 100%;
 }

@@ -12,7 +12,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamCountTo :value=\"value\" :duration=\"500\" />\n\t\t<AsamButton type=\"primary\" @click=\"value += 100\">增加数值</AsamButton>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamCountTo } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nconst value = ref(1200);\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamCountTo :value=\"value\" :duration=\"500\" />\n\t\t<AsamButton type=\"primary\" @click=\"value += 100\">增加数值</AsamButton>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamCountTo } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\ndefineOptions({ name: 'AsamCountToBasicExample' });\nconst value = ref(1200);\n</script>\n"
 						}
 					]
 				},
@@ -22,7 +22,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamCountTo :value=\"value\" :duration=\"500\" />\n\t\t<AsamButton type=\"primary\" @click=\"value += 100\">增加数值</AsamButton>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamCountTo } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nconst value = ref(1200);\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamCountTo :value=\"value\" :duration=\"500\" />\n\t\t<AsamButton type=\"primary\" @click=\"value += 100\">增加数值</AsamButton>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamCountTo } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\ndefineOptions({ name: 'AsamCountToBasicExample' });\nconst value = ref(1200);\n</script>\n"
 						}
 					]
 				}
@@ -38,7 +38,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamCountTo :value=\"2400\" reduced-motion unit=\"项\" />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamCountTo } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamCountTo :value=\"2400\" reduced-motion unit=\"项\" />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamCountTo } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamCountToMotionExample' });\n</script>\n"
 						}
 					]
 				},
@@ -48,7 +48,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamCountTo :value=\"2400\" reduced-motion unit=\"项\" />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamCountTo } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamCountTo :value=\"2400\" reduced-motion unit=\"项\" />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamCountTo } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamCountToMotionExample' });\n</script>\n"
 						}
 					]
 				}

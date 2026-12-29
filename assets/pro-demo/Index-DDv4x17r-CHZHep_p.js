@@ -1,0 +1,1 @@
+import{s as e,vt as t}from"./Index-BBF6ARg2.js";var n=Object.assign(e(t),{install(e){e.component(`AsamDivider`,n)}});export{n as t};

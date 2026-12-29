@@ -1,0 +1,1 @@
+import"./vue.esm-bundler-5NdF0u5k.js";import{n as e,t}from"./progress-BHI4pkf3.js";import{i as n}from"./sfc-demo.js";var r=Object.assign(n(t),{props:{...e,color:{...e.color,default:`var(--asam-display-solid)`}},install(e){e.component(`AsamProgress`,r)}});export{r as t};

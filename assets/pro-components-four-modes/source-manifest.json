@@ -9,15 +9,15 @@
   "packages": [
     {
       "name": "@asam-ui/ui",
-      "sha256": "158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88",
-      "bytes": 1282110,
-      "archive": "D:\\ASAM\\CI\\temp\\asam-ui-website\\1325-1292\\fixed-inputs\\templates\\consumer\\vendor\\ui-158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88.tgz"
+      "sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342",
+      "bytes": 1336246,
+      "archive": "D:\\ASAM\\CI\\temp\\asam-ui-website\\1502-1406\\fixed-inputs\\templates\\consumer\\vendor\\ui-db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342.tgz"
     },
     {
       "name": "@asam-ui/pro",
-      "sha256": "f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e",
-      "bytes": 483458,
-      "archive": "D:\\ASAM\\CI\\temp\\asam-ui-website\\1325-1292\\fixed-inputs\\templates\\consumer\\vendor\\pro-f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e.tgz"
+      "sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f",
+      "bytes": 531566,
+      "archive": "D:\\ASAM\\CI\\temp\\asam-ui-website\\1502-1406\\fixed-inputs\\templates\\consumer\\vendor\\pro-839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f.tgz"
     }
   ],
   "sources": [
@@ -59,7 +59,7 @@
     },
     {
       "path": "single/ts/Demo.vue",
-      "sha256": "6760bfa910edcc3aeb50c72415c9b7ad2056cbcfbda4b79616ebf56124ab3386"
+      "sha256": "a57a146d796cadce67b101421434eb2ee835b639cfc6ef1ce1b37adc48b6a1c8"
     },
     {
       "path": "single/ts/EditingDemo.vue",
@@ -71,7 +71,7 @@
     },
     {
       "path": "single/js/Demo.vue",
-      "sha256": "45d72e194cbe0267fe29468e7838ad759907c95fe9ee38dc4b797aa67949fb6f"
+      "sha256": "f431196f8fd51b0f9ad8d648438318d9b682032b071511ba7a53a790eeedcb74"
     },
     {
       "path": "single/js/EditingDemo.vue",
@@ -83,7 +83,7 @@
     },
     {
       "path": "multiple/ts/Demo.vue",
-      "sha256": "f2530cd1cf44a800dcdac7fd8c2f9714a07664415009c5faa81680d2f0cf7038"
+      "sha256": "429db77b7e446d87666e3aced8bc9bdf5482e0927c44555b15c8d4e172a8100d"
     },
     {
       "path": "multiple/ts/EditingDemo.vue",
@@ -95,7 +95,7 @@
     },
     {
       "path": "multiple/js/Demo.vue",
-      "sha256": "bc9bc3ab77801e263cacaa3f3d7347d9be3102dc81e8045a5a0cceca4ebcaffd"
+      "sha256": "75dc400372c0ab662977cb387182af2506adef96fd594bc160b58641f045cf14"
     },
     {
       "path": "multiple/js/EditingDemo.vue",
@@ -107,7 +107,7 @@
     },
     {
       "path": "instant/ts/Demo.vue",
-      "sha256": "775d19e54e83f68e2a5739bd1aba668641f1231a9b78e3b6010dbb69d979bd73"
+      "sha256": "d07f1f0c01a24d34eb126dd30dba58e8526b6188cee76afb7168762f6eca41cb"
     },
     {
       "path": "instant/ts/EditingDemo.vue",
@@ -119,7 +119,7 @@
     },
     {
       "path": "instant/js/Demo.vue",
-      "sha256": "6c8598a1cfc1696e6e346e48e3cf5ed0ec7dc32846ec9c6fc12a7bb43cbd9dd0"
+      "sha256": "0397ba2c1d16fc6002bec83ce5ad6d9176687299a1fac5b3c0113cacca600ece"
     },
     {
       "path": "instant/js/EditingDemo.vue",
@@ -131,7 +131,7 @@
     },
     {
       "path": "cell/ts/Demo.vue",
-      "sha256": "94fd7891eb2e60be300bcc59e6e3b2e4c673725894e90cb0d1f909162acd76f3"
+      "sha256": "d85872d26166c76c6fed8636d56cc1ee887a9f97e5e094f73c980e70f4d993d9"
     },
     {
       "path": "cell/ts/EditingDemo.vue",
@@ -143,7 +143,7 @@
     },
     {
       "path": "cell/js/Demo.vue",
-      "sha256": "ebce24a5a6acc35d9b9cf1659af8b6391f7735a63c610b7f5963ecef06c6e41c"
+      "sha256": "682f59eb0be0d999e6d82785b6cb37d9aebefd4e7575844b75bd943a2817dd83"
     },
     {
       "path": "cell/js/EditingDemo.vue",
