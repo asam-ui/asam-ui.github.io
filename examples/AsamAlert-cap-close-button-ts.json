@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"sourceSha": "b3e4a5e99ac35eff00ca365312a0eb12844e1e0a",
+	"sourceSha": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
 	"entry": "Demo.vue",
 	"files": [
 		{
 			"name": "Demo.vue",
 			"sourcePath": "apps/website/examples/AsamAlert/cap-close-button/ts/Demo.vue",
-			"sha256": "a57dfa3c416c760802eba20ac7ea3d87df14d936c29d606fe6f43ac4999b6d2d",
-			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-771a9da578d42a170463ce74be0cfcb7098aac1149f0cbd2ae8298e97e34afa3.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/771a9da578d42a170463ce74be0cfcb7098aac1149f0cbd2ae8298e97e34afa3.txt\n-->\n<template>\n\t<div style=\"max-width: 600px\">\n\t\t<AsamAlert title=\"不可关闭的提示\" type=\"success\" :closable=\"false\" />\n\t\t<AsamAlert title=\"自定义关闭文字\" type=\"info\" close-text=\"知道了\" />\n\t\t<AsamAlert title=\"带回调的提示\" type=\"warning\" @close=\"hello\" />\n\t</div>\n</template>\n\n<script lang=\"ts\" setup>\ndefineOptions({ name: 'AsamAlertCapCloseButtonDemo' });\nimport { AsamAlert } from '@asam-ui/ui';\n\nconst hello = () => {\n\talert('你好！');\n};\n</script>\n\n<style scoped>\n.el-alert {\n\tmargin: 20px 0 0;\n}\n\n.el-alert:first-child {\n\tmargin: 0;\n}\n</style>\n",
-			"originalSourceSha256": "ea2da310c124f099bdd5a824afc55b09b005bad33f6a0dde63655e027db551a0",
+			"sha256": "41c65977ba6bd3c604ff04cdc27226f9fe4c8f374fba0bea1433329c707c6e8f",
+			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-771a9da578d42a170463ce74be0cfcb7098aac1149f0cbd2ae8298e97e34afa3.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/771a9da578d42a170463ce74be0cfcb7098aac1149f0cbd2ae8298e97e34afa3.txt\n-->\n<template>\n\t<div style=\"max-width: 600px\">\n\t\t<AsamAlert title=\"不可关闭的提示\" type=\"success\" :closable=\"false\" />\n\t\t<AsamAlert title=\"自定义关闭文字\" type=\"info\" close-text=\"知道了\" />\n\t\t<AsamAlert title=\"带回调的提示\" type=\"warning\" @close=\"hello\" />\n\t</div>\n</template>\n\n<script lang=\"ts\" setup>\ndefineOptions({ name: 'AsamAlertCapCloseButtonDemo' });\nimport { AsamAlert } from '@asam-ui/ui';\n\nconst hello = () => {\n\talert('你好！');\n};\n</script>\n\n<style scoped>\n.asam-alert {\n\tmargin: 20px 0 0;\n}\n\n.asam-alert:first-child {\n\tmargin: 0;\n}\n</style>\n",
+			"originalSourceSha256": "01a561b41fcb68a020d7691f5f6b67b90e50de18770700e62bda6f113e97a813",
 			"notice": {
 				"id": "771a9da578d42a170463ce74be0cfcb7098aac1149f0cbd2ae8298e97e34afa3",
 				"url": "/licenses/source-notices/771a9da578d42a170463ce74be0cfcb7098aac1149f0cbd2ae8298e97e34afa3.txt",

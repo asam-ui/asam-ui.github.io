@@ -12,7 +12,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<SortingDemo mode=\"rows\" />\n</template>\n\n<script setup lang=\"ts\">\nimport SortingDemo from './SortingDemo.vue';\n</script>\n"
+							"source": "<template>\n\t<SortingDemo mode=\"rows\" />\n</template>\n\n<script setup lang=\"ts\">\nimport SortingDemo from './SortingDemo.vue';\ndefineOptions({ name: 'AsamSortableTableRowsExample' });\n</script>\n"
 						},
 						{
 							"name": "SortingDemo.vue",
@@ -26,7 +26,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<SortingDemo mode=\"rows\" />\n</template>\n\n<script setup>\nimport SortingDemo from './SortingDemo.vue';\n</script>\n"
+							"source": "<template>\n\t<SortingDemo mode=\"rows\" />\n</template>\n\n<script setup>\nimport SortingDemo from './SortingDemo.vue';\ndefineOptions({ name: 'AsamSortableTableRowsExample' });\n</script>\n"
 						},
 						{
 							"name": "SortingDemo.vue",
@@ -46,7 +46,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<SortingDemo mode=\"columns\" />\n</template>\n\n<script setup lang=\"ts\">\nimport SortingDemo from './SortingDemo.vue';\n</script>\n"
+							"source": "<template>\n\t<SortingDemo mode=\"columns\" />\n</template>\n\n<script setup lang=\"ts\">\nimport SortingDemo from './SortingDemo.vue';\ndefineOptions({ name: 'AsamSortableTableColumnsExample' });\n</script>\n"
 						},
 						{
 							"name": "SortingDemo.vue",
@@ -60,7 +60,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<SortingDemo mode=\"columns\" />\n</template>\n\n<script setup>\nimport SortingDemo from './SortingDemo.vue';\n</script>\n"
+							"source": "<template>\n\t<SortingDemo mode=\"columns\" />\n</template>\n\n<script setup>\nimport SortingDemo from './SortingDemo.vue';\ndefineOptions({ name: 'AsamSortableTableColumnsExample' });\n</script>\n"
 						},
 						{
 							"name": "SortingDemo.vue",
@@ -80,7 +80,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<SortingDemo mode=\"width\" />\n</template>\n\n<script setup lang=\"ts\">\nimport SortingDemo from './SortingDemo.vue';\n</script>\n"
+							"source": "<template>\n\t<SortingDemo mode=\"width\" />\n</template>\n\n<script setup lang=\"ts\">\nimport SortingDemo from './SortingDemo.vue';\ndefineOptions({ name: 'AsamSortableTableWidthExample' });\n</script>\n"
 						},
 						{
 							"name": "SortingDemo.vue",
@@ -94,7 +94,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<SortingDemo mode=\"width\" />\n</template>\n\n<script setup>\nimport SortingDemo from './SortingDemo.vue';\n</script>\n"
+							"source": "<template>\n\t<SortingDemo mode=\"width\" />\n</template>\n\n<script setup>\nimport SortingDemo from './SortingDemo.vue';\ndefineOptions({ name: 'AsamSortableTableWidthExample' });\n</script>\n"
 						},
 						{
 							"name": "SortingDemo.vue",

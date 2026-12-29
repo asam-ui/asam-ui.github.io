@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"sourceSha": "b3e4a5e99ac35eff00ca365312a0eb12844e1e0a",
+	"sourceSha": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
 	"entry": "Demo.vue",
 	"files": [
 		{
 			"name": "Demo.vue",
 			"sourcePath": "apps/website/examples/AsamAffix/cap-target/js/Demo.vue",
-			"sha256": "d1bef31afbc350c95c8f80b047d464771d2c5148159df13caead49f4656ba362",
-			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-7ed55121a57f39df175f33be813256f1f3d97160a94980bd2000df7f53ca0473.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/7ed55121a57f39df175f33be813256f1f3d97160a94980bd2000df7f53ca0473.txt\n-->\n<template>\n\t<div class=\"affix-container\">\n\t\t<AsamAffix target=\".affix-container\" :offset=\"80\">\n\t\t\t<AsamButton type=\"default\">目标容器</AsamButton>\n\t\t</AsamAffix>\n\t</div>\n</template>\n\n<script setup>\ndefineOptions({ name: 'AsamAffixCapTargetDemo' });\nimport { AsamAffix, AsamButton } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n.affix-container {\n\ttext-align: center;\n\theight: 400px;\n\tborder-radius: 4px;\n\tbackground: var(--el-color-primary-light-9);\n}\n</style>\n",
-			"originalSourceSha256": "b5b0c5baba379fbac1cd015e7c54fa761601473047272438b1278d5d14c2e1c1",
+			"sha256": "50b0f85e01a7ae9942050b8f55298b8ca63bebb17205d846650816fcecae3e0b",
+			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-7ed55121a57f39df175f33be813256f1f3d97160a94980bd2000df7f53ca0473.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/7ed55121a57f39df175f33be813256f1f3d97160a94980bd2000df7f53ca0473.txt\n-->\n<template>\n\t<div class=\"affix-container\">\n\t\t<AsamAffix target=\".affix-container\" :offset=\"80\">\n\t\t\t<AsamButton type=\"default\">目标容器</AsamButton>\n\t\t</AsamAffix>\n\t</div>\n</template>\n\n<script setup>\ndefineOptions({ name: 'AsamAffixCapTargetDemo' });\nimport { AsamAffix, AsamButton } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n.affix-container {\n\ttext-align: center;\n\theight: 400px;\n\tborder-radius: 4px;\n\tbackground: var(--asam-color-primary-light-9);\n}\n</style>\n",
+			"originalSourceSha256": "4f6e05f02823184f83b7bb94d5b85ef5fdf15c7d30d995a366c20bf1f50b4900",
 			"notice": {
 				"id": "7ed55121a57f39df175f33be813256f1f3d97160a94980bd2000df7f53ca0473",
 				"url": "/licenses/source-notices/7ed55121a57f39df175f33be813256f1f3d97160a94980bd2000df7f53ca0473.txt",

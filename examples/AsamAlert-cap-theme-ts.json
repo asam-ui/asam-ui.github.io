@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"sourceSha": "b3e4a5e99ac35eff00ca365312a0eb12844e1e0a",
+	"sourceSha": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
 	"entry": "Demo.vue",
 	"files": [
 		{
 			"name": "Demo.vue",
 			"sourcePath": "apps/website/examples/AsamAlert/cap-theme/ts/Demo.vue",
-			"sha256": "0d21c173dbcb10a7ab987a44083252baae50a7a04af55a1ee4882b49a490b73e",
-			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-272b8e6fa82bbbad4c183f36ce35ac2291d299e376dbbbfe89b262d18e82dec6.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/272b8e6fa82bbbad4c183f36ce35ac2291d299e376dbbbfe89b262d18e82dec6.txt\n-->\n<template>\n\t<div style=\"max-width: 600px\">\n\t\t<AsamAlert title=\"主要提示\" type=\"primary\" effect=\"dark\" />\n\t\t<AsamAlert title=\"成功提示\" type=\"success\" effect=\"dark\" />\n\t\t<AsamAlert title=\"信息提示\" type=\"info\" effect=\"dark\" />\n\t\t<AsamAlert title=\"警告提示\" type=\"warning\" effect=\"dark\" />\n\t\t<AsamAlert title=\"错误提示\" type=\"error\" effect=\"dark\" />\n\t</div>\n</template>\n\n<script lang=\"ts\" setup>\ndefineOptions({ name: 'AsamAlertCapThemeDemo' });\nimport { AsamAlert } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n.el-alert {\n\tmargin: 20px 0 0;\n}\n\n.el-alert:first-child {\n\tmargin: 0;\n}\n</style>\n",
-			"originalSourceSha256": "0ee0f71ad996b3e9fe330d9150e6541a22cc13d94260a3bfc4d27aa477e6f46e",
+			"sha256": "fb5fb5539ce198808268c6d0792154e0027e6d0ad62c85278ee4a412a9cb88e5",
+			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-272b8e6fa82bbbad4c183f36ce35ac2291d299e376dbbbfe89b262d18e82dec6.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/272b8e6fa82bbbad4c183f36ce35ac2291d299e376dbbbfe89b262d18e82dec6.txt\n-->\n<template>\n\t<div style=\"max-width: 600px\">\n\t\t<AsamAlert title=\"主要提示\" type=\"primary\" effect=\"dark\" />\n\t\t<AsamAlert title=\"成功提示\" type=\"success\" effect=\"dark\" />\n\t\t<AsamAlert title=\"信息提示\" type=\"info\" effect=\"dark\" />\n\t\t<AsamAlert title=\"警告提示\" type=\"warning\" effect=\"dark\" />\n\t\t<AsamAlert title=\"错误提示\" type=\"error\" effect=\"dark\" />\n\t</div>\n</template>\n\n<script lang=\"ts\" setup>\ndefineOptions({ name: 'AsamAlertCapThemeDemo' });\nimport { AsamAlert } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n.asam-alert {\n\tmargin: 20px 0 0;\n}\n\n.asam-alert:first-child {\n\tmargin: 0;\n}\n</style>\n",
+			"originalSourceSha256": "ad9ba6b07cc1fd3b6d5f5c6c6133c05097b80da1da75621bd3aa8ea724336cfa",
 			"notice": {
 				"id": "272b8e6fa82bbbad4c183f36ce35ac2291d299e376dbbbfe89b262d18e82dec6",
 				"url": "/licenses/source-notices/272b8e6fa82bbbad4c183f36ce35ac2291d299e376dbbbfe89b262d18e82dec6.txt",

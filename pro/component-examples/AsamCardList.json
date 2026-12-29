@@ -12,7 +12,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<CardListLayoutDemo layout=\"grid\" />\n</template>\n\n<script setup lang=\"ts\">\nimport CardListLayoutDemo from './CardListLayoutDemo.vue';\n</script>\n"
+							"source": "<template>\n\t<CardListLayoutDemo layout=\"grid\" />\n</template>\n\n<script setup lang=\"ts\">\nimport CardListLayoutDemo from './CardListLayoutDemo.vue';\ndefineOptions({ name: 'AsamCardListBasicExample' });\n</script>\n"
 						},
 						{
 							"name": "CardListLayoutDemo.vue",
@@ -26,7 +26,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<CardListLayoutDemo layout=\"grid\" />\n</template>\n\n<script setup>\nimport CardListLayoutDemo from './CardListLayoutDemo.vue';\n</script>\n"
+							"source": "<template>\n\t<CardListLayoutDemo layout=\"grid\" />\n</template>\n\n<script setup>\nimport CardListLayoutDemo from './CardListLayoutDemo.vue';\ndefineOptions({ name: 'AsamCardListBasicExample' });\n</script>\n"
 						},
 						{
 							"name": "CardListLayoutDemo.vue",
@@ -46,7 +46,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamRadioGroup\n\t\t\t:model-value=\"cardSize\"\n\t\t\taria-label=\"卡片尺寸\"\n\t\t\t@update:model-value=\"setCardSize\"\n\t\t>\n\t\t\t<AsamRadioButton v-for=\"preset in presets\" :key=\"preset\" :value=\"preset\">\n\t\t\t\t{{ preset }}\n\t\t\t</AsamRadioButton>\n\t\t</AsamRadioGroup>\n\t\t<AsamCardList\n\t\t\t:controller=\"controller\"\n\t\t\t:content=\"content\"\n\t\t\tlabel=\"项目列表\"\n\t\t\tselectable\n\t\t\t:card-size=\"cardSize\"\n\t\t\tsize=\"small\"\n\t\t\thide-refresh\n\t\t\thide-ready-status\n\t\t\thide-pagination\n\t\t/>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamCardList, useAsamListController } from '@asam-ui/pro/components';\nimport { AsamRadioButton, AsamRadioGroup, createAsamDataRuntime } from '@asam-ui/ui';\nimport type { AsamCardPreset } from '@asam-ui/ui';\nimport { onBeforeUnmount, shallowRef } from 'vue';\ntype Row = { id: number; name: string; status: string };\nconst records: Row[] = Array.from({ length: 12 }, (_, index) => ({\n\tid: index + 1,\n\tname: '项目 ' + (index + 1),\n\tstatus: '进行中'\n}));\nconst presets: readonly AsamCardPreset[] = ['small', 'default', 'big', 'large'];\nconst cardSize = shallowRef<AsamCardPreset>('default');\nfunction setCardSize(value: unknown) {\n\tconst preset = presets.find((item) => item === value);\n\tif (preset) cardSize.value = preset;\n}\nconst runtime = createAsamDataRuntime();\nconst controller = useAsamListController<Row>({\n\truntime,\n\trowKey: 'id',\n\tfields: [],\n\tinitial: {},\n\tpageSize: 20,\n\tapi: async (request) => {\n\t\treturn {\n\t\t\tlist: records.slice(\n\t\t\t\t(request.currentPage - 1) * request.pageSize,\n\t\t\t\trequest.currentPage * request.pageSize\n\t\t\t),\n\t\t\ttotal: records.length\n\t\t};\n\t}\n});\n\nconst content = (row: Row) => ({ title: row.name, description: row.status });\nonBeforeUnmount(() => runtime.invalidate());\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamRadioGroup\n\t\t\t:model-value=\"cardSize\"\n\t\t\taria-label=\"卡片尺寸\"\n\t\t\t@update:model-value=\"setCardSize\"\n\t\t>\n\t\t\t<AsamRadioButton v-for=\"preset in presets\" :key=\"preset\" :value=\"preset\">\n\t\t\t\t{{ preset }}\n\t\t\t</AsamRadioButton>\n\t\t</AsamRadioGroup>\n\t\t<AsamCardList\n\t\t\t:controller=\"controller\"\n\t\t\t:content=\"content\"\n\t\t\tlabel=\"项目列表\"\n\t\t\tselectable\n\t\t\t:card-size=\"cardSize\"\n\t\t\tsize=\"small\"\n\t\t\thide-refresh\n\t\t\thide-ready-status\n\t\t\thide-pagination\n\t\t/>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamCardList, useAsamListController } from '@asam-ui/pro/components';\nimport { AsamRadioButton, AsamRadioGroup, createAsamDataRuntime } from '@asam-ui/ui';\nimport type { AsamCardPreset } from '@asam-ui/ui';\nimport { onBeforeUnmount, shallowRef } from 'vue';\ndefineOptions({ name: 'AsamCardListSelectionExample' });\ntype Row = { id: number; name: string; status: string };\nconst records: Row[] = Array.from({ length: 12 }, (_, index) => ({\n\tid: index + 1,\n\tname: '项目 ' + (index + 1),\n\tstatus: '进行中'\n}));\nconst presets: readonly AsamCardPreset[] = ['small', 'default', 'big', 'large'];\nconst cardSize = shallowRef<AsamCardPreset>('default');\nfunction setCardSize(value: unknown) {\n\tconst preset = presets.find((item) => item === value);\n\tif (preset) cardSize.value = preset;\n}\nconst runtime = createAsamDataRuntime();\nconst controller = useAsamListController<Row>({\n\truntime,\n\trowKey: 'id',\n\tfields: [],\n\tinitial: {},\n\tpageSize: 20,\n\tapi: async (request) => {\n\t\treturn {\n\t\t\tlist: records.slice(\n\t\t\t\t(request.currentPage - 1) * request.pageSize,\n\t\t\t\trequest.currentPage * request.pageSize\n\t\t\t),\n\t\t\ttotal: records.length\n\t\t};\n\t}\n});\n\nconst content = (row: Row) => ({ title: row.name, description: row.status });\nonBeforeUnmount(() => runtime.invalidate());\n</script>\n"
 						}
 					]
 				},
@@ -56,7 +56,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamRadioGroup\n\t\t\t:model-value=\"cardSize\"\n\t\t\taria-label=\"卡片尺寸\"\n\t\t\t@update:model-value=\"setCardSize\"\n\t\t>\n\t\t\t<AsamRadioButton v-for=\"preset in presets\" :key=\"preset\" :value=\"preset\">\n\t\t\t\t{{ preset }}\n\t\t\t</AsamRadioButton>\n\t\t</AsamRadioGroup>\n\t\t<AsamCardList\n\t\t\t:controller=\"controller\"\n\t\t\t:content=\"content\"\n\t\t\tlabel=\"项目列表\"\n\t\t\tselectable\n\t\t\t:card-size=\"cardSize\"\n\t\t\tsize=\"small\"\n\t\t\thide-refresh\n\t\t\thide-ready-status\n\t\t\thide-pagination\n\t\t/>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamCardList, useAsamListController } from '@asam-ui/pro/components';\nimport { AsamRadioButton, AsamRadioGroup, createAsamDataRuntime } from '@asam-ui/ui';\nimport { onBeforeUnmount, shallowRef } from 'vue';\nconst records = Array.from({ length: 12 }, (_, index) => ({\n\tid: index + 1,\n\tname: '项目 ' + (index + 1),\n\tstatus: '进行中'\n}));\nconst presets = ['small', 'default', 'big', 'large'];\nconst cardSize = shallowRef('default');\nfunction setCardSize(value) {\n\tconst preset = presets.find((item) => item === value);\n\tif (preset) cardSize.value = preset;\n}\nconst runtime = createAsamDataRuntime();\nconst controller = useAsamListController({\n\truntime,\n\trowKey: 'id',\n\tfields: [],\n\tinitial: {},\n\tpageSize: 20,\n\tapi: async (request) => {\n\t\treturn {\n\t\t\tlist: records.slice(\n\t\t\t\t(request.currentPage - 1) * request.pageSize,\n\t\t\t\trequest.currentPage * request.pageSize\n\t\t\t),\n\t\t\ttotal: records.length\n\t\t};\n\t}\n});\nconst content = (row) => ({ title: row.name, description: row.status });\nonBeforeUnmount(() => runtime.invalidate());\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamRadioGroup\n\t\t\t:model-value=\"cardSize\"\n\t\t\taria-label=\"卡片尺寸\"\n\t\t\t@update:model-value=\"setCardSize\"\n\t\t>\n\t\t\t<AsamRadioButton v-for=\"preset in presets\" :key=\"preset\" :value=\"preset\">\n\t\t\t\t{{ preset }}\n\t\t\t</AsamRadioButton>\n\t\t</AsamRadioGroup>\n\t\t<AsamCardList\n\t\t\t:controller=\"controller\"\n\t\t\t:content=\"content\"\n\t\t\tlabel=\"项目列表\"\n\t\t\tselectable\n\t\t\t:card-size=\"cardSize\"\n\t\t\tsize=\"small\"\n\t\t\thide-refresh\n\t\t\thide-ready-status\n\t\t\thide-pagination\n\t\t/>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamCardList, useAsamListController } from '@asam-ui/pro/components';\nimport { AsamRadioButton, AsamRadioGroup, createAsamDataRuntime } from '@asam-ui/ui';\nimport { onBeforeUnmount, shallowRef } from 'vue';\ndefineOptions({ name: 'AsamCardListSelectionExample' });\nconst records = Array.from({ length: 12 }, (_, index) => ({\n\tid: index + 1,\n\tname: '项目 ' + (index + 1),\n\tstatus: '进行中'\n}));\nconst presets = ['small', 'default', 'big', 'large'];\nconst cardSize = shallowRef('default');\nfunction setCardSize(value) {\n\tconst preset = presets.find((item) => item === value);\n\tif (preset) cardSize.value = preset;\n}\nconst runtime = createAsamDataRuntime();\nconst controller = useAsamListController({\n\truntime,\n\trowKey: 'id',\n\tfields: [],\n\tinitial: {},\n\tpageSize: 20,\n\tapi: async (request) => {\n\t\treturn {\n\t\t\tlist: records.slice(\n\t\t\t\t(request.currentPage - 1) * request.pageSize,\n\t\t\t\trequest.currentPage * request.pageSize\n\t\t\t),\n\t\t\ttotal: records.length\n\t\t};\n\t}\n});\nconst content = (row) => ({ title: row.name, description: row.status });\nonBeforeUnmount(() => runtime.invalidate());\n</script>\n"
 						}
 					]
 				}
@@ -72,7 +72,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<CardListLayoutDemo layout=\"masonry\" />\n</template>\n\n<script setup lang=\"ts\">\nimport CardListLayoutDemo from './CardListLayoutDemo.vue';\n</script>\n"
+							"source": "<template>\n\t<CardListLayoutDemo layout=\"masonry\" />\n</template>\n\n<script setup lang=\"ts\">\nimport CardListLayoutDemo from './CardListLayoutDemo.vue';\ndefineOptions({ name: 'AsamCardListMasonryExample' });\n</script>\n"
 						},
 						{
 							"name": "CardListLayoutDemo.vue",
@@ -86,7 +86,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<CardListLayoutDemo layout=\"masonry\" />\n</template>\n\n<script setup>\nimport CardListLayoutDemo from './CardListLayoutDemo.vue';\n</script>\n"
+							"source": "<template>\n\t<CardListLayoutDemo layout=\"masonry\" />\n</template>\n\n<script setup>\nimport CardListLayoutDemo from './CardListLayoutDemo.vue';\ndefineOptions({ name: 'AsamCardListMasonryExample' });\n</script>\n"
 						},
 						{
 							"name": "CardListLayoutDemo.vue",

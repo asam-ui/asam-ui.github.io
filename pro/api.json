@@ -1,6 +1,6 @@
 {
 	"schemaVersion": 2,
-	"packageVersion": "2.0.1",
+	"packageVersion": "3.0.0",
 	"components": "/pro/components.json",
 	"exports": [
 		{
@@ -2766,6 +2766,177 @@
 			]
 		},
 		{
+			"name": "AsamProDateRangeCell",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export interface AsamProDateRangeCell {\n    /** 业务日历上的 ISO 日期标签。周面板中为格子日期，选中、预览、禁用仍按整周计算。 */\n    date: string;\n    label: string;\n    selected: boolean;\n    preview: boolean;\n    disabled: boolean;\n}"
+			]
+		},
+		{
+			"name": "AsamProDateRangeGranularity",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export type AsamProDateRangeGranularity = 'year' | 'quarter' | 'month' | 'week' | 'date';"
+			]
+		},
+		{
+			"name": "AsamProDateRangeInput",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export type AsamProDateRangeInput = readonly [start: ConfigType, end: ConfigType];"
+			]
+		},
+		{
+			"name": "AsamProDateRangePicker",
+			"kind": "component",
+			"typeOnly": false,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"declare const _default: typeof __VLS_export;"
+			]
+		},
+		{
+			"name": "AsamProDateRangePickerEmits",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export interface AsamProDateRangePickerEmits {\n    'update:modelValue': [value: AsamProDateRangeValue];\n    change: [value: AsamProDateRangeValue];\n    clear: [];\n    'visible-change': [visible: boolean];\n}"
+			]
+		},
+		{
+			"name": "AsamProDateRangePickerProps",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export interface AsamProDateRangePickerProps {\n    modelValue?: AsamProDateRangeInput | null;\n    /** 实例创建时固定。切换粒度时请用新的 Vue key。 */\n    granularity?: AsamProDateRangeGranularity;\n    /** 空值时定位面板。 */\n    defaultDate?: ConfigType;\n    /** 未提供模型时的初始选区，首次确认才发出值事件。 */\n    defaultValue?: AsamProDateRangeInput;\n    format?: string;\n    valueFormat?: string;\n    /** Day.js 语言名。随包加载 en 和 zh-cn，其他语言可由宿主加载。 */\n    locale?: string;\n    weekRule?: AsamProDateRangeWeekRule;\n    /** IANA 时区。缺省使用浏览器时区。 */\n    timezone?: string;\n    outputTimezone?: 'business' | 'utc';\n    min?: ConfigType;\n    max?: ConfigType;\n    /** 接收业务时区可用日的首个瞬间。区间内任一天命中即拒绝提交。 */\n    disabledDate?: (day: Dayjs) => boolean;\n    /** 接收每个自然周期的实际首瞬间及粒度。 */\n    disabledPeriod?: (start: Dayjs, granularity: AsamProDateRangeGranularity) => boolean;\n    /** 区间包含的最大自然周期数。 */\n    maxSpan?: number;\n    lockStart?: boolean;\n    lockEnd?: boolean;\n    shortcuts?: readonly AsamProDateRangeShortcut[];\n    shortcutMode?: 'append' | 'replace' | 'hide';\n    shiftStep?: number;\n    separator?: string;\n    initialYear?: number;\n    size?: AsamControlSize;\n    readonly?: boolean;\n    disabled?: boolean;\n    clearable?: boolean;\n}"
+			]
+		},
+		{
+			"name": "AsamProDateRangePickerSlots",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export interface AsamProDateRangePickerSlots {\n    cell?: (scope: AsamProDateRangeCell) => unknown;\n}"
+			]
+		},
+		{
+			"name": "AsamProDateRangeShortcut",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export interface AsamProDateRangeShortcut {\n    label: string;\n    /** 每次使用时接收当前业务时刻、有效粒度和周制。 */\n    value: (context: {\n        now: Dayjs;\n        granularity: AsamProDateRangeGranularity;\n        weekRule: AsamProDateRangeWeekRule;\n    }) => AsamProDateRangeInput;\n}"
+			]
+		},
+		{
+			"name": "AsamProDateRangeValue",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export type AsamProDateRangeValue = [startInclusive: string, endInclusive: string] | null;"
+			]
+		},
+		{
+			"name": "AsamProDateRangeWeekRule",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export type AsamProDateRangeWeekRule = 'iso' | 'sunday';"
+			]
+		},
+		{
+			"name": "AsamProDateTimeEndpoint",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export type AsamProDateTimeEndpoint = 'start' | 'end';"
+			]
+		},
+		{
+			"name": "AsamProDateTimeInput",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export type AsamProDateTimeInput = string | Date | Dayjs | number | readonly number[] | Readonly<Record<string, number>>;"
+			]
+		},
+		{
+			"name": "AsamProDateTimeRangeInput",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export type AsamProDateTimeRangeInput = readonly [AsamProDateTimeInput, AsamProDateTimeInput];"
+			]
+		},
+		{
+			"name": "AsamProDateTimeRangePicker",
+			"kind": "component",
+			"typeOnly": false,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"declare const _default: typeof __VLS_export;"
+			]
+		},
+		{
+			"name": "AsamProDateTimeRangePickerEmits",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export interface AsamProDateTimeRangePickerEmits {\n    'update:modelValue': [value: AsamProDateTimeRangeValue];\n    change: [value: AsamProDateTimeRangeValue];\n    clear: [];\n    'visible-change': [visible: boolean];\n}"
+			]
+		},
+		{
+			"name": "AsamProDateTimeRangePickerProps",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export interface AsamProDateTimeRangePickerProps {\n    readonly modelValue?: AsamProDateTimeRangeInput | null;\n    readonly defaultDate?: AsamProDateTimeInput;\n    readonly defaultValue?: AsamProDateTimeRangeInput;\n    readonly format?: string;\n    readonly valueFormat?: string;\n    readonly precision?: 'minute' | 'second';\n    /** IANA 时区，默认使用浏览器时区。 */\n    readonly timeZone?: string;\n    readonly outputTimeZone?: 'business' | 'utc';\n    readonly weekStartsOn?: 0 | 1;\n    readonly min?: AsamProDateTimeInput;\n    readonly max?: AsamProDateTimeInput;\n    /** 接收业务日期对应的实际时刻，按业务当地日历禁用整日。 */\n    readonly disabledDate?: (day: Dayjs) => boolean;\n    /** 真实经过秒数，包含零。 */\n    readonly maxSpanSeconds?: number;\n    readonly lockStart?: boolean;\n    readonly lockEnd?: boolean;\n    readonly shortcuts?: readonly AsamProDateTimeShortcut[];\n    readonly shortcutsMode?: 'append' | 'replace' | 'none';\n    /** 整段前移或后移的秒数，默认 3600。 */\n    readonly shiftStepSeconds?: number;\n    readonly rangeSeparator?: string;\n    readonly size?: AsamControlSize;\n    readonly disabled?: boolean;\n    readonly readonly?: boolean;\n    readonly clearable?: boolean;\n    readonly validateEvent?: boolean;\n}"
+			]
+		},
+		{
+			"name": "AsamProDateTimeRangePickerSlots",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export interface AsamProDateTimeRangePickerSlots {\n    cell?: (props: {\n        date: Dayjs;\n        selected: boolean;\n        disabled: boolean;\n        inRange: boolean;\n    }) => unknown;\n}"
+			]
+		},
+		{
+			"name": "AsamProDateTimeRangeValue",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export type AsamProDateTimeRangeValue = [startInclusive: string, endInclusive: string] | null;"
+			]
+		},
+		{
+			"name": "AsamProDateTimeShortcut",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export interface AsamProDateTimeShortcut {\n    readonly label: string;\n    readonly range: (now: Dayjs) => AsamProDateTimeRangeInput;\n}"
+			]
+		},
+		{
 			"name": "AsamProList",
 			"kind": "value",
 			"typeOnly": false,
@@ -2897,7 +3068,7 @@
 			"typeOnly": false,
 			"availableInInstalledPackage": true,
 			"declarations": [
-				"export declare const asamProVersion = \"2.0.1\";"
+				"export declare const asamProVersion = \"3.0.0\";"
 			]
 		},
 		{
@@ -4448,6 +4619,87 @@
 			"availableInInstalledPackage": true,
 			"declarations": [
 				"export type AsamTransferWriteResult = {\n    readonly status: 'success';\n    readonly message?: string;\n} | {\n    readonly status: 'not-applied' | 'unknown';\n    readonly message: string;\n};"
+			]
+		},
+		{
+			"name": "AsamTreeTransfer",
+			"kind": "component",
+			"typeOnly": false,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"declare const _default: typeof __VLS_export;"
+			]
+		},
+		{
+			"name": "AsamTreeTransferEmits",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export interface AsamTreeTransferEmits {\n    /** 执行移入或移回时，按数据中的叶子顺序提交右侧键。 */\n    'update:modelValue': [value: AsamTreeTransferKey[]];\n    /** 使用按钮提交移动时，返回右侧叶子、移动方向及本次移动的键。 */\n    change: [\n        value: AsamTreeTransferKey[],\n        direction: AsamTreeTransferSide,\n        movedKeys: AsamTreeTransferKey[]\n    ];\n    /** 用户改变左侧勾选时，返回当前勾选键与本次改变的键。 */\n    'left-check-change': [checkedKeys: AsamTreeTransferKey[], changedKeys: AsamTreeTransferKey[]];\n    /** 用户改变右侧勾选时，返回当前勾选键与本次改变的键。 */\n    'right-check-change': [checkedKeys: AsamTreeTransferKey[], changedKeys: AsamTreeTransferKey[]];\n}"
+			]
+		},
+		{
+			"name": "AsamTreeTransferExpose",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export interface AsamTreeTransferExpose {\n    /** 取得指定面板当前渲染的 AsamTree 实例。 */\n    getTree: (side: AsamTreeTransferSide) => AsamTreeInstance | undefined;\n    /** 使用原始业务键查找当前面板、当前搜索结果中的树节点。 */\n    getTreeNode: (side: AsamTreeTransferSide, key: AsamTreeTransferKey) => ReturnType<AsamTreeInstance['getNode']> | undefined;\n    /** 清空指定面板搜索，保留勾选与已选值。 */\n    clearQuery: (side: AsamTreeTransferSide) => void;\n}"
+			]
+		},
+		{
+			"name": "AsamTreeTransferKey",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export type AsamTreeTransferKey = string | number;"
+			]
+		},
+		{
+			"name": "AsamTreeTransferNode",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export interface AsamTreeTransferNode {\n    key: AsamTreeTransferKey;\n    label: string;\n    /** 省略或为空时，该节点为叶子。 */\n    children?: readonly AsamTreeTransferNode[];\n    /** 禁用分支时，其后代也不可移动。 */\n    disabled?: boolean;\n}"
+			]
+		},
+		{
+			"name": "AsamTreeTransferProps",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export interface AsamTreeTransferProps {\n    /** 完整本地树。两侧按已选叶子自动保留对应的祖先路径。 */\n    data: readonly AsamTreeTransferNode[];\n    /** 右侧叶子的键。面板内勾选独立暂存。 */\n    modelValue: readonly AsamTreeTransferKey[];\n    /** 按左、右顺序指定箭头旁的文案。省略或留空时只显示箭头。 */\n    buttonTexts?: readonly [string, string];\n    /** 按左、右顺序指定标题，也用于面板及搜索框的可访问名称。 */\n    titles?: readonly [string, string];\n    /** 是否显示双侧搜索，默认开启。 */\n    filterable?: boolean;\n    /** 左侧树的展示参数和节点事件监听。 */\n    leftTreeProps?: AsamTreeTransferTreeProps;\n    /** 右侧树的展示参数和节点事件监听。 */\n    rightTreeProps?: AsamTreeTransferTreeProps;\n}"
+			]
+		},
+		{
+			"name": "AsamTreeTransferSide",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export type AsamTreeTransferSide = 'left' | 'right';"
+			]
+		},
+		{
+			"name": "AsamTreeTransferSlots",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export interface AsamTreeTransferSlots {\n    /** 替换左侧完整标题区，包括默认灰底和内边距。 */\n    'left-title'?: (scope: {\n        title: string;\n    }) => unknown;\n    /** 替换右侧完整标题区，包括默认灰底和内边距。 */\n    'right-title'?: (scope: {\n        title: string;\n    }) => unknown;\n    /** 替换移回按钮的内容。 */\n    'move-left'?: () => unknown;\n    /** 替换移入按钮的内容。 */\n    'move-right'?: () => unknown;\n}"
+			]
+		},
+		{
+			"name": "AsamTreeTransferTreeProps",
+			"kind": "type",
+			"typeOnly": true,
+			"availableInInstalledPackage": true,
+			"declarations": [
+				"export type AsamTreeTransferTreeProps = Pick<AsamTreeProps, 'accordion' | 'indent' | 'highlightCurrent' | 'defaultExpandAll' | 'expandOnClickNode' | 'renderAfterExpand' | 'emptyText'> & {\n    /** 使用原始业务键。需要只展开指定分支时，将 defaultExpandAll 设为 false。 */\n    defaultExpandedKeys?: readonly AsamTreeTransferKey[];\n    onNodeClick?: AsamTreeProps['onNode-click'];\n    onNodeExpand?: AsamTreeProps['onNode-expand'];\n    onNodeCollapse?: AsamTreeProps['onNode-collapse'];\n    onCurrentChange?: AsamTreeProps['onCurrent-change'];\n    onNodeContextmenu?: AsamTreeProps['onNode-contextmenu'];\n};"
 			]
 		},
 		{
@@ -7519,36 +7771,7 @@
 		{
 			"title": "应用脚手架",
 			"route": "/pro/v2-036.html",
-			"types": [
-				{
-					"symbol": "OfflineOptions",
-					"declaration": "export interface OfflineOptions {\r\n\tproject: string;\r\n\tkit: string;\r\n\tstore: string;\r\n}"
-				},
-				{
-					"symbol": "Scenario",
-					"declaration": "export type Scenario = 'normal' | 'empty' | 'business' | 'network' | 'offline' | 'late';"
-				},
-				{
-					"symbol": "ScaffoldOptions",
-					"declaration": "export interface ScaffoldOptions {\r\n\t/** Existing absolute directory; generator never writes outside root/output. */\r\n\troot: string;\r\n\t/** Explicit safe relative path; spaces and Unicode supported. */\r\n\toutput: string;\r\n\tmode?: 'new' | 'integrate';\r\n\tname?: string;\r\n\ttitle?: string;\r\n\tnamespace?: string;\r\n\tlocale?: 'zh-CN' | 'en-US';\r\n\ttheme?: 'light' | 'dark' | 'system';\r\n\tseed?: number;\r\n\tscenario?: Scenario;\r\n\t/** Immutable normal producer packages, required on first generation. */\r\n\tpackages?: { ui: string; pro: string };\r\n}"
-				},
-				{
-					"symbol": "PlanEntry",
-					"declaration": "export interface PlanEntry {\r\n\tid: string;\r\n\tpath: string;\r\n\taction: 'add' | 'modify' | 'unchanged' | 'conflict';\r\n\treason?: string;\r\n\tbefore: string | null;\r\n\tafter: string;\r\n\tbytes: number;\r\n\tcontent: string;\r\n\tsource: string;\r\n}"
-				},
-				{
-					"symbol": "ScaffoldPlan",
-					"declaration": "export interface ScaffoldPlan {\r\n\tid: string;\r\n\tversion: string;\r\n\tsource: string;\r\n\ttarget: string;\r\n\tnamespace: string;\r\n\tmanifestPath: string;\r\n\tpendingPath: string;\r\n\tguards: Record<string, string | null>;\r\n\tentries: PlanEntry[];\r\n\tpackageDiff: { before: string | null; after: string };\r\n}"
-				},
-				{
-					"symbol": "ApplyResult",
-					"declaration": "export interface ApplyResult {\r\n\tstatus: 'applied' | 'unchanged' | 'conflict' | 'partial';\r\n\tplanId: string;\r\n\twrites?: number;\r\n\ttarget?: string;\r\n\tconflicts?: PlanEntry[];\r\n\tcompleted?: string[];\r\n\tinFlight?: string;\r\n\t/** Completion scan mismatches; user bytes are never rolled back. */\r\n\tchanged?: { path: string; expected: string | null; actual: string | null }[];\r\n\terror?: string;\r\n\trecovery?: string;\r\n\trecoveredManifest?: boolean;\r\n}"
-				},
-				{
-					"symbol": "VerifyResult",
-					"declaration": "export interface VerifyResult {\r\n\tstatus: 'verified' | 'changed';\r\n\tversion: string;\r\n\tsource: string;\r\n\tresults: { path: string; expected: string; actual: string | null }[];\r\n}"
-				}
-			]
+			"types": []
 		},
 		{
 			"title": "任务工作台",
@@ -7556,11 +7779,11 @@
 			"types": [
 				{
 					"symbol": "NavigationItem",
-					"declaration": "export interface NavigationItem {\n\tid: string;\n\tparentId?: string;\n\tpath: string;\n\t/** Optional menu landing location for a parameterized route. */\n\tlocation?: RouteLocationRaw;\n\ttitle: string;\n\ticon?: string;\n\tresource: string;\n\tcache?: boolean;\n\tpinned?: boolean;\n\thidden?: boolean;\n\tiframe?: string;\n}"
+					"declaration": "export interface NavigationItem {\r\n\tid: string;\r\n\tparentId?: string;\r\n\tpath: string;\r\n\t/** Optional menu landing location for a parameterized route. */\r\n\tlocation?: RouteLocationRaw;\r\n\ttitle: string;\r\n\ticon?: string;\r\n\tresource: string;\r\n\tcache?: boolean;\r\n\tpinned?: boolean;\r\n\thidden?: boolean;\r\n\tiframe?: string;\r\n}"
 				},
 				{
 					"symbol": "NavigationTab",
-					"declaration": "export interface NavigationTab {\n\tid: string;\n\trouteId: string;\n\tfullPath: string;\n\ttitle: string;\n\tcacheKey: string;\n\tcache: boolean;\n\tpinned: boolean;\n\tepoch: number;\n}"
+					"declaration": "export interface NavigationTab {\r\n\tid: string;\r\n\trouteId: string;\r\n\tfullPath: string;\r\n\ttitle: string;\r\n\tcacheKey: string;\r\n\tcache: boolean;\r\n\tpinned: boolean;\r\n\tepoch: number;\r\n}"
 				},
 				{
 					"symbol": "NavigationAction",
@@ -7568,11 +7791,11 @@
 				},
 				{
 					"symbol": "NavigationOptions",
-					"declaration": "export interface NavigationOptions {\n\trouter: Router;\n\t/** Explicit allowlist. Remote strings never become import paths. */\n\tcomponents: Readonly<Record<string, Component>>;\n\tload: (context: { signal: AbortSignal; scope: string }) => Promise<readonly NavigationItem[]>;\n\tfallback: RouteLocationRaw;\n\tscope?: string;\n\tconfirm?: (\n\t\taction: NavigationAction,\n\t\tfrom: RouteLocationNormalizedLoaded\n\t) => boolean | Promise<boolean>;\n\tvisible?: (item: Readonly<NavigationItem>) => boolean;\n\tcacheKey?: (route: RouteLocationNormalized, item: Readonly<NavigationItem>) => string;\n\t/** Number of retained page instances; default 10. */\n\tmaxCache?: number;\n}"
+					"declaration": "export interface NavigationOptions {\r\n\trouter: Router;\r\n\t/** Explicit allowlist. Remote strings never become import paths. */\r\n\tcomponents: Readonly<Record<string, Component>>;\r\n\tload: (context: { signal: AbortSignal; scope: string }) => Promise<readonly NavigationItem[]>;\r\n\tfallback: RouteLocationRaw;\r\n\tscope?: string;\r\n\tconfirm?: (\r\n\t\taction: NavigationAction,\r\n\t\tfrom: RouteLocationNormalizedLoaded\r\n\t) => boolean | Promise<boolean>;\r\n\tvisible?: (item: Readonly<NavigationItem>) => boolean;\r\n\tcacheKey?: (route: RouteLocationNormalized, item: Readonly<NavigationItem>) => string;\r\n\t/** Number of retained page instances; default 10. */\r\n\tmaxCache?: number;\r\n}"
 				},
 				{
 					"symbol": "EmbedPolicy",
-					"declaration": "export interface EmbedPolicy {\n\tresolve: (input: string) => string;\n\tallow: (url: URL) => boolean;\n\tsandbox?: string;\n\tpermissions?: string;\n\treferrerPolicy?: ReferrerPolicy;\n}"
+					"declaration": "export interface EmbedPolicy {\r\n\tresolve: (input: string) => string;\r\n\tallow: (url: URL) => boolean;\r\n\tsandbox?: string;\r\n\tpermissions?: string;\r\n\treferrerPolicy?: ReferrerPolicy;\r\n}"
 				},
 				{
 					"symbol": "WorkbenchId",
@@ -7584,55 +7807,55 @@
 				},
 				{
 					"symbol": "WorkbenchContext",
-					"declaration": "export interface WorkbenchContext {\n\treadonly scope: string;\n\treadonly identity: string;\n\treadonly revision: string | number;\n}"
+					"declaration": "export interface WorkbenchContext {\r\n\treadonly scope: string;\r\n\treadonly identity: string;\r\n\treadonly revision: string | number;\r\n}"
 				},
 				{
 					"symbol": "WorkbenchMetric",
-					"declaration": "export interface WorkbenchMetric {\n\treadonly id: WorkbenchId;\n\treadonly label: string;\n\treadonly value: number | null;\n\treadonly unit: string;\n\treadonly precision?: number;\n\treadonly helper: string;\n\treadonly trend?: AsamTrendProps;\n}"
+					"declaration": "export interface WorkbenchMetric {\r\n\treadonly id: WorkbenchId;\r\n\treadonly label: string;\r\n\treadonly value: number | null;\r\n\treadonly unit: string;\r\n\treadonly precision?: number;\r\n\treadonly helper: string;\r\n\treadonly trend?: AsamTrendProps;\r\n}"
 				},
 				{
 					"symbol": "WorkbenchLink",
-					"declaration": "export interface WorkbenchLink {\n\treadonly id: WorkbenchId;\n\treadonly label: string;\n\treadonly description: string;\n\treadonly target: string;\n\treadonly permission?: string;\n\treadonly hidden?: boolean;\n}"
+					"declaration": "export interface WorkbenchLink {\r\n\treadonly id: WorkbenchId;\r\n\treadonly label: string;\r\n\treadonly description: string;\r\n\treadonly target: string;\r\n\treadonly permission?: string;\r\n\treadonly hidden?: boolean;\r\n}"
 				},
 				{
 					"symbol": "WorkbenchTask",
-					"declaration": "export interface WorkbenchTask {\n\treadonly id: WorkbenchId;\n\treadonly title: string;\n\treadonly description: string;\n\treadonly status: AsamTaskStatus;\n\treadonly assignees: readonly AsamAvatarItem[];\n\treadonly progress?: number | null;\n\t/** ISO 8601 with explicit offset, or null. Display uses configured timeZone. */\n\treadonly dueAt?: string | null;\n\treadonly target: string;\n\treadonly permission?: string;\n}"
+					"declaration": "export interface WorkbenchTask {\r\n\treadonly id: WorkbenchId;\r\n\treadonly title: string;\r\n\treadonly description: string;\r\n\treadonly status: AsamTaskStatus;\r\n\treadonly assignees: readonly AsamAvatarItem[];\r\n\treadonly progress?: number | null;\r\n\t/** ISO 8601 with explicit offset, or null. Display uses configured timeZone. */\r\n\treadonly dueAt?: string | null;\r\n\treadonly target: string;\r\n\treadonly permission?: string;\r\n}"
 				},
 				{
 					"symbol": "WorkbenchActivity",
-					"declaration": "export interface WorkbenchActivity {\n\treadonly id: WorkbenchId;\n\treadonly text: string;\n\treadonly at: string | null;\n\treadonly target: string;\n\treadonly permission?: string;\n}"
+					"declaration": "export interface WorkbenchActivity {\r\n\treadonly id: WorkbenchId;\r\n\treadonly text: string;\r\n\treadonly at: string | null;\r\n\treadonly target: string;\r\n\treadonly permission?: string;\r\n}"
 				},
 				{
 					"symbol": "WorkbenchSnapshot",
-					"declaration": "export interface WorkbenchSnapshot {\n\treadonly version: string;\n\treadonly workspace: {\n\t\treadonly title: string;\n\t\treadonly description: string;\n\t\treadonly name: string;\n\t};\n\treadonly metrics: readonly WorkbenchMetric[];\n\treadonly shortcuts: readonly WorkbenchLink[];\n\treadonly tasks: readonly WorkbenchTask[];\n\treadonly activities: readonly WorkbenchActivity[];\n}"
+					"declaration": "export interface WorkbenchSnapshot {\r\n\treadonly version: string;\r\n\treadonly workspace: {\r\n\t\treadonly title: string;\r\n\t\treadonly description: string;\r\n\t\treadonly name: string;\r\n\t};\r\n\treadonly metrics: readonly WorkbenchMetric[];\r\n\treadonly shortcuts: readonly WorkbenchLink[];\r\n\treadonly tasks: readonly WorkbenchTask[];\r\n\treadonly activities: readonly WorkbenchActivity[];\r\n}"
 				},
 				{
 					"symbol": "WorkbenchService",
-					"declaration": "export interface WorkbenchService {\n\tload(context: WorkbenchContext & { signal: AbortSignal }): Promise<WorkbenchSnapshot>;\n}"
+					"declaration": "export interface WorkbenchService {\r\n\tload(context: WorkbenchContext & { signal: AbortSignal }): Promise<WorkbenchSnapshot>;\r\n}"
 				},
 				{
 					"symbol": "WorkbenchNavigator",
-					"declaration": "export interface WorkbenchNavigator {\n\tnavigate(location: RouteLocationRaw): Promise<boolean>;\n}"
+					"declaration": "export interface WorkbenchNavigator {\r\n\tnavigate(location: RouteLocationRaw): Promise<boolean>;\r\n}"
 				},
 				{
 					"symbol": "WorkbenchTarget",
-					"declaration": "export interface WorkbenchTarget {\n\treadonly id: string;\n\treadonly location: RouteLocationRaw;\n\treadonly permission?: string;\n}"
+					"declaration": "export interface WorkbenchTarget {\r\n\treadonly id: string;\r\n\treadonly location: RouteLocationRaw;\r\n\treadonly permission?: string;\r\n}"
 				},
 				{
 					"symbol": "WorkbenchAction",
-					"declaration": "export interface WorkbenchAction {\n\treadonly id: string;\n\treadonly label: string;\n\treadonly permission: string;\n\treadonly disabled?: boolean;\n\treadonly hidden?: boolean;\n\trun(input: WorkbenchContext & { task: WorkbenchTask; signal: AbortSignal }): Promise<void>;\n}"
+					"declaration": "export interface WorkbenchAction {\r\n\treadonly id: string;\r\n\treadonly label: string;\r\n\treadonly permission: string;\r\n\treadonly disabled?: boolean;\r\n\treadonly hidden?: boolean;\r\n\trun(input: WorkbenchContext & { task: WorkbenchTask; signal: AbortSignal }): Promise<void>;\r\n}"
 				},
 				{
 					"symbol": "WorkbenchHost",
-					"declaration": "export interface WorkbenchHost {\n\treadonly context: WorkbenchContext;\n\treadonly service: WorkbenchService;\n\treadonly navigator: WorkbenchNavigator;\n\treadonly targets: readonly WorkbenchTarget[];\n\treadonly actions?: readonly WorkbenchAction[];\n\treadonly disabled?: boolean;\n\treadonly readonly?: boolean;\n\t/** Synchronous host authorization. This is presentation policy, not server authorization. */\n\treadonly allowed: (permission: string) => boolean;\n\t/** Can synchronously replace/unmount the host. Rechecked before calling services. */\n\treadonly onEvent?: (event: WorkbenchEvent) => void;\n}"
+					"declaration": "export interface WorkbenchHost {\r\n\treadonly context: WorkbenchContext;\r\n\treadonly service: WorkbenchService;\r\n\treadonly navigator: WorkbenchNavigator;\r\n\treadonly targets: readonly WorkbenchTarget[];\r\n\treadonly actions?: readonly WorkbenchAction[];\r\n\treadonly disabled?: boolean;\r\n\treadonly readonly?: boolean;\r\n\t/** Synchronous host authorization. This is presentation policy, not server authorization. */\r\n\treadonly allowed: (permission: string) => boolean;\r\n\t/** Can synchronously replace/unmount the host. Rechecked before calling services. */\r\n\treadonly onEvent?: (event: WorkbenchEvent) => void;\r\n}"
 				},
 				{
 					"symbol": "WorkbenchEvent",
-					"declaration": "export interface WorkbenchEvent {\n\treadonly type: 'load' | 'loaded' | 'navigate' | 'action';\n\treadonly context: WorkbenchContext;\n\treadonly id?: WorkbenchId;\n}"
+					"declaration": "export interface WorkbenchEvent {\r\n\treadonly type: 'load' | 'loaded' | 'navigate' | 'action';\r\n\treadonly context: WorkbenchContext;\r\n\treadonly id?: WorkbenchId;\r\n}"
 				},
 				{
 					"symbol": "WorkbenchPageProps",
-					"declaration": "export interface WorkbenchPageProps {\n\thost: WorkbenchHost;\n\tsize?: AsamControlSize;\n\ttimeZone?: string;\n}"
+					"declaration": "export interface WorkbenchPageProps {\r\n\thost: WorkbenchHost;\r\n\tsize?: AsamControlSize;\r\n\ttimeZone?: string;\r\n}"
 				}
 			]
 		},
@@ -7834,7 +8057,7 @@
 				},
 				{
 					"symbol": "RegistrationReceipt",
-					"declaration": "export interface RegistrationReceipt {\r\n\treadonly id: string;\r\n\treadonly email: string;\r\n\treadonly status: 'created' | 'expired' | 'verified';\r\n}"
+					"declaration": "export interface RegistrationReceipt {\r\n\treadonly id: string;\r\n\treadonly email: string;\r\n\treadonly status: 'created' | 'expired';\r\n}"
 				},
 				{
 					"symbol": "VerificationMailRequest",
@@ -7842,11 +8065,11 @@
 				},
 				{
 					"symbol": "RegistrationResultProps",
-					"declaration": "export interface RegistrationResultProps {\r\n\treceipt: RegistrationReceipt;\r\n\tresend: (\r\n\t\treceipt: RegistrationReceipt,\r\n\t\trequest: VerificationMailRequest\r\n\t) => Promise<'sent' | 'expired' | { readonly status: 'sent'; readonly retryAfter: number }>;\r\n\tworkspace?: boolean;\r\n\tdisabled?: boolean;\r\n\treadonly?: boolean;\r\n}"
+					"declaration": "export interface RegistrationResultProps {\r\n\treceipt: RegistrationReceipt;\r\n\tresend: (\r\n\t\treceipt: RegistrationReceipt,\r\n\t\trequest: VerificationMailRequest\r\n\t) => Promise<'sent' | 'expired'>;\r\n\tdisabled?: boolean;\r\n\treadonly?: boolean;\r\n}"
 				},
 				{
 					"symbol": "RegistrationResultEmits",
-					"declaration": "export interface RegistrationResultEmits {\r\n\tnavigate: [destination: 'login' | 'register'];\r\n\tworkspace: [];\r\n}"
+					"declaration": "export interface RegistrationResultEmits {\r\n\tnavigate: [destination: 'login' | 'register'];\r\n}"
 				},
 				{
 					"symbol": "AccountSettingsComposition",
@@ -8026,7 +8249,7 @@
 				},
 				{
 					"symbol": "FailureReason",
-					"declaration": "export interface FailureReason {\r\n\treadonly id: 'purpose' | 'project';\r\n\treadonly title: string;\r\n\treadonly description: string;\r\n\treadonly target?: 'draft-purpose' | 'draft-project';\r\n}"
+					"declaration": "export interface FailureReason {\r\n\treadonly id: 'purpose' | 'project';\r\n\treadonly title: string;\r\n\treadonly description: string;\r\n\treadonly target: 'draft-purpose' | 'draft-project';\r\n}"
 				},
 				{
 					"symbol": "FailureSnapshot",
@@ -8058,7 +8281,7 @@
 				},
 				{
 					"symbol": "ReceiptData",
-					"declaration": "export interface ReceiptData {\r\n\treadonly identity: ResultIdentity;\r\n\treadonly subject: string;\r\n\treadonly number: string;\r\n\treadonly applicant: string;\r\n\t/** Host-provided ISO timestamp with an explicit time zone. */\r\n\treadonly submittedAt?: string;\r\n\treadonly amountCents: number | null;\r\n\treadonly provenance: 'synthetic' | 'host-confirmed';\r\n\treadonly steps: readonly {\r\n\t\treadonly id: string;\r\n\t\treadonly title: string;\r\n\t\treadonly state: 'done' | 'current' | 'waiting' | 'unknown';\r\n\t}[];\r\n}"
+					"declaration": "export interface ReceiptData {\r\n\treadonly identity: ResultIdentity;\r\n\treadonly subject: string;\r\n\treadonly number: string;\r\n\treadonly applicant: string;\r\n\treadonly submittedAt?: string;\r\n\treadonly amountCents: number | null;\r\n\treadonly provenance: 'synthetic' | 'host-confirmed';\r\n\treadonly steps: readonly {\r\n\t\treadonly id: string;\r\n\t\treadonly title: string;\r\n\t\treadonly state: 'done' | 'current' | 'waiting' | 'unknown';\r\n\t}[];\r\n}"
 				},
 				{
 					"symbol": "ReceiptSnapshot",

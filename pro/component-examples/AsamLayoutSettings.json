@@ -12,7 +12,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamButton type=\"primary\" @click=\"open = true\">布局设置</AsamButton>\n\t\t<AsamLayoutSettings v-model=\"settings\" v-model:open=\"open\" />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamLayoutSettings } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nimport { resolveAsamLayoutSettings } from '@asam-ui/pro/components';\nconst settings = ref(resolveAsamLayoutSettings());\nconst open = ref(false);\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamButton type=\"primary\" @click=\"open = true\">布局设置</AsamButton>\n\t\t<AsamLayoutSettings v-model=\"settings\" v-model:open=\"open\" />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamLayoutSettings } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nimport { resolveAsamLayoutSettings } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamLayoutSettingsBasicExample' });\nconst settings = ref(resolveAsamLayoutSettings());\nconst open = ref(false);\n</script>\n"
 						}
 					]
 				},
@@ -22,7 +22,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamButton type=\"primary\" @click=\"open = true\">布局设置</AsamButton>\n\t\t<AsamLayoutSettings v-model=\"settings\" v-model:open=\"open\" />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamLayoutSettings } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nimport { resolveAsamLayoutSettings } from '@asam-ui/pro/components';\nconst settings = ref(resolveAsamLayoutSettings());\nconst open = ref(false);\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamButton type=\"primary\" @click=\"open = true\">布局设置</AsamButton>\n\t\t<AsamLayoutSettings v-model=\"settings\" v-model:open=\"open\" />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamLayoutSettings } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nimport { resolveAsamLayoutSettings } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamLayoutSettingsBasicExample' });\nconst settings = ref(resolveAsamLayoutSettings());\nconst open = ref(false);\n</script>\n"
 						}
 					]
 				}
@@ -38,7 +38,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamButton type=\"primary\" @click=\"open = true\">即时设置</AsamButton>\n\t\t<AsamLayoutSettings v-model=\"settings\" v-model:open=\"open\" live />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamLayoutSettings } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nimport { resolveAsamLayoutSettings } from '@asam-ui/pro/components';\nconst settings = ref(resolveAsamLayoutSettings());\nconst open = ref(false);\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamButton type=\"primary\" @click=\"open = true\">即时设置</AsamButton>\n\t\t<AsamLayoutSettings v-model=\"settings\" v-model:open=\"open\" live />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamLayoutSettings } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nimport { resolveAsamLayoutSettings } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamLayoutSettingsLiveExample' });\nconst settings = ref(resolveAsamLayoutSettings());\nconst open = ref(false);\n</script>\n"
 						}
 					]
 				},
@@ -48,7 +48,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamButton type=\"primary\" @click=\"open = true\">即时设置</AsamButton>\n\t\t<AsamLayoutSettings v-model=\"settings\" v-model:open=\"open\" live />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamLayoutSettings } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nimport { resolveAsamLayoutSettings } from '@asam-ui/pro/components';\nconst settings = ref(resolveAsamLayoutSettings());\nconst open = ref(false);\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamButton type=\"primary\" @click=\"open = true\">即时设置</AsamButton>\n\t\t<AsamLayoutSettings v-model=\"settings\" v-model:open=\"open\" live />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamLayoutSettings } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nimport { resolveAsamLayoutSettings } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamLayoutSettingsLiveExample' });\nconst settings = ref(resolveAsamLayoutSettings());\nconst open = ref(false);\n</script>\n"
 						}
 					]
 				}

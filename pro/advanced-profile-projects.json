@@ -3,8 +3,8 @@
 	"projects": [
 		{
 			"language": "ts",
-			"project": "https://asam-ui.cn/downloads/releases/c28986dde3665d302c3868cfd38a760391c7820b50824b8486a231486dc05612/pro/examples/templates/advanced-profile.zip",
-			"source": "https://asam-ui.cn/downloads/releases/c28986dde3665d302c3868cfd38a760391c7820b50824b8486a231486dc05612/pro/examples/templates/advanced-profile-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/advanced-profile.zip",
+			"source": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/advanced-profile-source.zip",
 			"files": [
 				{
 					"path": "templates/cards/Models.ts",
@@ -33,13 +33,13 @@
 				},
 				{
 					"path": "templates/details/i18n/Parameters.ts",
-					"bytes": 6168,
-					"sha256": "6877dbb9a9e65bdb55293628d4629138a38e2e5f1afff189e4578f5138cd1101"
+					"bytes": 6254,
+					"sha256": "24c71cd44881c41dcbf4eeea5325fff4b5d3974cf8d3435156f2a289b8de90fb"
 				},
 				{
 					"path": "templates/details/i18n/en.ts",
-					"bytes": 7613,
-					"sha256": "065f54f59b7f93133f3cbfc16e3aaa96656a81043e11485206d1c2cdffe025cb"
+					"bytes": 7774,
+					"sha256": "9f094af22df08221abb0f373fe05404a9c0b1401301f508705ba8911781b05af"
 				},
 				{
 					"path": "templates/details/i18n/index.ts",
@@ -48,18 +48,18 @@
 				},
 				{
 					"path": "templates/details/i18n/zh-CN.ts",
-					"bytes": 7169,
-					"sha256": "8b2cb0a8ad51731bd56d85cb3c76f5f7ad81c508353f63ee2ddb51ec6e1eb92d"
+					"bytes": 7308,
+					"sha256": "66add3a2a944891faf3c0e834ca9ff93dd251af065763f4191edcf899dd3281e"
 				},
 				{
 					"path": "templates/profile/advanced/AdvancedProfilePage.vue",
-					"bytes": 1008,
-					"sha256": "d017eb0d8c0ea7f3e3df87719a70cc56ade2dfc79ebc16d37fb701b0c60f1d5e"
+					"bytes": 1029,
+					"sha256": "7061394293629e766543ab92bd5a2a400745f35573a25433854df00266e6c3b5"
 				},
 				{
 					"path": "templates/profile/advanced/AdvancedWorkflow.vue",
-					"bytes": 4103,
-					"sha256": "e6a088633fe644e8eecc4d8590d8e92861ad66dd6845f0fdc5aad301f8b88ed2"
+					"bytes": 4107,
+					"sha256": "6d54bb010609203fa1a32ffa848b0c7ddec315fecd410a69c046e57f4d47f56a"
 				},
 				{
 					"path": "templates/profile/advanced/App.vue",
@@ -88,33 +88,28 @@
 				},
 				{
 					"path": "templates/profile/basic/App.vue",
-					"bytes": 12126,
-					"sha256": "d737fbba145eac5af5aa18e466cbd788a0041ce74994b588fe8d1e3874282f18"
+					"bytes": 11077,
+					"sha256": "7442d44e392f973104a3e984f0f12557f847e4bbec985df14abd126fbd3941c9"
 				},
 				{
 					"path": "templates/profile/basic/BasicProfilePage.vue",
-					"bytes": 21529,
-					"sha256": "31867a9bd004930b38d97831c9af6b147323123708f5dbd7a3b9e3bb96772ca7"
+					"bytes": 17400,
+					"sha256": "1fc561d2bdd5e8c0f31da61ec4fbd9e3c83c9da996ede03a4a6f566a8308c426"
 				},
 				{
 					"path": "templates/profile/basic/Data.ts",
-					"bytes": 4192,
-					"sha256": "db7b88b9b19e1b307e75559f3af82cfd93d236bb9824728cc89f5d56e8703f07"
+					"bytes": 4078,
+					"sha256": "7913de8abc75862fba5f00e247f52c60e8168150277ee843ee91a8e72c57ad1f"
 				},
 				{
 					"path": "templates/profile/basic/Fixture.ts",
-					"bytes": 12998,
-					"sha256": "fc7d8591656b565bae33773f2d9483a6c4c3ad1ebfbc19397dc40f783af22d73"
+					"bytes": 11204,
+					"sha256": "473d826ca0a5302b1f6681e2999c73e821be0f186825a8ddfa6303d823ebb0f8"
 				},
 				{
 					"path": "templates/profile/basic/I18n.ts",
-					"bytes": 7984,
-					"sha256": "390c7c5612c380fc37b3d2719edb3c5392f82ad874f1e1c6de5033f939a6b6cf"
-				},
-				{
-					"path": "templates/profile/basic/ProfileList.vue",
-					"bytes": 2024,
-					"sha256": "bad067a4cdf74f8cb98b68d262c28573c42953e1083453c77d40179c76d89491"
+					"bytes": 7579,
+					"sha256": "1c0a3f33502684607d62ae34dc8226c2c38a15f0b437b39b6c1bcc07ca6da1fe"
 				},
 				{
 					"path": "templates/profile/basic/State.ts",
@@ -123,8 +118,8 @@
 				},
 				{
 					"path": "templates/profile/basic/Types.ts",
-					"bytes": 3102,
-					"sha256": "c8fb873ba8d65c5b5cca24a643cd9c7aa18ea0be06da600d284dac3c84c799b2"
+					"bytes": 3045,
+					"sha256": "07881354cc9b664184ecefd6177b73803be07014e65b1eb6fe3fe3b15da25280"
 				},
 				{
 					"path": "templates/shared/Id.ts",
@@ -138,38 +133,38 @@
 				},
 				{
 					"path": "package.json",
-					"bytes": 1134,
-					"sha256": "72db51e6e66cdbe563130ffab3029a9fcbfda47385eaeb445ae80cc698f1ea45"
+					"bytes": 1124,
+					"sha256": "d5a7639d6f40db7c4925667a6f78a65a9f99854b535a663d5eba05dd6f516693"
 				},
 				{
 					"path": "pnpm-lock.yaml",
-					"bytes": 68309,
-					"sha256": "4b9547398483ea7fef2df08f9cb296c2951e8a21a940fb15801b46c5849762bf"
+					"bytes": 68716,
+					"sha256": "a423154910c4bb0a1b6fb9fde0f5a39ccec792efecb8bc86a38236cae7307e16"
 				},
 				{
-					"path": "vendor/ui-158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88.tgz",
-					"bytes": 1282110,
-					"sha256": "158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88"
+					"path": "vendor/ui-db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342.tgz",
+					"bytes": 1336246,
+					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
 				},
 				{
-					"path": "vendor/pro-f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e.tgz",
-					"bytes": 483458,
-					"sha256": "f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e"
+					"path": "vendor/pro-839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f.tgz",
+					"bytes": 531566,
+					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
 				},
 				{
-					"path": "vendor/yudao-6b6ea135b08cbd6d9f182f6e57b7ba4eb527d70ac8ba82b442be523dd735332c.tgz",
-					"bytes": 5208,
-					"sha256": "6b6ea135b08cbd6d9f182f6e57b7ba4eb527d70ac8ba82b442be523dd735332c"
+					"path": "vendor/yudao-c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55.tgz",
+					"bytes": 5378,
+					"sha256": "c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55"
 				},
 				{
-					"path": "vendor/icons-feec5d6e09a546ba2c2ded6d69fc138df9454859356a2ce07c0006be30af2f84.tgz",
-					"bytes": 114588,
-					"sha256": "feec5d6e09a546ba2c2ded6d69fc138df9454859356a2ce07c0006be30af2f84"
+					"path": "vendor/icons-1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1.tgz",
+					"bytes": 113418,
+					"sha256": "1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1"
 				},
 				{
-					"path": "vendor/maps-96e0cecc3cefeca5a504ba9228e79ff2d86458f79d2f53afcc90da0a0984a892.tgz",
-					"bytes": 105688,
-					"sha256": "96e0cecc3cefeca5a504ba9228e79ff2d86458f79d2f53afcc90da0a0984a892"
+					"path": "vendor/maps-1dc37acaf452821a29651dfa9764fda1204fefcb4ab0cffbc0975a8753c6176f.tgz",
+					"bytes": 105518,
+					"sha256": "1dc37acaf452821a29651dfa9764fda1204fefcb4ab0cffbc0975a8753c6176f"
 				},
 				{
 					"path": "pnpm-workspace.yaml",
@@ -220,8 +215,8 @@
 		},
 		{
 			"language": "js",
-			"project": "https://asam-ui.cn/downloads/releases/c28986dde3665d302c3868cfd38a760391c7820b50824b8486a231486dc05612/pro/examples/templates/advanced-profile-js.zip",
-			"source": "https://asam-ui.cn/downloads/releases/c28986dde3665d302c3868cfd38a760391c7820b50824b8486a231486dc05612/pro/examples/templates/advanced-profile-js-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/advanced-profile-js.zip",
+			"source": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/advanced-profile-js-source.zip",
 			"files": [
 				{
 					"path": "templates/cards/Models.js",
@@ -255,8 +250,8 @@
 				},
 				{
 					"path": "templates/details/i18n/en.js",
-					"bytes": 7382,
-					"sha256": "021a7e904ba7f640b8d5b75097f41dd83922d1e8ea7d0b19ac0cd2635aa69413"
+					"bytes": 7543,
+					"sha256": "adbd17927d308555fcf4c87f873f6f28a6e02a0a2e53e5868b4ee057438efbe9"
 				},
 				{
 					"path": "templates/details/i18n/index.js",
@@ -265,18 +260,18 @@
 				},
 				{
 					"path": "templates/details/i18n/zh-CN.js",
-					"bytes": 6938,
-					"sha256": "498be4d294a5ff9829213f1395443c941abba8d83d382521cd9c28214e32b624"
+					"bytes": 7077,
+					"sha256": "70cb34ea4cf8339354bbccb46a2586e622a8a19f301ada467fbe24e1b0a67773"
 				},
 				{
 					"path": "templates/profile/advanced/AdvancedProfilePage.vue",
-					"bytes": 920,
-					"sha256": "f8bafe318262f8c2c699301a4b9bb31b8ab7cbc62fecf40bf645ab685e9ac790"
+					"bytes": 941,
+					"sha256": "2d48078262996ee93285b3777204b46f3b38d609135298a1d98c89601475a741"
 				},
 				{
 					"path": "templates/profile/advanced/AdvancedWorkflow.vue",
-					"bytes": 3919,
-					"sha256": "9c59006b3e8d2a0d4088278b3140e8b4baf654e1c2996e22b9247f420f010bcb"
+					"bytes": 3923,
+					"sha256": "424376c5f7eb23c2d1ec71bb23faf483d5c6233af753be48da59b548b11ac1df"
 				},
 				{
 					"path": "templates/profile/advanced/App.vue",
@@ -305,33 +300,28 @@
 				},
 				{
 					"path": "templates/profile/basic/App.vue",
-					"bytes": 11921,
-					"sha256": "d44bb6561fccb3767222abbd3db2870dc46edef7cc697879c41114ab567f6155"
+					"bytes": 10872,
+					"sha256": "9683be53652724c43da93e29a4b226f0c19bc5c144367ad5db7370535fb71804"
 				},
 				{
 					"path": "templates/profile/basic/BasicProfilePage.vue",
-					"bytes": 20912,
-					"sha256": "bc4eaabeac3b9b5cd1959939252ecfe1852a9eaefd6890c0c8856f6b747e24ba"
+					"bytes": 16800,
+					"sha256": "72b2b551c03810b2d18c86b80c9951a92eeb10d78070c9c5abf1ea11c117e9ac"
 				},
 				{
 					"path": "templates/profile/basic/Data.js",
-					"bytes": 3937,
-					"sha256": "9075951a1a627fe4ac6d85838103cc298b6d8a2eb9724bb0e7f255b28345616d"
+					"bytes": 3823,
+					"sha256": "2d4eaafa1b7d2fc030d26656df91da1e6d62a4e9ee279505e19a1bcf02a33f8b"
 				},
 				{
 					"path": "templates/profile/basic/Fixture.js",
-					"bytes": 11942,
-					"sha256": "f962afa8bc349a3b6f785576dce0e11546905a4e49eedc340a16dc61b6c15606"
+					"bytes": 10359,
+					"sha256": "2a96d751facdf7e9a5c08c0903e99ce4e5906e3a91bb56d900a5421535fbaa2d"
 				},
 				{
 					"path": "templates/profile/basic/I18n.js",
-					"bytes": 7483,
-					"sha256": "7b68d1a9ce069a80ac2ec6eaae3c5b53982d3dda2504634cd11d824d07694045"
-				},
-				{
-					"path": "templates/profile/basic/ProfileList.vue",
-					"bytes": 1791,
-					"sha256": "050d391bd89b1c1d0de1d14c6d6f5e835d27995e7afdb5ed6759580de1967c66"
+					"bytes": 7078,
+					"sha256": "897b51710a5cab3d1716377fc2671779ae7dac6ebf72ea8a3c073d712cf19242"
 				},
 				{
 					"path": "templates/profile/basic/State.js",
@@ -355,38 +345,38 @@
 				},
 				{
 					"path": "package.json",
-					"bytes": 1134,
-					"sha256": "72db51e6e66cdbe563130ffab3029a9fcbfda47385eaeb445ae80cc698f1ea45"
+					"bytes": 1124,
+					"sha256": "d5a7639d6f40db7c4925667a6f78a65a9f99854b535a663d5eba05dd6f516693"
 				},
 				{
 					"path": "pnpm-lock.yaml",
-					"bytes": 68309,
-					"sha256": "4b9547398483ea7fef2df08f9cb296c2951e8a21a940fb15801b46c5849762bf"
+					"bytes": 68716,
+					"sha256": "a423154910c4bb0a1b6fb9fde0f5a39ccec792efecb8bc86a38236cae7307e16"
 				},
 				{
-					"path": "vendor/ui-158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88.tgz",
-					"bytes": 1282110,
-					"sha256": "158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88"
+					"path": "vendor/ui-db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342.tgz",
+					"bytes": 1336246,
+					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
 				},
 				{
-					"path": "vendor/pro-f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e.tgz",
-					"bytes": 483458,
-					"sha256": "f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e"
+					"path": "vendor/pro-839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f.tgz",
+					"bytes": 531566,
+					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
 				},
 				{
-					"path": "vendor/yudao-6b6ea135b08cbd6d9f182f6e57b7ba4eb527d70ac8ba82b442be523dd735332c.tgz",
-					"bytes": 5208,
-					"sha256": "6b6ea135b08cbd6d9f182f6e57b7ba4eb527d70ac8ba82b442be523dd735332c"
+					"path": "vendor/yudao-c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55.tgz",
+					"bytes": 5378,
+					"sha256": "c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55"
 				},
 				{
-					"path": "vendor/icons-feec5d6e09a546ba2c2ded6d69fc138df9454859356a2ce07c0006be30af2f84.tgz",
-					"bytes": 114588,
-					"sha256": "feec5d6e09a546ba2c2ded6d69fc138df9454859356a2ce07c0006be30af2f84"
+					"path": "vendor/icons-1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1.tgz",
+					"bytes": 113418,
+					"sha256": "1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1"
 				},
 				{
-					"path": "vendor/maps-96e0cecc3cefeca5a504ba9228e79ff2d86458f79d2f53afcc90da0a0984a892.tgz",
-					"bytes": 105688,
-					"sha256": "96e0cecc3cefeca5a504ba9228e79ff2d86458f79d2f53afcc90da0a0984a892"
+					"path": "vendor/maps-1dc37acaf452821a29651dfa9764fda1204fefcb4ab0cffbc0975a8753c6176f.tgz",
+					"bytes": 105518,
+					"sha256": "1dc37acaf452821a29651dfa9764fda1204fefcb4ab0cffbc0975a8753c6176f"
 				},
 				{
 					"path": "pnpm-workspace.yaml",

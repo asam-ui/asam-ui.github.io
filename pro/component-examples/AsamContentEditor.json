@@ -12,7 +12,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamContentEditor kind=\"markdown\" v-model=\"value\" label=\"项目说明\" />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamContentEditor } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nconst value = ref('# 项目说明\\n记录目标与进度。');\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamContentEditor kind=\"markdown\" v-model=\"value\" label=\"项目说明\" />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamContentEditor } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\ndefineOptions({ name: 'AsamContentEditorMarkdownExample' });\nconst value = ref('# 项目说明\\n记录目标与进度。');\n</script>\n"
 						}
 					]
 				},
@@ -22,7 +22,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamContentEditor kind=\"markdown\" v-model=\"value\" label=\"项目说明\" />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamContentEditor } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nconst value = ref('# 项目说明\\n记录目标与进度。');\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamContentEditor kind=\"markdown\" v-model=\"value\" label=\"项目说明\" />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamContentEditor } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\ndefineOptions({ name: 'AsamContentEditorMarkdownExample' });\nconst value = ref('# 项目说明\\n记录目标与进度。');\n</script>\n"
 						}
 					]
 				}
@@ -38,7 +38,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamContentEditor\n\t\t\tkind=\"markdown\"\n\t\t\tmodel-value=\"# 项目说明\n本项目已发布。\"\n\t\t\tlabel=\"项目说明\"\n\t\t\treadonly\n\t\t/>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamContentEditor } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamContentEditor\n\t\t\tkind=\"markdown\"\n\t\t\tmodel-value=\"# 项目说明\n本项目已发布。\"\n\t\t\tlabel=\"项目说明\"\n\t\t\treadonly\n\t\t/>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamContentEditor } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamContentEditorReadonlyExample' });\n</script>\n"
 						}
 					]
 				},
@@ -48,7 +48,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamContentEditor\n\t\t\tkind=\"markdown\"\n\t\t\tmodel-value=\"# 项目说明\n本项目已发布。\"\n\t\t\tlabel=\"项目说明\"\n\t\t\treadonly\n\t\t/>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamContentEditor } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamContentEditor\n\t\t\tkind=\"markdown\"\n\t\t\tmodel-value=\"# 项目说明\n本项目已发布。\"\n\t\t\tlabel=\"项目说明\"\n\t\t\treadonly\n\t\t/>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamContentEditor } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamContentEditorReadonlyExample' });\n</script>\n"
 						}
 					]
 				}
@@ -64,7 +64,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamContentEditor kind=\"markdown\" v-model=\"value\" label=\"项目说明\" disabled />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamContentEditor } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nconst value = ref('# 项目说明\\n记录目标与进度。');\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamContentEditor kind=\"markdown\" v-model=\"value\" label=\"项目说明\" disabled />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamContentEditor } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\ndefineOptions({ name: 'AsamContentEditorDisabledExample' });\nconst value = ref('# 项目说明\\n记录目标与进度。');\n</script>\n"
 						}
 					]
 				},
@@ -74,7 +74,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamContentEditor kind=\"markdown\" v-model=\"value\" label=\"项目说明\" disabled />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamContentEditor } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nconst value = ref('# 项目说明\\n记录目标与进度。');\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamContentEditor kind=\"markdown\" v-model=\"value\" label=\"项目说明\" disabled />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamContentEditor } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\ndefineOptions({ name: 'AsamContentEditorDisabledExample' });\nconst value = ref('# 项目说明\\n记录目标与进度。');\n</script>\n"
 						}
 					]
 				}

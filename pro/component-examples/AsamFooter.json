@@ -12,7 +12,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamFooter label=\"项目页脚\">© ASAM UI · 项目工作台</AsamFooter>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamFooter } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamFooter label=\"项目页脚\">© ASAM UI · 项目工作台</AsamFooter>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamFooter } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamFooterBasicExample' });\n</script>\n"
 						}
 					]
 				},
@@ -22,7 +22,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamFooter label=\"项目页脚\">© ASAM UI · 项目工作台</AsamFooter>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamFooter } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamFooter label=\"项目页脚\">© ASAM UI · 项目工作台</AsamFooter>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamFooter } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamFooterBasicExample' });\n</script>\n"
 						}
 					]
 				}
@@ -38,7 +38,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamFooter label=\"帮助与说明\">\n\t\t\t<a href=\"/getting-started.html\">开始使用</a>\n\t\t\t<span>·</span>\n\t\t\t<a href=\"/design-system.html\">设计系统</a>\n\t\t</AsamFooter>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamFooter } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamFooter label=\"帮助与说明\">\n\t\t\t<a href=\"/getting-started.html\">开始使用</a>\n\t\t\t<span>·</span>\n\t\t\t<a href=\"/design-system.html\">设计系统</a>\n\t\t</AsamFooter>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamFooter } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamFooterLinksExample' });\n</script>\n"
 						}
 					]
 				},
@@ -48,7 +48,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamFooter label=\"帮助与说明\">\n\t\t\t<a href=\"/getting-started.html\">开始使用</a>\n\t\t\t<span>·</span>\n\t\t\t<a href=\"/design-system.html\">设计系统</a>\n\t\t</AsamFooter>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamFooter } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamFooter label=\"帮助与说明\">\n\t\t\t<a href=\"/getting-started.html\">开始使用</a>\n\t\t\t<span>·</span>\n\t\t\t<a href=\"/design-system.html\">设计系统</a>\n\t\t</AsamFooter>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamFooter } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamFooterLinksExample' });\n</script>\n"
 						}
 					]
 				}

@@ -801,6 +801,263 @@
 			]
 		},
 		{
+			"name": "AsamTreeTransfer",
+			"title": "树形穿梭",
+			"category": "字段与表单",
+			"description": "从完整本地树中选择叶子，两侧各自保留必要的祖先路径。",
+			"usage": "通过 data 传入完整本地树。每个节点提供全树唯一的字符串或数字 key、显示名称 label，以及可选的 children 和 disabled。没有子节点的节点视为叶子。通过 v-model 传入已选叶子键数组。勾选父节点会暂存可操作的后代叶子，部分勾选时显示半选，点击移动按钮才提交模型。禁用节点及其后代不能移动。左右搜索各自保留匹配节点的祖先路径，清空搜索后恢复视图并保留勾选和已选值。",
+			"route": "/pro/component-AsamTreeTransfer.html",
+			"examples": [
+				{
+					"id": "basic",
+					"key": "pro/AsamTreeTransfer/basic",
+					"title": "部门与团队穿梭"
+				},
+				{
+					"id": "empty-selection",
+					"key": "pro/AsamTreeTransfer/empty-selection",
+					"title": "从空选择开始"
+				},
+				{
+					"id": "disabled-branches",
+					"key": "pro/AsamTreeTransfer/disabled-branches",
+					"title": "禁用叶子与整支锁定"
+				},
+				{
+					"id": "nested-search",
+					"key": "pro/AsamTreeTransfer/nested-search",
+					"title": "多层树与双侧搜索"
+				},
+				{
+					"id": "controlled-value",
+					"key": "pro/AsamTreeTransfer/controlled-value",
+					"title": "外部赋值与键的类型"
+				},
+				{
+					"id": "custom-buttons",
+					"key": "pro/AsamTreeTransfer/custom-buttons",
+					"title": "自定义穿梭按钮"
+				},
+				{
+					"id": "custom-titles",
+					"key": "pro/AsamTreeTransfer/custom-titles",
+					"title": "自定义两侧标题区"
+				},
+				{
+					"id": "tree-instance",
+					"key": "pro/AsamTreeTransfer/tree-instance",
+					"title": "配置左右树、监听事件和调用实例"
+				}
+			],
+			"source": "/pro/component-examples/AsamTreeTransfer.json",
+			"models": [
+				{
+					"name": "modelValue",
+					"type": "readonly AsamTreeTransferKey[]",
+					"event": "update:modelValue"
+				}
+			],
+			"apis": [
+				{
+					"kind": "props",
+					"symbol": "AsamTreeTransferProps",
+					"definition": "import type { AsamTreeTransferProps, AsamTreeTransferNode, AsamTreeTransferKey, AsamTreeTransferTreeProps } from '@asam-ui/pro';\n\n// AsamTreeTransferProps\ntype PublicContract = {\n\t\"data\": readonly AsamTreeTransferNode[];\n\t\"modelValue\": readonly AsamTreeTransferKey[];\n\t\"buttonTexts\"?: readonly [string, string] | undefined;\n\t\"titles\"?: readonly [string, string] | undefined;\n\t\"filterable\"?: boolean | undefined;\n\t\"leftTreeProps\"?: AsamTreeTransferTreeProps | undefined;\n\t\"rightTreeProps\"?: AsamTreeTransferTreeProps | undefined;\n};",
+					"signatures": [],
+					"members": [
+						{
+							"name": "data",
+							"description": "完整本地树。每个节点以全树唯一的 key 标识，children 省略或为空时视为叶子。",
+							"type": "readonly AsamTreeTransferNode[]",
+							"required": true,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "modelValue",
+							"description": "右侧叶子的键。面板内勾选独立暂存。",
+							"type": "readonly AsamTreeTransferKey[]",
+							"required": true,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "buttonTexts",
+							"description": "按左、右顺序指定箭头旁的文字。省略或留空时仅显示箭头。对应插槽可替换内容。",
+							"type": "readonly [string, string] | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "titles",
+							"description": "按左、右顺序指定标题，也用于面板及搜索框的可访问名称。",
+							"type": "readonly [string, string] | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "filterable",
+							"description": "是否显示双侧搜索，默认开启。",
+							"type": "boolean | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "true",
+							"enumValues": [
+								"false",
+								"true"
+							]
+						},
+						{
+							"name": "leftTreeProps",
+							"description": "左侧树的展示参数和节点事件监听。",
+							"type": "AsamTreeTransferTreeProps | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "rightTreeProps",
+							"description": "右侧树的展示参数和节点事件监听。",
+							"type": "AsamTreeTransferTreeProps | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						}
+					]
+				},
+				{
+					"kind": "events",
+					"symbol": "AsamTreeTransferEmits",
+					"definition": "import type { AsamTreeTransferEmits, AsamTreeTransferKey, AsamTreeTransferSide } from '@asam-ui/pro';\n\n// AsamTreeTransferEmits\ntype PublicContract = {\n\t\"update:modelValue\": [value: AsamTreeTransferKey[]];\n\t\"change\": [value: AsamTreeTransferKey[], direction: AsamTreeTransferSide, movedKeys: AsamTreeTransferKey[]];\n\t\"left-check-change\": [checkedKeys: AsamTreeTransferKey[], changedKeys: AsamTreeTransferKey[]];\n\t\"right-check-change\": [checkedKeys: AsamTreeTransferKey[], changedKeys: AsamTreeTransferKey[]];\n};",
+					"signatures": [],
+					"members": [
+						{
+							"name": "update:modelValue",
+							"description": "执行移入或移回时，按数据中的叶子顺序提交右侧键。",
+							"type": "[value: AsamTreeTransferKey[]]",
+							"required": true,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "change",
+							"description": "使用按钮提交移动时，返回右侧叶子、移动方向及本次移动的键。",
+							"type": "[value: AsamTreeTransferKey[], direction: AsamTreeTransferSide, movedKeys: AsamTreeTransferKey[]]",
+							"required": true,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "left-check-change",
+							"description": "用户改变左侧勾选时，返回当前勾选键与本次改变的键。",
+							"type": "[checkedKeys: AsamTreeTransferKey[], changedKeys: AsamTreeTransferKey[]]",
+							"required": true,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "right-check-change",
+							"description": "用户改变右侧勾选时，返回当前勾选键与本次改变的键。",
+							"type": "[checkedKeys: AsamTreeTransferKey[], changedKeys: AsamTreeTransferKey[]]",
+							"required": true,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"symbol": "AsamTreeTransferSlots",
+					"definition": "import type { AsamTreeTransferSlots } from '@asam-ui/pro';\n\n// AsamTreeTransferSlots\ntype PublicContract = {\n\t\"left-title\"?: ((scope: { title: string; }) => unknown) | undefined;\n\t\"right-title\"?: ((scope: { title: string; }) => unknown) | undefined;\n\t\"move-left\"?: (() => unknown) | undefined;\n\t\"move-right\"?: (() => unknown) | undefined;\n};",
+					"signatures": [],
+					"members": [
+						{
+							"name": "left-title",
+							"description": "替换左侧完整标题区，包括默认灰底和内边距。",
+							"type": "((scope: { title: string; }) => unknown) | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "right-title",
+							"description": "替换右侧完整标题区，包括默认灰底和内边距。",
+							"type": "((scope: { title: string; }) => unknown) | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "move-left",
+							"description": "替换移回按钮的内容。",
+							"type": "(() => unknown) | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "move-right",
+							"description": "替换移入按钮的内容。",
+							"type": "(() => unknown) | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						}
+					]
+				},
+				{
+					"kind": "expose",
+					"symbol": "AsamTreeTransferExpose",
+					"definition": "import type { AsamTreeTransferExpose, AsamTreeTransferSide, AsamTreeTransferKey } from '@asam-ui/pro';\n\n// AsamTreeTransferExpose\ntype PublicContract = {\n\t\"getTree\": (AsamTreeTransferExpose)[\"getTree\"];\n\t\"getTreeNode\": (AsamTreeTransferExpose)[\"getTreeNode\"];\n\t\"clearQuery\": (side: AsamTreeTransferSide) => void;\n};",
+					"signatures": [],
+					"members": [
+						{
+							"name": "getTree",
+							"description": "取得指定面板当前渲染的 AsamTree 实例。",
+							"type": "(AsamTreeTransferExpose)[\"getTree\"]",
+							"required": true,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "getTreeNode",
+							"description": "使用原始业务键查找当前面板、当前搜索结果中的树节点。",
+							"type": "(AsamTreeTransferExpose)[\"getTreeNode\"]",
+							"required": true,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "clearQuery",
+							"description": "清空指定面板搜索，保留勾选与已选值。",
+							"type": "(side: AsamTreeTransferSide) => void",
+							"required": true,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						}
+					]
+				}
+			]
+		},
+		{
 			"name": "AsamResourceField",
 			"title": "资源字段",
 			"category": "字段与表单",
@@ -4511,15 +4768,15 @@
 					"packages": [
 						{
 							"name": "@asam-ui/ui",
-							"sha256": "158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88",
-							"bytes": 1282110,
-							"archive": "D:\\ASAM\\CI\\temp\\asam-ui-website\\1325-1292\\fixed-inputs\\templates\\consumer\\vendor\\ui-158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88.tgz"
+							"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342",
+							"bytes": 1336246,
+							"archive": "D:\\ASAM\\CI\\temp\\asam-ui-website\\1502-1406\\fixed-inputs\\templates\\consumer\\vendor\\ui-db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342.tgz"
 						},
 						{
 							"name": "@asam-ui/pro",
-							"sha256": "f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e",
-							"bytes": 483458,
-							"archive": "D:\\ASAM\\CI\\temp\\asam-ui-website\\1325-1292\\fixed-inputs\\templates\\consumer\\vendor\\pro-f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e.tgz"
+							"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f",
+							"bytes": 531566,
+							"archive": "D:\\ASAM\\CI\\temp\\asam-ui-website\\1502-1406\\fixed-inputs\\templates\\consumer\\vendor\\pro-839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f.tgz"
 						}
 					],
 					"apis": [
@@ -10507,6 +10764,1071 @@
 							"description": "无效日期、禁用和只读时不改变选择。",
 							"type": "(value: Date) => void",
 							"required": true,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "AsamProDateRangePicker",
+			"title": "Pro 日期范围",
+			"category": "字段与表单",
+			"description": "支持自然日、月、季度、年的区间，以及单个自然周。",
+			"usage": "按账期、报表周期或自然日筛选时，选择对应粒度。常规日历点选支持先选任一端，第二击按日期早晚组成区间；已有完整草稿时下一击开始重选。周范围单击选择一个自然周，季度标题单击选择整季，季度内的月份格支持自由两击。确定提交，取消还原。输出格式可用 valueFormat 自定义。",
+			"route": "/pro/component-AsamProDateRangePicker.html",
+			"examples": [
+				{
+					"id": "migration",
+					"key": "pro/AsamProDateRangePicker/migration",
+					"title": "日范围"
+				},
+				{
+					"id": "week",
+					"key": "pro/AsamProDateRangePicker/week",
+					"title": "周范围"
+				},
+				{
+					"id": "sunday-week",
+					"key": "pro/AsamProDateRangePicker/sunday-week",
+					"title": "周范围（周日开周）"
+				},
+				{
+					"id": "month",
+					"key": "pro/AsamProDateRangePicker/month",
+					"title": "月范围"
+				},
+				{
+					"id": "month-reselection",
+					"key": "pro/AsamProDateRangePicker/month-reselection",
+					"title": "跨年月份逆序与重选"
+				},
+				{
+					"id": "quarter",
+					"key": "pro/AsamProDateRangePicker/quarter",
+					"title": "季度范围"
+				},
+				{
+					"id": "quarter-reselection",
+					"key": "pro/AsamProDateRangePicker/quarter-reselection",
+					"title": "季度月份重选"
+				},
+				{
+					"id": "quarter-shortcuts",
+					"key": "pro/AsamProDateRangePicker/quarter-shortcuts",
+					"title": "季度快捷项与回填"
+				},
+				{
+					"id": "year",
+					"key": "pro/AsamProDateRangePicker/year",
+					"title": "年度范围"
+				},
+				{
+					"id": "formats",
+					"key": "pro/AsamProDateRangePicker/formats",
+					"title": "格式与父级回填"
+				},
+				{
+					"id": "date-only-model",
+					"key": "pro/AsamProDateRangePicker/date-only-model",
+					"title": "仅日期取值"
+				},
+				{
+					"id": "mixed-values",
+					"key": "pro/AsamProDateRangePicker/mixed-values",
+					"title": "混合类型回填"
+				},
+				{
+					"id": "default-range",
+					"key": "pro/AsamProDateRangePicker/default-range",
+					"title": "默认选区"
+				},
+				{
+					"id": "input-validation",
+					"key": "pro/AsamProDateRangePicker/input-validation",
+					"title": "手输、粘贴与纠错"
+				},
+				{
+					"id": "shortcuts",
+					"key": "pro/AsamProDateRangePicker/shortcuts",
+					"title": "内置快捷项"
+				},
+				{
+					"id": "custom-shortcuts",
+					"key": "pro/AsamProDateRangePicker/custom-shortcuts",
+					"title": "自定义快捷项"
+				},
+				{
+					"id": "disabled-days",
+					"key": "pro/AsamProDateRangePicker/disabled-days",
+					"title": "禁用日期与禁止跨越"
+				},
+				{
+					"id": "disabled-periods",
+					"key": "pro/AsamProDateRangePicker/disabled-periods",
+					"title": "禁用自然月"
+				},
+				{
+					"id": "bounds",
+					"key": "pro/AsamProDateRangePicker/bounds",
+					"title": "最早与最晚边界"
+				},
+				{
+					"id": "linked-bounds",
+					"key": "pro/AsamProDateRangePicker/linked-bounds",
+					"title": "两组范围的边界联动"
+				},
+				{
+					"id": "max-span",
+					"key": "pro/AsamProDateRangePicker/max-span",
+					"title": "最大跨度"
+				},
+				{
+					"id": "lock-start",
+					"key": "pro/AsamProDateRangePicker/lock-start",
+					"title": "锁定开始端"
+				},
+				{
+					"id": "lock-end",
+					"key": "pro/AsamProDateRangePicker/lock-end",
+					"title": "锁定结束端"
+				},
+				{
+					"id": "range-shift",
+					"key": "pro/AsamProDateRangePicker/range-shift",
+					"title": "整段前移与后移"
+				},
+				{
+					"id": "utc",
+					"key": "pro/AsamProDateRangePicker/utc",
+					"title": "上海选择与 UTC 输出"
+				},
+				{
+					"id": "drag-navigation",
+					"key": "pro/AsamProDateRangePicker/drag-navigation",
+					"title": "拖动翻页"
+				},
+				{
+					"id": "keyboard",
+					"key": "pro/AsamProDateRangePicker/keyboard",
+					"title": "键盘选取与焦点归还"
+				},
+				{
+					"id": "events",
+					"key": "pro/AsamProDateRangePicker/events",
+					"title": "确认、取消与清空"
+				},
+				{
+					"id": "sizes",
+					"key": "pro/AsamProDateRangePicker/sizes",
+					"title": "四档尺寸"
+				},
+				{
+					"id": "readonly",
+					"key": "pro/AsamProDateRangePicker/readonly",
+					"title": "只读范围"
+				},
+				{
+					"id": "disabled",
+					"key": "pro/AsamProDateRangePicker/disabled",
+					"title": "禁用范围"
+				},
+				{
+					"id": "required",
+					"key": "pro/AsamProDateRangePicker/required",
+					"title": "必填校验"
+				},
+				{
+					"id": "cell",
+					"key": "pro/AsamProDateRangePicker/cell",
+					"title": "单元格插槽"
+				},
+				{
+					"id": "separator",
+					"key": "pro/AsamProDateRangePicker/separator",
+					"title": "自定义分隔符"
+				},
+				{
+					"id": "hover-preview",
+					"key": "pro/AsamProDateRangePicker/hover-preview",
+					"title": "悬停预选"
+				},
+				{
+					"id": "format-changes",
+					"key": "pro/AsamProDateRangePicker/format-changes",
+					"title": "更改显示与取值格式"
+				},
+				{
+					"id": "hide-shortcuts",
+					"key": "pro/AsamProDateRangePicker/hide-shortcuts",
+					"title": "隐藏快捷栏"
+				},
+				{
+					"id": "no-clear",
+					"key": "pro/AsamProDateRangePicker/no-clear",
+					"title": "隐藏组件清空入口"
+				}
+			],
+			"source": "/pro/component-examples/AsamProDateRangePicker.json",
+			"models": [
+				{
+					"name": "modelValue",
+					"type": "AsamProDateRangeInput | null | undefined",
+					"event": "update:modelValue"
+				}
+			],
+			"apis": [
+				{
+					"kind": "props",
+					"symbol": "AsamProDateRangePickerProps",
+					"definition": "import type { AsamProDateRangePickerProps, AsamProDateRangeInput, AsamProDateRangeGranularity, AsamProDateRangeWeekRule, AsamProDateRangeShortcut } from '@asam-ui/pro';\n\n// AsamProDateRangePickerProps\ntype PublicContract = {\n\t\"modelValue\"?: AsamProDateRangeInput | null | undefined;\n\t\"granularity\"?: AsamProDateRangeGranularity | undefined;\n\t\"defaultDate\"?: (AsamProDateRangePickerProps)[\"defaultDate\"];\n\t\"defaultValue\"?: AsamProDateRangeInput | undefined;\n\t\"format\"?: string | undefined;\n\t\"valueFormat\"?: string | undefined;\n\t\"locale\"?: string | undefined;\n\t\"weekRule\"?: AsamProDateRangeWeekRule | undefined;\n\t\"timezone\"?: string | undefined;\n\t\"outputTimezone\"?: \"business\" | \"utc\" | undefined;\n\t\"min\"?: (AsamProDateRangePickerProps)[\"min\"];\n\t\"max\"?: (AsamProDateRangePickerProps)[\"max\"];\n\t\"disabledDate\"?: (AsamProDateRangePickerProps)[\"disabledDate\"];\n\t\"disabledPeriod\"?: (AsamProDateRangePickerProps)[\"disabledPeriod\"];\n\t\"maxSpan\"?: number | undefined;\n\t\"lockStart\"?: boolean | undefined;\n\t\"lockEnd\"?: boolean | undefined;\n\t\"shortcuts\"?: readonly AsamProDateRangeShortcut[] | undefined;\n\t\"shortcutMode\"?: \"hide\" | \"append\" | \"replace\" | undefined;\n\t\"shiftStep\"?: number | undefined;\n\t\"separator\"?: string | undefined;\n\t\"initialYear\"?: number | undefined;\n\t\"size\"?: (AsamProDateRangePickerProps)[\"size\"];\n\t\"readonly\"?: boolean | undefined;\n\t\"disabled\"?: boolean | undefined;\n\t\"clearable\"?: boolean | undefined;\n};",
+					"signatures": [],
+					"members": [
+						{
+							"name": "modelValue",
+							"description": "当前范围的两个端点。显式 null 清空范围并覆盖默认选区。",
+							"type": "AsamProDateRangeInput | null | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "granularity",
+							"description": "实例创建时固定。切换粒度时请用新的 Vue key。",
+							"type": "AsamProDateRangeGranularity | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "\"date\"",
+							"enumValues": [
+								"\"date\"",
+								"\"week\"",
+								"\"month\"",
+								"\"quarter\"",
+								"\"year\""
+							]
+						},
+						{
+							"name": "defaultDate",
+							"description": "空值时定位面板。",
+							"type": "(AsamProDateRangePickerProps)[\"defaultDate\"]",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "defaultValue",
+							"description": "未提供模型时的初始选区，首次确认才发出值事件。",
+							"type": "AsamProDateRangeInput | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "format",
+							"description": "用于显示、手输和粘贴的 Day.js 格式。",
+							"type": "string | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "valueFormat",
+							"description": "用于输出及解码模型字符串的 Day.js 格式。",
+							"type": "string | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "locale",
+							"description": "Day.js 语言名。随包加载 en 和 zh-cn，其他语言可由宿主加载。",
+							"type": "string | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "weekRule",
+							"description": "选择 ISO 周制或以周日为起点的周制。",
+							"type": "AsamProDateRangeWeekRule | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "\"iso\"",
+							"enumValues": [
+								"\"iso\"",
+								"\"sunday\""
+							]
+						},
+						{
+							"name": "timezone",
+							"description": "IANA 时区。缺省使用浏览器时区。",
+							"type": "string | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "outputTimezone",
+							"description": "按业务时区或 UTC 序列化端点。",
+							"type": "\"business\" | \"utc\" | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "\"business\"",
+							"enumValues": [
+								"\"business\"",
+								"\"utc\""
+							]
+						},
+						{
+							"name": "min",
+							"description": "最早可提交的端点。",
+							"type": "(AsamProDateRangePickerProps)[\"min\"]",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "max",
+							"description": "最晚可提交的端点。",
+							"type": "(AsamProDateRangePickerProps)[\"max\"]",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "disabledDate",
+							"description": "接收业务时区可用日的首个瞬间。区间内任一天命中即拒绝提交。",
+							"type": "(AsamProDateRangePickerProps)[\"disabledDate\"]",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "disabledPeriod",
+							"description": "接收每个自然周期的实际首瞬间及粒度。",
+							"type": "(AsamProDateRangePickerProps)[\"disabledPeriod\"]",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "maxSpan",
+							"description": "区间包含的最大自然周期数。",
+							"type": "number | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "lockStart",
+							"description": "锁定已提交的开始端。",
+							"type": "boolean | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "false",
+							"enumValues": [
+								"false",
+								"true"
+							]
+						},
+						{
+							"name": "lockEnd",
+							"description": "锁定已提交的结束端。",
+							"type": "boolean | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "false",
+							"enumValues": [
+								"false",
+								"true"
+							]
+						},
+						{
+							"name": "shortcuts",
+							"description": "由当前业务时钟计算候选范围的快捷项。",
+							"type": "readonly AsamProDateRangeShortcut[] | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "shortcutMode",
+							"description": "追加、替换或隐藏内置快捷项。",
+							"type": "\"hide\" | \"append\" | \"replace\" | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": [
+								"\"hide\"",
+								"\"append\"",
+								"\"replace\""
+							]
+						},
+						{
+							"name": "shiftStep",
+							"description": "每次平移的自然周期数。",
+							"type": "number | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "1",
+							"enumValues": []
+						},
+						{
+							"name": "separator",
+							"description": "触发器中两个端点之间的分隔符。",
+							"type": "string | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "\"至\"",
+							"enumValues": []
+						},
+						{
+							"name": "initialYear",
+							"description": "年份视图在缺少更高优先级定位时采用的年份。",
+							"type": "number | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "size",
+							"description": "组件尺寸。",
+							"type": "(AsamProDateRangePickerProps)[\"size\"]",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": [
+								"\"large\"",
+								"\"big\"",
+								"\"default\"",
+								"\"small\""
+							]
+						},
+						{
+							"name": "readonly",
+							"description": "是否只读。",
+							"type": "boolean | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "false",
+							"enumValues": [
+								"false",
+								"true"
+							]
+						},
+						{
+							"name": "disabled",
+							"description": "是否禁用交互。",
+							"type": "boolean | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "false",
+							"enumValues": [
+								"false",
+								"true"
+							]
+						},
+						{
+							"name": "clearable",
+							"description": "是否显示清空入口。",
+							"type": "boolean | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "true",
+							"enumValues": [
+								"false",
+								"true"
+							]
+						}
+					]
+				},
+				{
+					"kind": "events",
+					"symbol": "AsamProDateRangePickerEmits",
+					"definition": "import type { AsamProDateRangePickerEmits, AsamProDateRangeValue } from '@asam-ui/pro';\n\n// AsamProDateRangePickerEmits\ntype PublicContract = {\n\t\"update:modelValue\": [value: AsamProDateRangeValue];\n\t\"change\": [value: AsamProDateRangeValue];\n\t\"clear\": (AsamProDateRangePickerEmits)[\"clear\"];\n\t\"visible-change\": [visible: boolean];\n};",
+					"signatures": [],
+					"members": [
+						{
+							"name": "update:modelValue",
+							"description": "确认新的有效范围或清空已提交范围时，更新绑定值。",
+							"type": "[value: AsamProDateRangeValue]",
+							"required": true,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "change",
+							"description": "有效值变化时，在 update:modelValue 之后触发。",
+							"type": "[value: AsamProDateRangeValue]",
+							"required": true,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "clear",
+							"description": "清空已有范围时触发。",
+							"type": "(AsamProDateRangePickerEmits)[\"clear\"]",
+							"required": true,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "visible-change",
+							"description": "面板打开或关闭时触发，参数为可见性。",
+							"type": "[visible: boolean]",
+							"required": true,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"symbol": "AsamProDateRangePickerSlots",
+					"definition": "import type { AsamProDateRangePickerSlots, AsamProDateRangeCell } from '@asam-ui/pro';\n\n// AsamProDateRangePickerSlots\ntype PublicContract = {\n\t\"cell\"?: ((scope: AsamProDateRangeCell) => unknown) | undefined;\n};",
+					"signatures": [],
+					"members": [
+						{
+							"name": "cell",
+							"description": "自定义单元格内容。",
+							"type": "((scope: AsamProDateRangeCell) => unknown) | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "AsamProDateTimeRangePicker",
+			"title": "Pro 日期时间范围",
+			"category": "字段与表单",
+			"description": "独立设置开始与结束的日期和时间，支持分钟和秒精度。",
+			"usage": "日志检索可迁入此入口，在同一面板选择两个日期并分别设定时间。日历允许逆序点选，日期和各自的时间一起按真实时刻排序。再次点选日期可开始新草稿，确认前绑定值保持原值。分钟和秒各有独立示例。",
+			"route": "/pro/component-AsamProDateTimeRangePicker.html",
+			"examples": [
+				{
+					"id": "migration",
+					"key": "pro/AsamProDateTimeRangePicker/migration",
+					"title": "秒级时间范围"
+				},
+				{
+					"id": "reselection",
+					"key": "pro/AsamProDateTimeRangePicker/reselection",
+					"title": "日期时间逆序与重选"
+				},
+				{
+					"id": "minute",
+					"key": "pro/AsamProDateTimeRangePicker/minute",
+					"title": "分钟范围"
+				},
+				{
+					"id": "same-second",
+					"key": "pro/AsamProDateTimeRangePicker/same-second",
+					"title": "同秒范围"
+				},
+				{
+					"id": "sunday-week",
+					"key": "pro/AsamProDateTimeRangePicker/sunday-week",
+					"title": "周日起始日历"
+				},
+				{
+					"id": "formats",
+					"key": "pro/AsamProDateTimeRangePicker/formats",
+					"title": "格式与父级回填"
+				},
+				{
+					"id": "lossy-format",
+					"key": "pro/AsamProDateTimeRangePicker/lossy-format",
+					"title": "仅时分输出与回传"
+				},
+				{
+					"id": "mixed-values",
+					"key": "pro/AsamProDateTimeRangePicker/mixed-values",
+					"title": "混合类型回填"
+				},
+				{
+					"id": "default-range",
+					"key": "pro/AsamProDateTimeRangePicker/default-range",
+					"title": "默认选区"
+				},
+				{
+					"id": "input-validation",
+					"key": "pro/AsamProDateTimeRangePicker/input-validation",
+					"title": "手输、粘贴与纠错"
+				},
+				{
+					"id": "shortcuts",
+					"key": "pro/AsamProDateTimeRangePicker/shortcuts",
+					"title": "内置快捷项"
+				},
+				{
+					"id": "custom-shortcuts",
+					"key": "pro/AsamProDateTimeRangePicker/custom-shortcuts",
+					"title": "自定义快捷项"
+				},
+				{
+					"id": "disabled-days",
+					"key": "pro/AsamProDateTimeRangePicker/disabled-days",
+					"title": "禁用日期与禁止跨越"
+				},
+				{
+					"id": "bounds",
+					"key": "pro/AsamProDateTimeRangePicker/bounds",
+					"title": "最早与最晚边界"
+				},
+				{
+					"id": "linked-bounds",
+					"key": "pro/AsamProDateTimeRangePicker/linked-bounds",
+					"title": "两组范围的边界联动"
+				},
+				{
+					"id": "max-span",
+					"key": "pro/AsamProDateTimeRangePicker/max-span",
+					"title": "最大跨度"
+				},
+				{
+					"id": "lock-start",
+					"key": "pro/AsamProDateTimeRangePicker/lock-start",
+					"title": "锁定开始端"
+				},
+				{
+					"id": "lock-end",
+					"key": "pro/AsamProDateTimeRangePicker/lock-end",
+					"title": "锁定结束端"
+				},
+				{
+					"id": "range-shift",
+					"key": "pro/AsamProDateTimeRangePicker/range-shift",
+					"title": "整段前移与后移"
+				},
+				{
+					"id": "utc",
+					"key": "pro/AsamProDateTimeRangePicker/utc",
+					"title": "上海选择与 UTC 输出"
+				},
+				{
+					"id": "drag-navigation",
+					"key": "pro/AsamProDateTimeRangePicker/drag-navigation",
+					"title": "拖动翻页"
+				},
+				{
+					"id": "keyboard",
+					"key": "pro/AsamProDateTimeRangePicker/keyboard",
+					"title": "键盘选取与焦点归还"
+				},
+				{
+					"id": "events",
+					"key": "pro/AsamProDateTimeRangePicker/events",
+					"title": "确认、取消与清空"
+				},
+				{
+					"id": "sizes",
+					"key": "pro/AsamProDateTimeRangePicker/sizes",
+					"title": "四档尺寸"
+				},
+				{
+					"id": "readonly",
+					"key": "pro/AsamProDateTimeRangePicker/readonly",
+					"title": "只读范围"
+				},
+				{
+					"id": "disabled",
+					"key": "pro/AsamProDateTimeRangePicker/disabled",
+					"title": "禁用范围"
+				},
+				{
+					"id": "required",
+					"key": "pro/AsamProDateTimeRangePicker/required",
+					"title": "必填校验"
+				},
+				{
+					"id": "cell",
+					"key": "pro/AsamProDateTimeRangePicker/cell",
+					"title": "单元格插槽"
+				},
+				{
+					"id": "separator",
+					"key": "pro/AsamProDateTimeRangePicker/separator",
+					"title": "自定义分隔符"
+				},
+				{
+					"id": "dst-gap",
+					"key": "pro/AsamProDateTimeRangePicker/dst-gap",
+					"title": "夏令时跳时"
+				},
+				{
+					"id": "dst-fold",
+					"key": "pro/AsamProDateTimeRangePicker/dst-fold",
+					"title": "夏令时回拨"
+				},
+				{
+					"id": "hover-preview",
+					"key": "pro/AsamProDateTimeRangePicker/hover-preview",
+					"title": "悬停预选"
+				},
+				{
+					"id": "format-changes",
+					"key": "pro/AsamProDateTimeRangePicker/format-changes",
+					"title": "更改显示与取值格式"
+				},
+				{
+					"id": "hide-shortcuts",
+					"key": "pro/AsamProDateTimeRangePicker/hide-shortcuts",
+					"title": "隐藏快捷栏"
+				},
+				{
+					"id": "no-clear",
+					"key": "pro/AsamProDateTimeRangePicker/no-clear",
+					"title": "隐藏组件清空入口"
+				}
+			],
+			"source": "/pro/component-examples/AsamProDateTimeRangePicker.json",
+			"models": [
+				{
+					"name": "modelValue",
+					"type": "AsamProDateTimeRangeInput | null | undefined",
+					"event": "update:modelValue"
+				}
+			],
+			"apis": [
+				{
+					"kind": "props",
+					"symbol": "AsamProDateTimeRangePickerProps",
+					"definition": "import type { AsamProDateTimeRangePickerProps, AsamProDateTimeRangeInput, AsamProDateTimeInput, AsamProDateTimeShortcut } from '@asam-ui/pro';\n\n// AsamProDateTimeRangePickerProps\ntype PublicContract = {\n\treadonly \"modelValue\"?: AsamProDateTimeRangeInput | null | undefined;\n\treadonly \"defaultDate\"?: AsamProDateTimeInput | undefined;\n\treadonly \"defaultValue\"?: AsamProDateTimeRangeInput | undefined;\n\treadonly \"format\"?: string | undefined;\n\treadonly \"valueFormat\"?: string | undefined;\n\treadonly \"precision\"?: \"minute\" | \"second\" | undefined;\n\treadonly \"timeZone\"?: string | undefined;\n\treadonly \"outputTimeZone\"?: \"business\" | \"utc\" | undefined;\n\treadonly \"weekStartsOn\"?: 0 | 1 | undefined;\n\treadonly \"min\"?: AsamProDateTimeInput | undefined;\n\treadonly \"max\"?: AsamProDateTimeInput | undefined;\n\treadonly \"disabledDate\"?: (AsamProDateTimeRangePickerProps)[\"disabledDate\"];\n\treadonly \"maxSpanSeconds\"?: number | undefined;\n\treadonly \"lockStart\"?: boolean | undefined;\n\treadonly \"lockEnd\"?: boolean | undefined;\n\treadonly \"shortcuts\"?: readonly AsamProDateTimeShortcut[] | undefined;\n\treadonly \"shortcutsMode\"?: \"append\" | \"none\" | \"replace\" | undefined;\n\treadonly \"shiftStepSeconds\"?: number | undefined;\n\treadonly \"rangeSeparator\"?: string | undefined;\n\treadonly \"size\"?: (AsamProDateTimeRangePickerProps)[\"size\"];\n\treadonly \"disabled\"?: boolean | undefined;\n\treadonly \"readonly\"?: boolean | undefined;\n\treadonly \"clearable\"?: boolean | undefined;\n\treadonly \"validateEvent\"?: boolean | undefined;\n};",
+					"signatures": [],
+					"members": [
+						{
+							"name": "modelValue",
+							"description": "当前范围的两个端点。显式 null 清空范围并覆盖默认选区。",
+							"type": "AsamProDateTimeRangeInput | null | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "defaultDate",
+							"description": "无已提交范围时的面板定位日期。",
+							"type": "AsamProDateTimeInput | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "defaultValue",
+							"description": "未显式绑定模型时使用的初始选区。",
+							"type": "AsamProDateTimeRangeInput | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "format",
+							"description": "用于显示、手输和粘贴的 Day.js 格式。",
+							"type": "string | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "valueFormat",
+							"description": "用于输出及解码模型字符串的 Day.js 格式。",
+							"type": "string | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "precision",
+							"description": "秒模式保留秒，分钟模式将两个端点的秒归零。",
+							"type": "\"minute\" | \"second\" | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "\"second\"",
+							"enumValues": [
+								"\"minute\"",
+								"\"second\""
+							]
+						},
+						{
+							"name": "timeZone",
+							"description": "IANA 时区，默认使用浏览器时区。",
+							"type": "string | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "outputTimeZone",
+							"description": "按业务时区或 UTC 序列化端点。",
+							"type": "\"business\" | \"utc\" | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "\"business\"",
+							"enumValues": [
+								"\"business\"",
+								"\"utc\""
+							]
+						},
+						{
+							"name": "weekStartsOn",
+							"description": "日历每周的起始日，0 表示周日，1 表示周一。",
+							"type": "0 | 1 | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "1",
+							"enumValues": [
+								"0",
+								"1"
+							]
+						},
+						{
+							"name": "min",
+							"description": "最早可提交的端点。",
+							"type": "AsamProDateTimeInput | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "max",
+							"description": "最晚可提交的端点。",
+							"type": "AsamProDateTimeInput | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "disabledDate",
+							"description": "接收业务日期对应的实际时刻，按业务当地日历禁用整日。",
+							"type": "(AsamProDateTimeRangePickerProps)[\"disabledDate\"]",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "maxSpanSeconds",
+							"description": "真实经过秒数，包含零。",
+							"type": "number | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "lockStart",
+							"description": "锁定已提交的开始端。",
+							"type": "boolean | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "false",
+							"enumValues": [
+								"false",
+								"true"
+							]
+						},
+						{
+							"name": "lockEnd",
+							"description": "锁定已提交的结束端。",
+							"type": "boolean | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "false",
+							"enumValues": [
+								"false",
+								"true"
+							]
+						},
+						{
+							"name": "shortcuts",
+							"description": "由当前业务时钟计算候选范围的快捷项。",
+							"type": "readonly AsamProDateTimeShortcut[] | undefined",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "shortcutsMode",
+							"description": "追加、替换或关闭内置快捷项。",
+							"type": "\"append\" | \"none\" | \"replace\" | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "\"append\"",
+							"enumValues": [
+								"\"append\"",
+								"\"none\"",
+								"\"replace\""
+							]
+						},
+						{
+							"name": "shiftStepSeconds",
+							"description": "整段前移或后移的秒数，默认 3600。",
+							"type": "number | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "3600",
+							"enumValues": []
+						},
+						{
+							"name": "rangeSeparator",
+							"description": "触发器中两个端点之间的分隔符。",
+							"type": "string | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "\"–\"",
+							"enumValues": []
+						},
+						{
+							"name": "size",
+							"description": "组件尺寸。",
+							"type": "(AsamProDateTimeRangePickerProps)[\"size\"]",
+							"required": false,
+							"conditional": false,
+							"default": null,
+							"enumValues": [
+								"\"large\"",
+								"\"big\"",
+								"\"default\"",
+								"\"small\""
+							]
+						},
+						{
+							"name": "disabled",
+							"description": "是否禁用交互。",
+							"type": "boolean | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "false",
+							"enumValues": [
+								"false",
+								"true"
+							]
+						},
+						{
+							"name": "readonly",
+							"description": "是否只读。",
+							"type": "boolean | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "false",
+							"enumValues": [
+								"false",
+								"true"
+							]
+						},
+						{
+							"name": "clearable",
+							"description": "是否显示清空入口。",
+							"type": "boolean | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "true",
+							"enumValues": [
+								"false",
+								"true"
+							]
+						},
+						{
+							"name": "validateEvent",
+							"description": "是否在值变化时触发所属表单项校验。",
+							"type": "boolean | undefined",
+							"required": false,
+							"conditional": false,
+							"default": "true",
+							"enumValues": [
+								"false",
+								"true"
+							]
+						}
+					]
+				},
+				{
+					"kind": "events",
+					"symbol": "AsamProDateTimeRangePickerEmits",
+					"definition": "import type { AsamProDateTimeRangePickerEmits, AsamProDateTimeRangeValue } from '@asam-ui/pro';\n\n// AsamProDateTimeRangePickerEmits\ntype PublicContract = {\n\t\"update:modelValue\": [value: AsamProDateTimeRangeValue];\n\t\"change\": [value: AsamProDateTimeRangeValue];\n\t\"clear\": (AsamProDateTimeRangePickerEmits)[\"clear\"];\n\t\"visible-change\": [visible: boolean];\n};",
+					"signatures": [],
+					"members": [
+						{
+							"name": "update:modelValue",
+							"description": "确认新的有效范围或清空已提交范围时，更新绑定值。",
+							"type": "[value: AsamProDateTimeRangeValue]",
+							"required": true,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "change",
+							"description": "有效值变化时，在 update:modelValue 之后触发。",
+							"type": "[value: AsamProDateTimeRangeValue]",
+							"required": true,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "clear",
+							"description": "清空已有范围时触发。",
+							"type": "(AsamProDateTimeRangePickerEmits)[\"clear\"]",
+							"required": true,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						},
+						{
+							"name": "visible-change",
+							"description": "面板打开或关闭时触发，参数为可见性。",
+							"type": "[visible: boolean]",
+							"required": true,
+							"conditional": false,
+							"default": null,
+							"enumValues": []
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"symbol": "AsamProDateTimeRangePickerSlots",
+					"definition": "import type { AsamProDateTimeRangePickerSlots } from '@asam-ui/pro';\n\n// AsamProDateTimeRangePickerSlots\ntype PublicContract = {\n\t\"cell\"?: (AsamProDateTimeRangePickerSlots)[\"cell\"];\n};",
+					"signatures": [],
+					"members": [
+						{
+							"name": "cell",
+							"description": "自定义单元格内容。",
+							"type": "(AsamProDateTimeRangePickerSlots)[\"cell\"]",
+							"required": false,
 							"conditional": false,
 							"default": null,
 							"enumValues": []

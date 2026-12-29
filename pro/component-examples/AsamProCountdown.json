@@ -12,7 +12,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamProCountdown :value=\"target\" />\n\t\t<AsamButton type=\"primary\" @click=\"target = Date.now() + 60000\">重新计时</AsamButton>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamProCountdown } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nconst target = ref(Date.now() + 60000);\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamProCountdown :value=\"target\" />\n\t\t<AsamButton type=\"primary\" @click=\"target = Date.now() + 60000\">重新计时</AsamButton>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamProCountdown } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\ndefineOptions({ name: 'AsamProCountdownBasicExample' });\nconst target = ref(Date.now() + 60000);\n</script>\n"
 						}
 					]
 				},
@@ -22,7 +22,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamProCountdown :value=\"target\" />\n\t\t<AsamButton type=\"primary\" @click=\"target = Date.now() + 60000\">重新计时</AsamButton>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamProCountdown } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nconst target = ref(Date.now() + 60000);\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamProCountdown :value=\"target\" />\n\t\t<AsamButton type=\"primary\" @click=\"target = Date.now() + 60000\">重新计时</AsamButton>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamButton } from '@asam-ui/ui';\nimport { AsamProCountdown } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\ndefineOptions({ name: 'AsamProCountdownBasicExample' });\nconst target = ref(Date.now() + 60000);\n</script>\n"
 						}
 					]
 				}
@@ -38,7 +38,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamCheckboxItem v-model=\"paused\">暂停刷新</AsamCheckboxItem>\n\t\t<AsamProCountdown :value=\"target\" :paused=\"paused\" />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamCheckboxItem } from '@asam-ui/ui';\nimport { AsamProCountdown } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nconst target = Date.now() + 120000;\nconst paused = ref(false);\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamCheckboxItem v-model=\"paused\">暂停刷新</AsamCheckboxItem>\n\t\t<AsamProCountdown :value=\"target\" :paused=\"paused\" />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamCheckboxItem } from '@asam-ui/ui';\nimport { AsamProCountdown } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\ndefineOptions({ name: 'AsamProCountdownPausedExample' });\nconst target = Date.now() + 120000;\nconst paused = ref(false);\n</script>\n"
 						}
 					]
 				},
@@ -48,7 +48,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamCheckboxItem v-model=\"paused\">暂停刷新</AsamCheckboxItem>\n\t\t<AsamProCountdown :value=\"target\" :paused=\"paused\" />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamCheckboxItem } from '@asam-ui/ui';\nimport { AsamProCountdown } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\nconst target = Date.now() + 120000;\nconst paused = ref(false);\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamCheckboxItem v-model=\"paused\">暂停刷新</AsamCheckboxItem>\n\t\t<AsamProCountdown :value=\"target\" :paused=\"paused\" />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamCheckboxItem } from '@asam-ui/ui';\nimport { AsamProCountdown } from '@asam-ui/pro/components';\nimport { ref } from 'vue';\ndefineOptions({ name: 'AsamProCountdownPausedExample' });\nconst target = Date.now() + 120000;\nconst paused = ref(false);\n</script>\n"
 						}
 					]
 				}

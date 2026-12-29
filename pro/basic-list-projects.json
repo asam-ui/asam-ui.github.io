@@ -3,8 +3,8 @@
 	"projects": [
 		{
 			"language": "ts",
-			"project": "https://asam-ui.cn/downloads/releases/c28986dde3665d302c3868cfd38a760391c7820b50824b8486a231486dc05612/pro/examples/templates/basic-list.zip",
-			"source": "https://asam-ui.cn/downloads/releases/c28986dde3665d302c3868cfd38a760391c7820b50824b8486a231486dc05612/pro/examples/templates/basic-list-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/basic-list.zip",
+			"source": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/basic-list-source.zip",
 			"files": [
 				{
 					"path": "templates/search/Content.ts",
@@ -38,8 +38,8 @@
 				},
 				{
 					"path": "templates/search/basic-list/BasicListPage.vue",
-					"bytes": 11056,
-					"sha256": "46e86b25af7de0ae5b9c8acdfd8b5d64bb91ba72f42102ea1edffc3d19574351"
+					"bytes": 11118,
+					"sha256": "fd1986bc483d1f852ffa3bb10d6a2cbc8d6dab986dd81e19662421719748699e"
 				},
 				{
 					"path": "templates/search/basic-list/Fields.ts",
@@ -113,8 +113,8 @@
 				},
 				{
 					"path": "templates/search/shared/MountProjectList.ts",
-					"bytes": 1504,
-					"sha256": "0de32ea7504614914725f1de99299ef130d5959fe5318052931616e81f221cf7"
+					"bytes": 1376,
+					"sha256": "ad809d155fea924582bb94413957cdc0bc6c878341787bc2861c6c9bb601ee1c"
 				},
 				{
 					"path": "templates/search/shared/ProjectFixture.ts",
@@ -148,8 +148,13 @@
 				},
 				{
 					"path": "templates/search/table-list/Fields.ts",
-					"bytes": 4701,
-					"sha256": "68cf5e8e21d8b272620c6751d3040217a871268f777914c86298d9cdd0a40216"
+					"bytes": 4734,
+					"sha256": "2e1ca5096f5d2b427fa70b289b91c68813fff66c87f1b3d459956706b5de3f43"
+				},
+				{
+					"path": "templates/search/table-list/I18n.ts",
+					"bytes": 2554,
+					"sha256": "709ae149b47f03587c148b610e6514afc69d6145e4440d865e3d0f12fddd03fb"
 				},
 				{
 					"path": "templates/search/table-list/QueryController.ts",
@@ -168,13 +173,13 @@
 				},
 				{
 					"path": "templates/shared/ListToolbar.vue",
-					"bytes": 3919,
-					"sha256": "ec648bb260331ffe4bbb70178fcb547a42dc2d00353be1e7cddb0d69a49f43ca"
+					"bytes": 3956,
+					"sha256": "4492f27e4805d342331a123cda027a11a085436d23c022617b61cb725dfa9807"
 				},
 				{
 					"path": "templates/shared/ListToolbarTypes.ts",
-					"bytes": 277,
-					"sha256": "ebf19c04e4500d7ac4e9c9361f6328921904e956edb34ffc0cc4e80454363176"
+					"bytes": 437,
+					"sha256": "ed29998507f482b0aac8121c02d368ad0a458ba6cca045e360101570ccc324ea"
 				},
 				{
 					"path": "website-hosts/basic-list.ts",
@@ -183,38 +188,38 @@
 				},
 				{
 					"path": "package.json",
-					"bytes": 1134,
-					"sha256": "72db51e6e66cdbe563130ffab3029a9fcbfda47385eaeb445ae80cc698f1ea45"
+					"bytes": 1124,
+					"sha256": "d5a7639d6f40db7c4925667a6f78a65a9f99854b535a663d5eba05dd6f516693"
 				},
 				{
 					"path": "pnpm-lock.yaml",
-					"bytes": 68309,
-					"sha256": "4b9547398483ea7fef2df08f9cb296c2951e8a21a940fb15801b46c5849762bf"
+					"bytes": 68716,
+					"sha256": "a423154910c4bb0a1b6fb9fde0f5a39ccec792efecb8bc86a38236cae7307e16"
 				},
 				{
-					"path": "vendor/ui-158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88.tgz",
-					"bytes": 1282110,
-					"sha256": "158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88"
+					"path": "vendor/ui-db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342.tgz",
+					"bytes": 1336246,
+					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
 				},
 				{
-					"path": "vendor/pro-f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e.tgz",
-					"bytes": 483458,
-					"sha256": "f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e"
+					"path": "vendor/pro-839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f.tgz",
+					"bytes": 531566,
+					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
 				},
 				{
-					"path": "vendor/yudao-6b6ea135b08cbd6d9f182f6e57b7ba4eb527d70ac8ba82b442be523dd735332c.tgz",
-					"bytes": 5208,
-					"sha256": "6b6ea135b08cbd6d9f182f6e57b7ba4eb527d70ac8ba82b442be523dd735332c"
+					"path": "vendor/yudao-c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55.tgz",
+					"bytes": 5378,
+					"sha256": "c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55"
 				},
 				{
-					"path": "vendor/icons-feec5d6e09a546ba2c2ded6d69fc138df9454859356a2ce07c0006be30af2f84.tgz",
-					"bytes": 114588,
-					"sha256": "feec5d6e09a546ba2c2ded6d69fc138df9454859356a2ce07c0006be30af2f84"
+					"path": "vendor/icons-1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1.tgz",
+					"bytes": 113418,
+					"sha256": "1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1"
 				},
 				{
-					"path": "vendor/maps-96e0cecc3cefeca5a504ba9228e79ff2d86458f79d2f53afcc90da0a0984a892.tgz",
-					"bytes": 105688,
-					"sha256": "96e0cecc3cefeca5a504ba9228e79ff2d86458f79d2f53afcc90da0a0984a892"
+					"path": "vendor/maps-1dc37acaf452821a29651dfa9764fda1204fefcb4ab0cffbc0975a8753c6176f.tgz",
+					"bytes": 105518,
+					"sha256": "1dc37acaf452821a29651dfa9764fda1204fefcb4ab0cffbc0975a8753c6176f"
 				},
 				{
 					"path": "pnpm-workspace.yaml",
@@ -253,8 +258,8 @@
 				},
 				{
 					"path": "README.md",
-					"bytes": 1797,
-					"sha256": "8325af8f2d30b9d46bc54bf58103738843c0aa0741a92e27fb5d08030c83fb23"
+					"bytes": 1769,
+					"sha256": "0992c66cbe4834ee97be86e19ad45a84a26173877e2e5149afd1d72f836ba1f4"
 				},
 				{
 					"path": "LICENSE",
@@ -270,8 +275,8 @@
 		},
 		{
 			"language": "js",
-			"project": "https://asam-ui.cn/downloads/releases/c28986dde3665d302c3868cfd38a760391c7820b50824b8486a231486dc05612/pro/examples/templates/basic-list-js.zip",
-			"source": "https://asam-ui.cn/downloads/releases/c28986dde3665d302c3868cfd38a760391c7820b50824b8486a231486dc05612/pro/examples/templates/basic-list-js-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/basic-list-js.zip",
+			"source": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/basic-list-js-source.zip",
 			"files": [
 				{
 					"path": "templates/search/Content.js",
@@ -380,8 +385,8 @@
 				},
 				{
 					"path": "templates/search/shared/MountProjectList.js",
-					"bytes": 1152,
-					"sha256": "14961a47d9166422145f6badfe57c9cb2b353f647cbd44d4ee5307d6550c1c24"
+					"bytes": 1055,
+					"sha256": "d519cfaa0295afae91fd6a01e882eaed11a2f3f56e48900d13b961be14900631"
 				},
 				{
 					"path": "templates/search/shared/ProjectFixture.js",
@@ -419,6 +424,11 @@
 					"sha256": "630d0bd09fb489ddd494c357684f9bbcb0fbcf6d63a1d1429c06a44726e9d7fe"
 				},
 				{
+					"path": "templates/search/table-list/I18n.js",
+					"bytes": 2183,
+					"sha256": "113dc34ea987e3925e8ba90d0e404a604aee2976b3b7704f91f47d33b1d5bef6"
+				},
+				{
 					"path": "templates/search/table-list/QueryController.js",
 					"bytes": 1155,
 					"sha256": "c515aac4ccc885c1644271972059a6a709543110bb7ee22473403a028a00c425"
@@ -435,8 +445,8 @@
 				},
 				{
 					"path": "templates/shared/ListToolbar.vue",
-					"bytes": 3831,
-					"sha256": "039ae43d8e12920b71a4fba593cd734148849627fe0fb365eaefc19f81f1d2f5"
+					"bytes": 3859,
+					"sha256": "13eadb92fcc9191ababf41c4e0bfbd5b7a8b0e77e56650845374ac9b24836849"
 				},
 				{
 					"path": "templates/shared/ListToolbarTypes.js",
@@ -450,38 +460,38 @@
 				},
 				{
 					"path": "package.json",
-					"bytes": 1134,
-					"sha256": "72db51e6e66cdbe563130ffab3029a9fcbfda47385eaeb445ae80cc698f1ea45"
+					"bytes": 1124,
+					"sha256": "d5a7639d6f40db7c4925667a6f78a65a9f99854b535a663d5eba05dd6f516693"
 				},
 				{
 					"path": "pnpm-lock.yaml",
-					"bytes": 68309,
-					"sha256": "4b9547398483ea7fef2df08f9cb296c2951e8a21a940fb15801b46c5849762bf"
+					"bytes": 68716,
+					"sha256": "a423154910c4bb0a1b6fb9fde0f5a39ccec792efecb8bc86a38236cae7307e16"
 				},
 				{
-					"path": "vendor/ui-158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88.tgz",
-					"bytes": 1282110,
-					"sha256": "158a1f228f5f95aa95690457471017e9078f623b23e2fe5d7008eec948343c88"
+					"path": "vendor/ui-db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342.tgz",
+					"bytes": 1336246,
+					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
 				},
 				{
-					"path": "vendor/pro-f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e.tgz",
-					"bytes": 483458,
-					"sha256": "f1edfded731164d20a649443f94e196d658df3d5de8f7ba99e085b7d8550984e"
+					"path": "vendor/pro-839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f.tgz",
+					"bytes": 531566,
+					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
 				},
 				{
-					"path": "vendor/yudao-6b6ea135b08cbd6d9f182f6e57b7ba4eb527d70ac8ba82b442be523dd735332c.tgz",
-					"bytes": 5208,
-					"sha256": "6b6ea135b08cbd6d9f182f6e57b7ba4eb527d70ac8ba82b442be523dd735332c"
+					"path": "vendor/yudao-c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55.tgz",
+					"bytes": 5378,
+					"sha256": "c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55"
 				},
 				{
-					"path": "vendor/icons-feec5d6e09a546ba2c2ded6d69fc138df9454859356a2ce07c0006be30af2f84.tgz",
-					"bytes": 114588,
-					"sha256": "feec5d6e09a546ba2c2ded6d69fc138df9454859356a2ce07c0006be30af2f84"
+					"path": "vendor/icons-1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1.tgz",
+					"bytes": 113418,
+					"sha256": "1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1"
 				},
 				{
-					"path": "vendor/maps-96e0cecc3cefeca5a504ba9228e79ff2d86458f79d2f53afcc90da0a0984a892.tgz",
-					"bytes": 105688,
-					"sha256": "96e0cecc3cefeca5a504ba9228e79ff2d86458f79d2f53afcc90da0a0984a892"
+					"path": "vendor/maps-1dc37acaf452821a29651dfa9764fda1204fefcb4ab0cffbc0975a8753c6176f.tgz",
+					"bytes": 105518,
+					"sha256": "1dc37acaf452821a29651dfa9764fda1204fefcb4ab0cffbc0975a8753c6176f"
 				},
 				{
 					"path": "pnpm-workspace.yaml",
@@ -520,8 +530,8 @@
 				},
 				{
 					"path": "README.md",
-					"bytes": 1797,
-					"sha256": "8325af8f2d30b9d46bc54bf58103738843c0aa0741a92e27fb5d08030c83fb23"
+					"bytes": 1769,
+					"sha256": "0992c66cbe4834ee97be86e19ad45a84a26173877e2e5149afd1d72f836ba1f4"
 				},
 				{
 					"path": "LICENSE",

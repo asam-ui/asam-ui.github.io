@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"sourceSha": "b3e4a5e99ac35eff00ca365312a0eb12844e1e0a",
+	"sourceSha": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
 	"entry": "Demo.vue",
 	"files": [
 		{
 			"name": "Demo.vue",
 			"sourcePath": "apps/website/examples/AsamAlert/cap-icon-description/ts/Demo.vue",
-			"sha256": "43d83a6df430051c7ade125a62493e4712c952194c3f12ebf2447187a5f2c231",
-			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-3e970d5cfa9b1727a98f73c7ea2268801d8ee766024c16f18582088cc705e317.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/3e970d5cfa9b1727a98f73c7ea2268801d8ee766024c16f18582088cc705e317.txt\n-->\n<template>\n\t<div style=\"max-width: 600px\">\n\t\t<AsamAlert title=\"主要提示\" type=\"primary\" description=\"更多文字说明\" show-icon />\n\t\t<AsamAlert title=\"成功提示\" type=\"success\" description=\"更多文字说明\" show-icon />\n\t\t<AsamAlert title=\"信息提示\" type=\"info\" description=\"更多文字说明\" show-icon />\n\t\t<AsamAlert title=\"警告提示\" type=\"warning\" description=\"更多文字说明\" show-icon />\n\t\t<AsamAlert title=\"错误提示\" type=\"error\" description=\"更多文字说明\" show-icon />\n\t</div>\n</template>\n\n<script lang=\"ts\" setup>\ndefineOptions({ name: 'AsamAlertCapIconDescriptionDemo' });\nimport { AsamAlert } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n.el-alert {\n\tmargin: 20px 0 0;\n}\n\n.el-alert:first-child {\n\tmargin: 0;\n}\n</style>\n",
-			"originalSourceSha256": "aaa47160a7919189bb87a330d2eb8b16c4d8fae9b932b2be5f0fc2b24d3b88dd",
+			"sha256": "8de2d3943a201f4bb564acaecf86e68d60eb3afa83c7aef1aa1ab5bce2fb64ae",
+			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-3e970d5cfa9b1727a98f73c7ea2268801d8ee766024c16f18582088cc705e317.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/3e970d5cfa9b1727a98f73c7ea2268801d8ee766024c16f18582088cc705e317.txt\n-->\n<template>\n\t<div style=\"max-width: 600px\">\n\t\t<AsamAlert title=\"主要提示\" type=\"primary\" description=\"更多文字说明\" show-icon />\n\t\t<AsamAlert title=\"成功提示\" type=\"success\" description=\"更多文字说明\" show-icon />\n\t\t<AsamAlert title=\"信息提示\" type=\"info\" description=\"更多文字说明\" show-icon />\n\t\t<AsamAlert title=\"警告提示\" type=\"warning\" description=\"更多文字说明\" show-icon />\n\t\t<AsamAlert title=\"错误提示\" type=\"error\" description=\"更多文字说明\" show-icon />\n\t</div>\n</template>\n\n<script lang=\"ts\" setup>\ndefineOptions({ name: 'AsamAlertCapIconDescriptionDemo' });\nimport { AsamAlert } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n.asam-alert {\n\tmargin: 20px 0 0;\n}\n\n.asam-alert:first-child {\n\tmargin: 0;\n}\n</style>\n",
+			"originalSourceSha256": "8347bd6d4c02114958de68d31c3864010d6a8ecfcb9f75bc3869324c44828928",
 			"notice": {
 				"id": "3e970d5cfa9b1727a98f73c7ea2268801d8ee766024c16f18582088cc705e317",
 				"url": "/licenses/source-notices/3e970d5cfa9b1727a98f73c7ea2268801d8ee766024c16f18582088cc705e317.txt",

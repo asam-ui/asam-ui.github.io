@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"sourceSha": "b3e4a5e99ac35eff00ca365312a0eb12844e1e0a",
+	"sourceSha": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
 	"entry": "Demo.vue",
 	"files": [
 		{
 			"name": "Demo.vue",
 			"sourcePath": "apps/website/examples/AsamTimePicker/official-time-picker-basic/ts/Demo.vue",
-			"sha256": "465032bb3f379c9f2c5b43af1eb97b9713fab8358ed00b1cbc15ebddcd2b5e19",
-			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-68c21012452faf8f763960e4e467f0751250a7b8fad3fe89bb8ff588d878c40d.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/68c21012452faf8f763960e4e467f0751250a7b8fad3fe89bb8ff588d878c40d.txt\n-->\n<template>\n\t<div class=\"example-basic demo-layout-1\">\n\t\t<AsamTimePicker v-model=\"value1\" value-format=\"\" placeholder=\"任意时间\" />\n\t\t<AsamTimePicker v-model=\"value2\" value-format=\"\" arrow-control placeholder=\"任意时间\" />\n\t</div>\n</template>\n\n<script lang=\"ts\" setup>\nimport type { AsamTimeValue } from '@asam-ui/ui';\nimport { AsamTimePicker } from '@asam-ui/ui';\ndefineOptions({ name: 'AsamTimePickerofficialtimepickerbasicExample' });\n\nimport { ref } from 'vue';\n\nconst value1 = ref<AsamTimeValue>();\nconst value2 = ref<AsamTimeValue>();\n</script>\n\n<style scoped>\n/* stylelint-disable selector-pseudo-class-no-unknown, selector-class-pattern, no-descending-specificity -- Vue deep/native BEM selectors and equivalent media selector groups retained from the fixed official example. */\n.example-basic .el-date-editor {\n\tmargin: 8px;\n}\n</style>\n\n<style scoped>\n.demo-layout-1 {\n\tdisplay: flex;\n\tflex-wrap: wrap;\n\talign-items: center;\n\tgap: var(--asam-space-md);\n}\n</style>\n",
-			"originalSourceSha256": "c4b60cc5ee586ab8e94e971418cea6fb51d221843c0a8fd6d9e3ea547c63ef26",
+			"sha256": "5f068aa5582d3fbd5f376e667b0f1c4fc8c28dfce3e77f40e74f066564a2f35e",
+			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-68c21012452faf8f763960e4e467f0751250a7b8fad3fe89bb8ff588d878c40d.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/68c21012452faf8f763960e4e467f0751250a7b8fad3fe89bb8ff588d878c40d.txt\n-->\n<template>\n\t<div class=\"example-basic demo-layout-1\">\n\t\t<AsamTimePicker v-model=\"value1\" value-format=\"\" placeholder=\"任意时间\" />\n\t\t<AsamTimePicker v-model=\"value2\" value-format=\"\" arrow-control placeholder=\"任意时间\" />\n\t</div>\n</template>\n\n<script lang=\"ts\" setup>\nimport type { AsamTimeValue } from '@asam-ui/ui';\nimport { AsamTimePicker } from '@asam-ui/ui';\ndefineOptions({ name: 'AsamTimePickerofficialtimepickerbasicExample' });\n\nimport { ref } from 'vue';\n\nconst value1 = ref<AsamTimeValue>();\nconst value2 = ref<AsamTimeValue>();\n</script>\n\n<style scoped>\n/* stylelint-disable selector-pseudo-class-no-unknown, selector-class-pattern, no-descending-specificity -- Vue deep/native BEM selectors and equivalent media selector groups retained from the fixed official example. */\n.example-basic .asam-date-editor {\n\tmargin: 8px;\n}\n</style>\n\n<style scoped>\n.demo-layout-1 {\n\tdisplay: flex;\n\tflex-wrap: wrap;\n\talign-items: center;\n\tgap: var(--asam-space-md);\n}\n</style>\n",
+			"originalSourceSha256": "8d972e8de6b3a1ab89f0822ad59de8731b2e235a87e66aafd104375a4ba5702c",
 			"notice": {
 				"id": "68c21012452faf8f763960e4e467f0751250a7b8fad3fe89bb8ff588d878c40d",
 				"url": "/licenses/source-notices/68c21012452faf8f763960e4e467f0751250a7b8fad3fe89bb8ff588d878c40d.txt",

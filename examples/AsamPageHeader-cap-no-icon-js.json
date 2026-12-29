@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"sourceSha": "b3e4a5e99ac35eff00ca365312a0eb12844e1e0a",
+	"sourceSha": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
 	"entry": "Demo.vue",
 	"files": [
 		{
 			"name": "Demo.vue",
 			"sourcePath": "apps/website/examples/AsamPageHeader/cap-no-icon/js/Demo.vue",
-			"sha256": "0c117d73dede3bba2165402f8c08f5313a9c7689ea75652c0c43e9ae8054f1cc",
-			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-233b85c4ebc97a0c45c57b1faa1ef0c2ebbc6c5df05cf59b2074baa01b5ca0ea.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/233b85c4ebc97a0c45c57b1faa1ef0c2ebbc6c5df05cf59b2074baa01b5ca0ea.txt\n-->\n<template>\n\t<AsamPageHeader icon=\"\">\n\t\t<template #content>\n\t\t\t<span class=\"text-large font-600 mr-3\">标题</span>\n\t\t</template>\n\t</AsamPageHeader>\n</template>\n\n<script setup>\ndefineOptions({ name: 'AsamPageHeaderCapNoIconDemo' });\nimport { AsamPageHeader } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n/* Local styles keep this sample runnable without a website utility-CSS preset. */\n.text-large {\n\tfont-size: var(--el-font-size-large);\n}\n\n.font-600 {\n\tfont-weight: 600;\n}\n\n.mr-3 {\n\tmargin-right: 0.75rem;\n}\n</style>\n",
-			"originalSourceSha256": "d9cdf4b53fcf1098e5afd93da354b76faaaee79a9f0dacc8f18895d908df6a3c",
+			"sha256": "5ded2cfe748474b564470df090d8dc76826165af2e265a50f4c725b170d6c737",
+			"source": "<!--\nSPDX-License-Identifier: MIT\nComplete attribution and permission: LICENSE-233b85c4ebc97a0c45c57b1faa1ef0c2ebbc6c5df05cf59b2074baa01b5ca0ea.txt\nIncluded in the source bundle; notice resource: /licenses/source-notices/233b85c4ebc97a0c45c57b1faa1ef0c2ebbc6c5df05cf59b2074baa01b5ca0ea.txt\n-->\n<template>\n\t<AsamPageHeader icon=\"\">\n\t\t<template #content>\n\t\t\t<span class=\"text-large font-600 mr-3\">标题</span>\n\t\t</template>\n\t</AsamPageHeader>\n</template>\n\n<script setup>\ndefineOptions({ name: 'AsamPageHeaderCapNoIconDemo' });\nimport { AsamPageHeader } from '@asam-ui/ui';\n</script>\n\n<style scoped>\n/* Local styles keep this sample runnable without a website utility-CSS preset. */\n.text-large {\n\tfont-size: var(--asam-font-size-large);\n}\n\n.font-600 {\n\tfont-weight: 600;\n}\n\n.mr-3 {\n\tmargin-right: 0.75rem;\n}\n</style>\n",
+			"originalSourceSha256": "cb188f5c184523ed9d7646e41c4cd53177702ee0eda8aa5f811fa37f9583ce94",
 			"notice": {
 				"id": "233b85c4ebc97a0c45c57b1faa1ef0c2ebbc6c5df05cf59b2074baa01b5ca0ea",
 				"url": "/licenses/source-notices/233b85c4ebc97a0c45c57b1faa1ef0c2ebbc6c5df05cf59b2074baa01b5ca0ea.txt",

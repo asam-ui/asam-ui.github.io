@@ -1,0 +1,26 @@
+{
+	"sourceSha": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
+	"entry": "/examples/yudao-asam-starter/index.html",
+	"download": "/examples/yudao-asam-starter/yudao-asam-starter.zip",
+	"lockSha256": "cab9f64807f84793e7e8db298897737dd6f32486e03e9b52099a89bf43ec42a7",
+	"packages": {
+		"@asam-ui/icons-vue": "1.0.1",
+		"@asam-ui/ui": "3.0.0",
+		"@asam-ui/ui-yudao": "3.0.0",
+		"element-plus": "2.14.7",
+		"vue": "3.5.34",
+		"vue-router": "4.6.3",
+		"@asam-ui/pro": "3.0.0",
+		"@asam-ui/platform-provider": "3.0.0"
+	},
+	"files": {
+		"index.html": {
+			"bytes": 6644130,
+			"sha256": "f539e4762942ff08a4188014666763100b15e3fdf1fedfebc8b6afc28e83e395"
+		},
+		"yudao-asam-starter.zip": {
+			"bytes": 2051718,
+			"sha256": "06430177522766d635f5d56a3482b72a7ca49a2f006820cf73667483dae1786d"
+		}
+	}
+}

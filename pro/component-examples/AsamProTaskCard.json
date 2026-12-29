@@ -38,7 +38,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<AsamCardGroup label=\"任务成员卡片\">\n\t\t<AsamProTaskCard\n\t\t\ttitle=\"设计评审\"\n\t\t\tdescription=\"确认交互方案\"\n\t\t\t:assignees=\"members\"\n\t\t\t:progress=\"100\"\n\t\t/>\n\t</AsamCardGroup>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamCardGroup, AsamProTaskCard } from '@asam-ui/pro/components';\nconst members = [\n\t{ id: 1, name: '林一', description: '设计' },\n\t{ id: 2, name: '李二', description: '开发' },\n\t{ id: 3, name: '王三', description: '支持' }\n];\n</script>\n"
+							"source": "<template>\n\t<AsamCardGroup label=\"任务成员卡片\">\n\t\t<AsamProTaskCard\n\t\t\ttitle=\"设计评审\"\n\t\t\tdescription=\"确认交互方案\"\n\t\t\t:assignees=\"members\"\n\t\t\t:progress=\"100\"\n\t\t/>\n\t</AsamCardGroup>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamCardGroup, AsamProTaskCard } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamProTaskCardMembersExample' });\nconst members = [\n\t{ id: 1, name: '林一', description: '设计' },\n\t{ id: 2, name: '李二', description: '开发' },\n\t{ id: 3, name: '王三', description: '支持' }\n];\n</script>\n"
 						}
 					]
 				},
@@ -48,7 +48,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<AsamCardGroup label=\"任务成员卡片\">\n\t\t<AsamProTaskCard\n\t\t\ttitle=\"设计评审\"\n\t\t\tdescription=\"确认交互方案\"\n\t\t\t:assignees=\"members\"\n\t\t\t:progress=\"100\"\n\t\t/>\n\t</AsamCardGroup>\n</template>\n\n<script setup>\nimport { AsamCardGroup, AsamProTaskCard } from '@asam-ui/pro/components';\nconst members = [\n\t{ id: 1, name: '林一', description: '设计' },\n\t{ id: 2, name: '李二', description: '开发' },\n\t{ id: 3, name: '王三', description: '支持' }\n];\n</script>\n"
+							"source": "<template>\n\t<AsamCardGroup label=\"任务成员卡片\">\n\t\t<AsamProTaskCard\n\t\t\ttitle=\"设计评审\"\n\t\t\tdescription=\"确认交互方案\"\n\t\t\t:assignees=\"members\"\n\t\t\t:progress=\"100\"\n\t\t/>\n\t</AsamCardGroup>\n</template>\n\n<script setup>\nimport { AsamCardGroup, AsamProTaskCard } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamProTaskCardMembersExample' });\nconst members = [\n\t{ id: 1, name: '林一', description: '设计' },\n\t{ id: 2, name: '李二', description: '开发' },\n\t{ id: 3, name: '王三', description: '支持' }\n];\n</script>\n"
 						}
 					]
 				}

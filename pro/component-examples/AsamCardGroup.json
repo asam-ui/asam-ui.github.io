@@ -12,7 +12,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamCardGroup label=\"项目分组\">\n\t\t\t<AsamDisplayCard title=\"设计\"><p>更新组件规范</p></AsamDisplayCard>\n\t\t\t<AsamDisplayCard title=\"开发\"><p>实现交互功能</p></AsamDisplayCard>\n\t\t</AsamCardGroup>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamCardGroup, AsamDisplayCard } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamCardGroup label=\"项目分组\">\n\t\t\t<AsamDisplayCard title=\"设计\"><p>更新组件规范</p></AsamDisplayCard>\n\t\t\t<AsamDisplayCard title=\"开发\"><p>实现交互功能</p></AsamDisplayCard>\n\t\t</AsamCardGroup>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamCardGroup, AsamDisplayCard } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamCardGroupBasicExample' });\n</script>\n"
 						}
 					]
 				},
@@ -22,7 +22,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamCardGroup label=\"项目分组\">\n\t\t\t<AsamDisplayCard title=\"设计\"><p>更新组件规范</p></AsamDisplayCard>\n\t\t\t<AsamDisplayCard title=\"开发\"><p>实现交互功能</p></AsamDisplayCard>\n\t\t</AsamCardGroup>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamCardGroup, AsamDisplayCard } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamCardGroup label=\"项目分组\">\n\t\t\t<AsamDisplayCard title=\"设计\"><p>更新组件规范</p></AsamDisplayCard>\n\t\t\t<AsamDisplayCard title=\"开发\"><p>实现交互功能</p></AsamDisplayCard>\n\t\t</AsamCardGroup>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamCardGroup, AsamDisplayCard } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamCardGroupBasicExample' });\n</script>\n"
 						}
 					]
 				}
@@ -38,7 +38,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamCardGroup label=\"指标分组\" :min-width=\"180\">\n\t\t\t<AsamStatisticCard label=\"项目\" :value=\"12\" />\n\t\t\t<AsamStatisticCard label=\"任务\" :value=\"48\" />\n\t\t\t<AsamStatisticCard label=\"成员\" :value=\"8\" />\n\t\t</AsamCardGroup>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamCardGroup, AsamStatisticCard } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamCardGroup label=\"指标分组\" :min-width=\"180\">\n\t\t\t<AsamStatisticCard label=\"项目\" :value=\"12\" />\n\t\t\t<AsamStatisticCard label=\"任务\" :value=\"48\" />\n\t\t\t<AsamStatisticCard label=\"成员\" :value=\"8\" />\n\t\t</AsamCardGroup>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamCardGroup, AsamStatisticCard } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamCardGroupWidthExample' });\n</script>\n"
 						}
 					]
 				},
@@ -48,7 +48,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamCardGroup label=\"指标分组\" :min-width=\"180\">\n\t\t\t<AsamStatisticCard label=\"项目\" :value=\"12\" />\n\t\t\t<AsamStatisticCard label=\"任务\" :value=\"48\" />\n\t\t\t<AsamStatisticCard label=\"成员\" :value=\"8\" />\n\t\t</AsamCardGroup>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamCardGroup, AsamStatisticCard } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamCardGroup label=\"指标分组\" :min-width=\"180\">\n\t\t\t<AsamStatisticCard label=\"项目\" :value=\"12\" />\n\t\t\t<AsamStatisticCard label=\"任务\" :value=\"48\" />\n\t\t\t<AsamStatisticCard label=\"成员\" :value=\"8\" />\n\t\t</AsamCardGroup>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamCardGroup, AsamStatisticCard } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamCardGroupWidthExample' });\n</script>\n"
 						}
 					]
 				}

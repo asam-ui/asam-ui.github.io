@@ -1,0 +1,450 @@
+{
+	"schemaVersion": 1,
+	"release": "1.0.2-r2-darwin-arm64",
+	"productVersion": "1.0.2",
+	"installerVersion": "1.0.2-r2",
+	"createdAt": "2026-11-30T04:23:21.390Z",
+	"installerSource": {
+		"sourceSha": "ba1db1c738a334b2e2d5acb996c4a9c4ba93b0d3",
+		"state": "fixed-commit",
+		"files": [
+			{
+				"path": "integrations/agents/host-config.json",
+				"sha256": "ae1e2bf28dd092e87f16aa5f7cd4976bd8bd91a6450709db054b6a7169b5b6df",
+				"gitSHA256": "d8a20305811d3c5abd10a0ca721942416d15bcbf5ac3d6536e25996c3b49447d",
+				"textEolOnly": true
+			},
+			{
+				"path": "integrations/agents/ocr-toolchain.json",
+				"sha256": "6ff1a41e852839bcc1a5ebb236d48455ba6605a8cd42a2f319d64dfd02c78712",
+				"gitSHA256": "d11bd1101cb6fcedcd24b72dfccd95ab1008108cedf174c131bb629c0042493a",
+				"textEolOnly": true
+			},
+			{
+				"path": "integrations/agents/harness/plugin.mjs",
+				"sha256": "aa35462173ca425ca71b49eab53bde62cd2d27c3a2fa742b34e51240d9d3fa4f",
+				"gitSHA256": "47b6233e683f6362347502f5eaac23d471172dbb5a6e911ce2d26dcfd5aa3b82",
+				"textEolOnly": true
+			},
+			{
+				"path": "integrations/agents/harness/agent.mjs",
+				"sha256": "9a20e13c6093d9c71b612048e1bdd40d0038e29f527f793abb3f53b1d67f0a85",
+				"gitSHA256": "d5460ccb8cfb63ca7da7a68b927809347c7576acc326676b18544eaa0994cfe5",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/harness-compatibility.mjs",
+				"sha256": "6daabd0003c6f25491166e2880bf428b9209e1331858de914d747d1b4b2a55c0",
+				"gitSHA256": "cee5ea9e865d39191cd58f4a2d13022e977ff9184e8a63dab57f75bd41f7a93f",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/harness-package.mjs",
+				"sha256": "7e46aa1ab53fdffa04d02c83f44228a077281f36f5228e6ef60f95e288c59c7b",
+				"gitSHA256": "d8ed34ef8cd7daeb4860b3896364858e03381ab8be859f89215f1259671a7325",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/harness-install.mjs",
+				"sha256": "03d9318d362702eaa1e931d84c8c9d4d9d8eb2d511b3c772f2a17767fe0b386f",
+				"gitSHA256": "45b894a459cd4fd69ef76052071468220de3aa12bad91b7676cb353906c41dd6",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/appledouble.mjs",
+				"sha256": "f07905fa9f0e2fb3f27ac4a01714aa765d1424e1786bcbd3660f517aadec6dd5",
+				"gitSHA256": "46642d124c344d22be871becded3fcfb703a03e0cb8834c45cec6d94f71d547b",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/harness-environment.mjs",
+				"sha256": "ff043f7f71cdee8f186c12fd3f4ff6912195bf141827c5c3de842de120530bd1",
+				"gitSHA256": "66b726003e6a5652901696b89714cfeb5ab23faf73d192701de185cf15abbc30",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/harness-store-recovery.mjs",
+				"sha256": "e351fc2f5ec28a4fabef6cf6e69490992e240ed5927c42bc8a866b11caff0b92",
+				"gitSHA256": "738e283a7760d747c23f901abcd8a1aa5c07593f48a7fbbd574343452875b412",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/release-manifest.mjs",
+				"sha256": "fa912ae8d3a8ff60f512623b61c8000746ad4694270d2fff7c649f9a5fd5502a",
+				"gitSHA256": "aacdb641739e56e6da2a4608ac86a99146207b1d2c0075491425b69eb52e32b1",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/bootstrap-package.mjs",
+				"sha256": "8ad8d361722d8f5a15fded64daef1ec42626f3d648016aa77ffbe84c50ae52fa",
+				"gitSHA256": "d4c86136bd5c1be28d95ac7ba90513c371191ec1e934f3066b9a14a7f14c09d0",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/release-entrypoints.mjs",
+				"sha256": "df716446bc3e2abbcc03d790d3f3de4507728229d2c54f717b303bba55850ef6",
+				"gitSHA256": "11ed79128e4981a811af42b608ce39eb1ab57ac238b21216929d03cf5672a70b",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/online-install.mjs",
+				"sha256": "af0fa087a9a2380730af1f880ef32730ffd6fdcd1c894eb659d939dea352e771",
+				"gitSHA256": "af0fa087a9a2380730af1f880ef32730ffd6fdcd1c894eb659d939dea352e771",
+				"textEolOnly": false
+			},
+			{
+				"path": "tools/v2/hosts/installer-log.mjs",
+				"sha256": "ed216e9ead80d863f9c8b677238e1e7a5273a7d4cbde2d14aaa69c82e7dd0bd0",
+				"gitSHA256": "4086ae21de35737e4fd8c9a2f7a0e843aa78149a3404751e84c113641acefb26",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/installer-message.mjs",
+				"sha256": "1f2a1166a37eeaf42e4cbf06227b9de2d1dc2f9ba425e98c533709389b8e415a",
+				"gitSHA256": "f099a3d2718430a79761780cbdb8f3c2e77433dccea58d5bb183e970e83272fc",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/ocr-tool.mjs",
+				"sha256": "ef0577724c6f935354ea2f1713f7db9a584e5e87ba3d09c5d479d32d4c6e774c",
+				"gitSHA256": "ef0577724c6f935354ea2f1713f7db9a584e5e87ba3d09c5d479d32d4c6e774c",
+				"textEolOnly": false
+			},
+			{
+				"path": "tools/v2/hosts/ocr-archive.mjs",
+				"sha256": "29664b02fa573e5ba9d24d968b11b02b1e858057e8e485f31ec524c0861e889e",
+				"gitSHA256": "4825988c8eefdfa586e1c21f8a6e3c780403053e8d07a767a1845e7a929681e3",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/download-paths.mjs",
+				"sha256": "9faca92cb29e70b8af216f2bed75543267e341903dda1e39c810aa78f708ef58",
+				"gitSHA256": "f5c6d8c6dba632383aa5e9b5823d1d5dcaacae242b892f070146a494373b648a",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/package.mjs",
+				"sha256": "dbef691e61239e54023dde4158e50529618c1bb08943eba139e744e0074cc51a",
+				"gitSHA256": "05ea9093672cbf0e8584c3ad25031abc8ef05cd90fbf0233b2a291b153eb2941",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/workbuddy-distribution.mjs",
+				"sha256": "cdd5d6ed334b09a677e170079c14e0c79a766a74bac423e5b2979fde14b6bfe5",
+				"gitSHA256": "83b54d8a68ea364022000821679a0ac0ef0c45803a7a836971a0e6c7e11951f2",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/process-capture.mjs",
+				"sha256": "9e6ea5799f285b4592f5f6771c3704714fdb271b2e318369db92cfbfa898a84d",
+				"gitSHA256": "48eb31cf850c48ad604e81c0a01d90a3b6e12ac6899c9ef591064b7cd7c05afb",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/codex-oneclick.mjs",
+				"sha256": "b7b98ca83847233e6a04a2e0e47174f31c3cd6b8ece2ead8e5f4c74043b9c56e",
+				"gitSHA256": "3495e7160e928c5fc8c1375668fd4244f3d8b8328a843d0aed6237db4c1177ee",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/host-runtime.mjs",
+				"sha256": "9da177673ee90e4e214f360181350034f6ccdb5011bb24f13906757ce5ac9be8",
+				"gitSHA256": "7ef44d66b130309c7724ec30eb391cb710456972dc924367297fde5d948d5002",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/safe-codex-remove.mjs",
+				"sha256": "55f117a7e920a7b4a309899c1a8fb6bd93bc77a1f0f176193b8fa0f2b74b3331",
+				"gitSHA256": "f2214d0b395535cc7627afcd381ec6e2f55c1d5770dfef00cac396a631a0a129",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/oneclick.mjs",
+				"sha256": "fba353a17ac1dca92192380ceeebe64532451a1fb16c775df0c3cb8a8f9e1ab5",
+				"gitSHA256": "5c358cbfc8de3b02d09c61c8ccc8f599c0c60709a8767fcfa7ea05377eb88ebc",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/installation-choice.mjs",
+				"sha256": "839fae9d406ef0e65f065921b85810b80e3e82bddb490dd42f27adeabb0e8e0a",
+				"gitSHA256": "368d1f15afd50c0da081021d5e1c4289784bc0d001a4051fcfc70c7cffbbd744",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/workbuddy-upgrade.mjs",
+				"sha256": "e07594c37e5f20ab1f6c6e1b1db86022b3f2e4e056e2baf7d0d2c513641b80bd",
+				"gitSHA256": "aeab1289b80fad36b538ea8d754a3031e6815e1cfdb6ec44ef5d5acc3fcc7a56",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/workbuddy-install.mjs",
+				"sha256": "4ab518d615312e2e848c29b70dd1ea8a8af9de70eba6baf0471dd3528acb4002",
+				"gitSHA256": "46e067a1cf436edba68b9da1b19bf02e4162db57e7d83ade42c0e9eaed11220e",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/workbuddy-uninstall.mjs",
+				"sha256": "4363b228fab826af65d527521020c283eaec8c6ccd49e0d22d03c8ed46f35290",
+				"gitSHA256": "b53e805d83d1e5537747b906e93053a38ed533c200b67ecf0d20ebe32cd5e6ab",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/workbuddy-app.mjs",
+				"sha256": "0f9cfac89aa58befada65151c31123745a56560e7d56371fe24597fe436dfda8",
+				"gitSHA256": "bf2b62d411ebce8f9979c223b1c1b96e156b22810bb9afe5bd352032d37ba57f",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/workbuddy-cache.mjs",
+				"sha256": "d93b95ef14c83420b393bbdeb7edb5dee045b60b9575256968137160c0a28154",
+				"gitSHA256": "a4ae257893e678ae41c65bddf02db9141a0930473489cf2598333c62f648d0fa",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/workbuddy-mcp.mjs",
+				"sha256": "7dcf70454a91670f37fc156d9e28bdf43920317b778ab4bf0a4841f7272ea275",
+				"gitSHA256": "4c0c5bf06425673a6ec92c1985f65d712d1f57143ffa9f823c04ee2cc34b064c",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/installer-probes.mjs",
+				"sha256": "b1d45840cd2cd2284f82753864b404927565497bba03a40a994e551b77c57154",
+				"gitSHA256": "428f51d3d5bb0763f3e79bf0bb0d856b59e58c8068b1032cfff60f8ce0520454",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/host-discovery.mjs",
+				"sha256": "6ebceb1d0a4facaa5a16a1eaeeb72416fbd745a60a470ef3fb7a4f328d541ed7",
+				"gitSHA256": "79d005c316ec20119e0825fe034597421b49f9dc0373a55e3d126db5395c15ac",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/online-install-entry.mjs",
+				"sha256": "1dbc023c43ba5ed04874cb1930a8ac17b738b948520facc6921118b7fe785c4c",
+				"gitSHA256": "d9c0effd47e3c53e8c9c2300e241ec27eadfcf6af8a3caf31e39a77fa3eebf65",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/installer-terminal.mjs",
+				"sha256": "d1753dc69bfeef7043bb6ec00d8cefb4c84bb38c96d215b27f08ea173dc4a9b6",
+				"gitSHA256": "334a8c0b910ff0a8f95c1888864b33a9f12c933ebfbb1647c5e3c763e508d021",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/installer-progress.mjs",
+				"sha256": "4b36e409a7e3130fb9e1139ae2ccf8fe6957120a02576d2686790ab7694a3c37",
+				"gitSHA256": "0a52c8c1f1c2401d5196b831338db736285f11a6c6a918108f0c9269f0e21873",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/expert-release-package.mjs",
+				"sha256": "065c637eaac4ddd2981201cb32d7722131cbd0887dc2eb07434f29b53a3fc73a",
+				"gitSHA256": "065c637eaac4ddd2981201cb32d7722131cbd0887dc2eb07434f29b53a3fc73a",
+				"textEolOnly": false
+			},
+			{
+				"path": "tools/v2/hosts/spec-delivery-skill.mjs",
+				"sha256": "c2f416252cfb3e0d57ed5c220a260fddb9d819692a553086efe6d9c76b0663ed",
+				"gitSHA256": "55b3fdf5c7e69863996833e4efd6a26c168599010645a5ec12e5d3f925fd2196",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/files.mjs",
+				"sha256": "9b3bd623d0ac8be727ab7edfb1f42904259fd2ec586b7266bd11228a69365f9c",
+				"gitSHA256": "e0f0af46131da347d38a21eb61061f4d4807a3863679cba611fa15bf75328ae5",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/lifecycle.mjs",
+				"sha256": "6319076212525b4b88d0e0509660b883239099ca8dc441c88596069405b277f2",
+				"gitSHA256": "b4511c92d5d6f151833ecb1c7c295d8c15db577e799d004e5b240de56b2b9f88",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/installers/expert.ps1.template",
+				"sha256": "6051c7373faf36949a0cdba31d0e51eba65a738170fc5ee2039e5cb8d12b1e24",
+				"gitSHA256": "7cda3a1a32f8a22869f1a087fe64b6ccc72c0a2d73d7d78326db5df082e2f9d8",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/installers/expert.sh.template",
+				"sha256": "aa3080e0caf22a284914f7ac326fd4d58c450277269827a35000b22f397e8d22",
+				"gitSHA256": "a789ff058f2077470f9d8340a9ba91dac86319ca8b66ae7776ff44396587f28d",
+				"textEolOnly": true
+			},
+			{
+				"path": "tools/v2/hosts/installers/expert.cmd.template",
+				"sha256": "19b5b1953cd57b21ead6e5f623bcb09536c3a881198a5d1e9c09dc2197741f0a",
+				"gitSHA256": "19fae0d03641d3d43fc275efdc0d16a63610caae940b2da919dfa5bd88a67f8b",
+				"textEolOnly": true
+			}
+		]
+	},
+	"entrypoints": {
+		"windows": "https://asam-ui.cn/install/expert.ps1",
+		"windowsCmd": "https://asam-ui.cn/install/expert.cmd",
+		"shell": "https://asam-ui.cn/install/expert.sh",
+		"manifest": "https://asam-ui.cn/install/releases/1.0.2-r2-darwin-arm64/release.json",
+		"offline": "https://asam-ui.cn/install/releases/1.0.2-r2-darwin-arm64/offline-1.0.2-r2-darwin-arm64.tgz",
+		"fixed": {
+			"windows": "https://asam-ui.cn/install/releases/1.0.2-r2-darwin-arm64/expert.ps1",
+			"windowsCmd": "https://asam-ui.cn/install/releases/1.0.2-r2-darwin-arm64/expert.cmd",
+			"shell": "https://asam-ui.cn/install/releases/1.0.2-r2-darwin-arm64/expert.sh"
+		},
+		"commands": {
+			"powershell": "irm 'https://asam-ui.cn/install/expert.ps1' | iex",
+			"cmd": "powershell -NoProfile -Command \"$ErrorActionPreference='Stop'; irm 'https://asam-ui.cn/install/expert.ps1' | iex; exit $LASTEXITCODE\"",
+			"shell": "curl -fsSL 'https://asam-ui.cn/install/expert.sh' | bash"
+		},
+		"trust": "Obtain the bootstrap from the trusted HTTPS origin or inspect its independently supplied digest. The bootstrap verifies the signed manifest before executing the hash-checked local installer.",
+		"platformQualification": "Commands do not qualify a platform or host; use the signed release qualification and artifact platform/architecture records.",
+		"files": [
+			{
+				"name": "expert.ps1",
+				"url": "https://asam-ui.cn/install/releases/1.0.2-r2-darwin-arm64/expert.ps1",
+				"bytes": 16091,
+				"sha256": "7237f4e542ef44222cda47e65ad6b1c943b69445af2d02f009f972e30266fd78"
+			},
+			{
+				"name": "expert.cmd",
+				"url": "https://asam-ui.cn/install/releases/1.0.2-r2-darwin-arm64/expert.cmd",
+				"bytes": 873,
+				"sha256": "5c577c8e85285ca15891e7ef51f2708a342d3b45ef9ddbaea92b7d6591a5c249"
+			},
+			{
+				"name": "expert.sh",
+				"url": "https://asam-ui.cn/install/releases/1.0.2-r2-darwin-arm64/expert.sh",
+				"bytes": 7927,
+				"sha256": "fe29ed6cc20c8f3278343c989dcb299cac6dfac5cb2f0634cc5f2b9063278286"
+			}
+		]
+	},
+	"core": {
+		"versions": {
+			"ui": "2.0.1",
+			"pro": "2.0.1",
+			"tool": "1.1.2"
+		},
+		"contentDigest": "955c174974839642d6a836a192df43026b279c76a46bbee1b76fc274d1663f66"
+	},
+	"sharedSkillSHA256": "9fff7cc278137d8c1d8d9041a29787ee8223f0f4f35562880d742c8b1916acc2",
+	"specDeliverySkill": [
+		{
+			"path": "skills/asam-ui-spec-driven-delivery/SKILL.md",
+			"sha256": "f27bc5641e32aae6edbda715c2d8204584f5dc4ca3c3d70d57cbdcd2f0eec958"
+		},
+		{
+			"path": "skills/asam-ui-spec-driven-delivery/references/delivery-records.md",
+			"sha256": "0a7d91478ef1ae22ee9c63085bee780aa98d01ed38840458b77e2cfd1f45ecf0"
+		},
+		{
+			"path": "skills/asam-ui-spec-driven-delivery/agents/openai.yaml",
+			"sha256": "bc51531cdc58fac05f258f429d01ab6cf6ca7ccedea92bdf6d44456129721d8d"
+		}
+	],
+	"sharedRuntime": [
+		{
+			"path": "agent-adapter-T7ZNRSGC.mjs",
+			"sha256": "85c06b71701078cf17e7ed629840a7602ca28517c415bfb2914a0200afef3ee1"
+		},
+		{
+			"path": "chunk-24NBA6EF.mjs",
+			"sha256": "40f5a8c00d609b093da7fbb2fd08a506423c5088af80c4748480436c26a8440f"
+		},
+		{
+			"path": "chunk-BW7NJ7MC.mjs",
+			"sha256": "9b288d0d5df6364ab65ed147a7ff323a0faf749ea738ebee7a9f50a1eded4e12"
+		},
+		{
+			"path": "chunk-HDIQFXGI.mjs",
+			"sha256": "d2d0580b18043a2903ae16db145c805d3e19d58ef0a4e6e2b50e2e33de27c463"
+		},
+		{
+			"path": "chunk-KBKETE6H.mjs",
+			"sha256": "1bce15b8326cb3441e5dae7a6fb3eb17e8233924acf39d64afcde04fd70d5c41"
+		},
+		{
+			"path": "chunk-SYCJBBAX.mjs",
+			"sha256": "ce48aa24099d773c303ec0693a90e08b294a6b9a4737c1d2c2f763a9f4f79899"
+		},
+		{
+			"path": "chunk-T4KTUSOH.mjs",
+			"sha256": "2a1c9c94413de656118e236b6d4698984e0c3b8b2db821ac1434e8e8cdcf2e69"
+		},
+		{
+			"path": "chunk-WNZ7FE6Z.mjs",
+			"sha256": "2dcd74d5c0c6c2b554be10a0200b549d25f122a9a431c4d44b490c9ce3a90df4"
+		},
+		{
+			"path": "packages/agent-cli/src/cli.mjs",
+			"sha256": "2e55d6daef9a1d087646798389286102e3c76e7a6a57cef7ac6d75978ce70fe1"
+		},
+		{
+			"path": "packages/agent-core/src/validation.mjs",
+			"sha256": "74a1ccdfcf01d20243db113130a1d349aab258167260dfdefd134ebb02217fc4"
+		},
+		{
+			"path": "packages/mcp/src/server.mjs",
+			"sha256": "dae47308ad83bff2babbfd39a7f2fe3ec8bab9fcf9d4a8ce4975b59de4788ebc"
+		},
+		{
+			"path": "validation-adapter-ZZHIY7HU.mjs",
+			"sha256": "a29f674081cec14fc7fe2ee63dc4dcaf02b490802c7a15842546b73503f4a600"
+		},
+		{
+			"path": "validation-checks-GASVNZBR.mjs",
+			"sha256": "724a881b2c304a95c402181d3caec32c492dea7c7810c647a6ce667692ab7f76"
+		}
+	],
+	"hosts": {
+		"harness": {
+			"version": "0.2.2-rc.5",
+			"node": ">=24.9.0",
+			"mcpNode": ">=22.19 <23"
+		}
+	},
+	"qualification": [],
+	"artifacts": [
+		{
+			"host": "installer",
+			"platform": "any",
+			"arch": "any",
+			"format": "mjs",
+			"url": "https://asam-ui.cn/install/releases/1.0.2-r2-darwin-arm64/installer.mjs",
+			"sha256": "c95c29a071cc3baec8a51ee3efcc13c6845833c70855a14c5f690453de03d8ee",
+			"bytes": 287634
+		},
+		{
+			"host": "codex",
+			"platform": "darwin",
+			"arch": "arm64",
+			"format": "tar.gz",
+			"url": "https://asam-ui.cn/install/releases/1.0.2-r2-darwin-arm64/codex-1.0.2-r2-darwin-arm64.tgz",
+			"sha256": "e8807e39b52bf221c8b3de4607bbcff11b440db117b048a310c3df506eaa7e3f",
+			"bytes": 11655128
+		},
+		{
+			"host": "workbuddy",
+			"platform": "darwin",
+			"arch": "arm64",
+			"format": "tar.gz",
+			"url": "https://asam-ui.cn/install/releases/1.0.2-r2-darwin-arm64/workbuddy-1.0.2-r2-darwin-arm64.tgz",
+			"sha256": "13c89cdb7eb4f030b3a0e5e06ec454e7398cbed425a977758a78c8a82c81aead",
+			"bytes": 11663017
+		},
+		{
+			"host": "harness",
+			"platform": "darwin",
+			"arch": "arm64",
+			"format": "tar.gz",
+			"url": "https://asam-ui.cn/install/releases/1.0.2-r2-darwin-arm64/harness-1.0.2-r2-darwin-arm64.tgz",
+			"sha256": "2a6cfdf46e54d291578a9cdab44e6c2f79f7cd27e08339afb5f94bac3255ec51",
+			"bytes": 11620423
+		}
+	],
+	"testOnly": false,
+	"signing": {
+		"algorithm": "RSA-SHA256",
+		"publicKeyFingerprint": "25ca492c49e23760393c904eafdceb0f44bd9a61c251db9de9f74d7fa7cd4d07"
+	}
+}

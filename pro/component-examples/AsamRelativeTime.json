@@ -12,7 +12,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamRelativeTime :value=\"Date.now() - 5 * 60 * 1000\" locale=\"zh-CN\" />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamRelativeTime } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamRelativeTime :value=\"Date.now() - 5 * 60 * 1000\" locale=\"zh-CN\" />\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamRelativeTime } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamRelativeTimeBasicExample' });\n</script>\n"
 						}
 					]
 				},
@@ -22,7 +22,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamRelativeTime :value=\"Date.now() - 5 * 60 * 1000\" locale=\"zh-CN\" />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamRelativeTime } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamRelativeTime :value=\"Date.now() - 5 * 60 * 1000\" locale=\"zh-CN\" />\n\t</div>\n</template>\n\n<script setup>\nimport { AsamRelativeTime } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamRelativeTimeBasicExample' });\n</script>\n"
 						}
 					]
 				}
@@ -38,7 +38,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamRelativeTime\n\t\t\t:value=\"Date.now() - 60000\"\n\t\t\t:format=\"(difference) => Math.round(Math.abs(difference) / 60000) + ' 分钟前更新'\"\n\t\t/>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamRelativeTime } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamRelativeTime\n\t\t\t:value=\"Date.now() - 60000\"\n\t\t\t:format=\"(difference) => Math.round(Math.abs(difference) / 60000) + ' 分钟前更新'\"\n\t\t/>\n\t</div>\n</template>\n\n<script setup lang=\"ts\">\nimport { AsamRelativeTime } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamRelativeTimeFormatExample' });\n</script>\n"
 						}
 					]
 				},
@@ -48,7 +48,7 @@
 					"files": [
 						{
 							"name": "Demo.vue",
-							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamRelativeTime\n\t\t\t:value=\"Date.now() - 60000\"\n\t\t\t:format=\"(difference) => Math.round(Math.abs(difference) / 60000) + ' 分钟前更新'\"\n\t\t/>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamRelativeTime } from '@asam-ui/pro/components';\n</script>\n"
+							"source": "<template>\n\t<div class=\"pro-example-stack\">\n\t\t<AsamRelativeTime\n\t\t\t:value=\"Date.now() - 60000\"\n\t\t\t:format=\"(difference) => Math.round(Math.abs(difference) / 60000) + ' 分钟前更新'\"\n\t\t/>\n\t</div>\n</template>\n\n<script setup>\nimport { AsamRelativeTime } from '@asam-ui/pro/components';\ndefineOptions({ name: 'AsamRelativeTimeFormatExample' });\n</script>\n"
 						}
 					]
 				}
