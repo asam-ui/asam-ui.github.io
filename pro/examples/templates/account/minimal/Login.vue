@@ -14,7 +14,7 @@
 			<p class="login-location">{{ i18n.t('app.templates.account.entry') }}</p>
 			<h1>{{ title }}</h1>
 			<p class="login-description">{{ description }}</p>
-			<AsamBaseForm
+			<form
 				class="login-form"
 				novalidate
 				:aria-busy="pending"
@@ -100,7 +100,7 @@
 					:disabled="locked"
 					>{{ i18n.t(pending ? 'pro.form.loginPending' : 'pro.form.login') }}</AsamButton
 				>
-			</AsamBaseForm>
+			</form>
 			<div v-if="showRegistration" class="login-alternate">
 				<span>{{ i18n.t('app.templates.account.noAccount') }}</span>
 				<AsamButton
@@ -115,7 +115,6 @@
 	</main>
 </template>
 <script lang="ts">
-import { AsamBaseForm } from '@asam-ui/ui';
 import type {} from '@asam-ui/ui/i18n';
 /** Local message declarations travel with this single SFC. */
 declare module '@asam-ui/ui/i18n' {
@@ -156,7 +155,7 @@ import type { PropType } from 'vue';
 export default defineComponent({
 	name: 'MinimalAccountLogin',
 	inheritAttrs: false,
-	components: { AsamBaseForm, AsamInput, AsamPassword, AsamButton },
+	components: { AsamInput, AsamPassword, AsamButton },
 	props: {
 		authenticate: {
 			type: Function as PropType<
@@ -406,9 +405,9 @@ export default defineComponent({
 	--login-surface: var(--asam-color-surface, #fff);
 	--login-ink: var(--asam-color-text-primary, #242933);
 	--login-muted: color-mix(in srgb, var(--login-ink) 80%, var(--login-canvas));
-	--login-error: var(--asam-semantic-danger-foreground);
+	--login-error: color-mix(in srgb, var(--asam-color-danger, #a12630) 55%, var(--login-ink));
 	--login-line: var(--asam-color-border, #d5dbe2);
-	--login-accent: var(--asam-semantic-primary-foreground);
+	--login-accent: var(--asam-color-primary, #2e66ce);
 	box-sizing: border-box;
 	min-height: 100dvh;
 	padding: 40px max(32px, calc((100% - 1184px) / 2));
@@ -485,7 +484,7 @@ p {
 	font-size: 14px;
 	line-height: 1.5;
 }
-.login-field :deep(.el-input) {
+.login-field :deep(.asam-input) {
 	width: 100%;
 }
 .login-submit {
@@ -512,7 +511,7 @@ p {
 	font-size: 14px;
 	color: var(--login-muted);
 }
-.login-alternate :deep(.el-button) {
+.login-alternate :deep(.asam-button) {
 	margin: 0;
 }
 .login-submit:focus-visible,

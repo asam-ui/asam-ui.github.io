@@ -33,6 +33,7 @@ onScopeDispose(independent.dispose);
 	margin: auto;
 	padding: 24px;
 }
+
 output {
 	margin-inline-start: 12px;
 }

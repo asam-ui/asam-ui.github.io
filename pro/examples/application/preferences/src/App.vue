@@ -337,6 +337,7 @@ defineExpose({ preferences, cache, controller, i18nScope });
 	background: var(--asam-color-surface);
 	color: var(--asam-color-text-primary);
 }
+
 .preferences-app header,
 .cache-panel,
 .tabs {
@@ -346,26 +347,32 @@ defineExpose({ preferences, cache, controller, i18nScope });
 	padding: var(--asam-space-4, 16px);
 	align-items: center;
 }
+
 .preferences-app h1 {
 	flex-basis: 100%;
 	font-size: var(--asam-font-size-xl, 24px);
 }
+
 .preferences-app .asam-select {
 	min-width: 140px;
 	max-width: 100%;
 }
+
 .preferences-app [aria-selected='true'] {
 	border-color: var(--asam-color-primary);
 }
+
 .preferences-app section,
 .preferences-app aside {
 	padding: var(--asam-space-4, 16px);
 	min-width: 0;
 }
+
 .preferences-app [data-cache] {
 	overflow-wrap: anywhere;
 }
-@media (max-width: 500px) {
+
+@media (width <= 500px) {
 	.preferences-app header [data-asam-field-caption] {
 		width: 100%;
 	}

@@ -86,10 +86,12 @@ main {
 	margin: auto;
 	font-family: sans-serif;
 }
+
 .asam-button,
 .asam-select {
 	margin: 8px;
 }
+
 section {
 	padding: 16px;
 	border: 1px solid var(--asam-semantic-danger-outline);

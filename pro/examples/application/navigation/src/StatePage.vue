@@ -35,6 +35,6 @@ onUnmounted(() => emit('lifecycle', 'unmounted'));
 .state-scroll {
 	height: 160px;
 	overflow: auto;
-	border: 1px solid var(--el-border-color);
+	border: 1px solid var(--asam-border-color);
 }
 </style>

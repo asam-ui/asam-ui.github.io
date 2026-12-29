@@ -193,6 +193,7 @@ onBeforeUnmount(() => {
 	background: var(--asam-color-surface);
 	color: var(--asam-color-text-primary);
 }
+
 .security-application header {
 	padding: 16px;
 	display: flex;
@@ -200,25 +201,30 @@ onBeforeUnmount(() => {
 	gap: 12px;
 	align-items: center;
 }
+
 .security-application h1,
 .security-application header p {
 	flex-basis: 100%;
 	margin: 0;
 }
+
 .security-application [data-asam-field-caption] {
 	display: inline-flex;
 	flex-wrap: wrap;
 	gap: 8px;
 	align-items: center;
 }
+
 .security-application main,
 .security-application section {
 	padding: 16px;
 }
+
 .security-application .asam-select {
 	max-width: 100%;
 	min-width: 160px;
 }
+
 .security-application section [data-asam-field-caption] {
 	display: flex;
 	margin-block: 12px;
