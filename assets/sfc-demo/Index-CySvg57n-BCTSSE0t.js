@@ -1,0 +1,1 @@
+import"./vue.esm-bundler-5NdF0u5k.js";import{E as e,i as t}from"./sfc-demo.js";var n=Object.assign(t(e),{install(e){e.component(`AsamIcon`,n)}});export{n as t};

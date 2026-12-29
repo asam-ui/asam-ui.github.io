@@ -1,0 +1,1 @@
+import"./vue.esm-bundler-5NdF0u5k.js";import{t as e}from"./dynamic-size-grid-tq4SCMQU.js";import{i as t}from"./sfc-demo.js";var n=Object.assign(t(e),{install(e){e.component(`AsamDynamicSizeGrid`,n)}});export{n as t};

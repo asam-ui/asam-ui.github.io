@@ -1,0 +1,1 @@
+import{t as e}from"./AsamLoadingDirective-CeGAf9tr-D8Ds3Z3Y.js";import{t}from"./AsamLoadingService-B0rG7EtW-ChjWfVFX.js";var n={service:t,directive:e,install(n){t._context=n._context,e.install(n),n.config.globalProperties.$asamLoading=t}};export{n as t};

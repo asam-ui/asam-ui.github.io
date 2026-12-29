@@ -1,0 +1,1 @@
+import"./vue.esm-bundler-5NdF0u5k.js";import{a as e}from"./Index-Bhtd3Uxj-D4AWC4xZ.js";import{i as t}from"./sfc-demo.js";var n=Object.assign(t(e),{install(e){e.component(`AsamHeader`,n)}});export{n as t};
