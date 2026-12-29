@@ -1,0 +1,1 @@
+import{Ir as e,Jn as t,Un as n,dr as r,qn as i}from"./i18n-CJTJI6vg-Cev93UWy.js";import{i as a}from"./components-D8Fdm-wW-BZrdzDpr.js";var o={class:`pro-example-stack`},s=t({name:`AsamChoiceCardReadonlyExample`,__name:`Demo`,setup(t){return(t,s)=>(r(),n(`div`,o,[i(e(a),{"model-value":!0,label:`仅查看`,readonly:``})]))}});export{s as default};

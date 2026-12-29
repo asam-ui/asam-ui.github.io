@@ -1,1 +1,1 @@
-import './sfc-demo-B7mPY8GN.js';
+import './sfc-demo-C8czH7YI.js';

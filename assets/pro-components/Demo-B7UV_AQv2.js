@@ -1,0 +1,1 @@
+import{Ir as e,Un as t,dr as n,qn as r}from"./i18n-CJTJI6vg-Cev93UWy.js";import{_ as i}from"./components-D8Fdm-wW-BZrdzDpr.js";var a={class:`pro-example-stack`},o=Object.assign({name:`AsamWordCountLimitExample`},{__name:`Demo`,setup(o){return(o,s)=>(n(),t(`div`,a,[r(e(i),{text:`这是项目介绍`,max:20,label:`说明字数`})]))}});export{o as default};

@@ -1,0 +1,1 @@
+import{Ir as e,Un as t,dr as n,qn as r}from"./i18n-CJTJI6vg-Cev93UWy.js";import{ot as i}from"./components-D8Fdm-wW-BZrdzDpr.js";var a={class:`pro-example-stack`},o=Object.assign({name:`AsamProCalendarReadonlyExample`},{__name:`Demo`,setup(o){return(o,s)=>(n(),t(`div`,a,[r(e(i),{"model-value":new Date,label:`排期日历`,readonly:``},null,8,[`model-value`])]))}});export{o as default};
