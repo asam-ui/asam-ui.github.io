@@ -1,0 +1,1 @@
+import"./vue.esm-bundler-5NdF0u5k.js";import{t as e}from"./fixed-size-grid-BwtyxNMy.js";import{i as t}from"./sfc-demo.js";var n=Object.assign(t(e),{install(e){e.component(`AsamFixedSizeGrid`,n)}});export{n as t};

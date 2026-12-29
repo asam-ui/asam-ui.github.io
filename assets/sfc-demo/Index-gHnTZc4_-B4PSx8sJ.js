@@ -1,0 +1,1 @@
+import"./vue.esm-bundler-5NdF0u5k.js";import{t as e}from"./table-v2-D8GVFBwZ.js";import{i as t}from"./sfc-demo.js";var n=Object.assign(t(e),{install(e){e.component(`AsamAutoResizer`,n)}});export{n as t};
