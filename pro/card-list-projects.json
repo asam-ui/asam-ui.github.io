@@ -3,8 +3,8 @@
 	"projects": [
 		{
 			"language": "ts",
-			"project": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/card-list.zip",
-			"source": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/card-list-source.zip",
+			"source": "https://asam-ui.cn/downloads/releases/ae97351bae1c5e43d8182e6c391fb7f5fc54eca4dc81e8fd68491872ec7d30c9/pro/examples/templates/card-list-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/ae97351bae1c5e43d8182e6c391fb7f5fc54eca4dc81e8fd68491872ec7d30c9/pro/examples/templates/card-list.zip",
 			"files": [
 				{
 					"path": "templates/cards/GeometryControls.vue",
@@ -43,8 +43,8 @@
 				},
 				{
 					"path": "templates/search/SearchPageCore.vue",
-					"bytes": 12055,
-					"sha256": "1fa1804ffc876751d911eeacf2f914c7993afe0cbe86d6489679f5e78d19c4eb"
+					"bytes": 12168,
+					"sha256": "0c6317611ba33d23fc73ba2329e7c5ef26ea9e76c32c90996c60c2d858e5d68a"
 				},
 				{
 					"path": "templates/search/Service.ts",
@@ -118,8 +118,8 @@
 				},
 				{
 					"path": "templates/search/card-list/CardListPage.vue",
-					"bytes": 3955,
-					"sha256": "4bea7fa680c8b3e633d43c6781014cfdcef9aedea2f345faa978876f317c07d1"
+					"bytes": 4810,
+					"sha256": "5d979095bf792532bd30318c1e33b99778fc24470e80ba44d562334d2c7a7655"
 				},
 				{
 					"path": "templates/search/card-list/Fixture.ts",
@@ -128,8 +128,8 @@
 				},
 				{
 					"path": "templates/search/card-list/I18n.ts",
-					"bytes": 1654,
-					"sha256": "9f4b043595da0f4877ebf7f6324d501eb294e48589a5e9ba270cbce43708fbde"
+					"bytes": 1915,
+					"sha256": "0c290cc9dae1b1ef57e7eeae662d1e4c0260662c2b069f0c47a2b0277b3abbed"
 				},
 				{
 					"path": "templates/search/card-list/mount.ts",
@@ -330,8 +330,8 @@
 		},
 		{
 			"language": "js",
-			"project": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/card-list-js.zip",
-			"source": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/card-list-js-source.zip",
+			"source": "https://asam-ui.cn/downloads/releases/ae97351bae1c5e43d8182e6c391fb7f5fc54eca4dc81e8fd68491872ec7d30c9/pro/examples/templates/card-list-js-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/ae97351bae1c5e43d8182e6c391fb7f5fc54eca4dc81e8fd68491872ec7d30c9/pro/examples/templates/card-list-js.zip",
 			"files": [
 				{
 					"path": "templates/cards/GeometryControls.vue",
@@ -370,8 +370,8 @@
 				},
 				{
 					"path": "templates/search/SearchPageCore.vue",
-					"bytes": 11872,
-					"sha256": "9f31636c7a02395dc6a08e085193ed413b7d39d1895114b94234cfe7c79bc936"
+					"bytes": 11985,
+					"sha256": "47119649a4d8b29ae5a89fad2fa96365170244711dd6e6df3eb8073868acad26"
 				},
 				{
 					"path": "templates/search/Service.js",
@@ -445,8 +445,8 @@
 				},
 				{
 					"path": "templates/search/card-list/CardListPage.vue",
-					"bytes": 3709,
-					"sha256": "636b2cd51f1d4a69bb341c5ebc329ca9011cb8c51b421a7c86bfe78d83bb07ec"
+					"bytes": 4564,
+					"sha256": "46b8a620f9972bcad28dd39e68333a46ff914470e1a0735b2af406c46d21f0b3"
 				},
 				{
 					"path": "templates/search/card-list/Fixture.js",
@@ -455,8 +455,8 @@
 				},
 				{
 					"path": "templates/search/card-list/I18n.js",
-					"bytes": 1342,
-					"sha256": "e27700d3fe16e808f1cee8223f058ec77658131b0953c4cfffcb19f14327973a"
+					"bytes": 1603,
+					"sha256": "fd4110a462b0f854f50130b61cac69849dacd879647f58371c3de6d06d9c9e3b"
 				},
 				{
 					"path": "templates/search/card-list/mount.js",

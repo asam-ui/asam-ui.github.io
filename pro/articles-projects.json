@@ -3,8 +3,8 @@
 	"projects": [
 		{
 			"language": "ts",
-			"project": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/articles.zip",
-			"source": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/articles-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/ae97351bae1c5e43d8182e6c391fb7f5fc54eca4dc81e8fd68491872ec7d30c9/pro/examples/templates/articles.zip",
+			"source": "https://asam-ui.cn/downloads/releases/ae97351bae1c5e43d8182e6c391fb7f5fc54eca4dc81e8fd68491872ec7d30c9/pro/examples/templates/articles-source.zip",
 			"files": [
 				{
 					"path": "templates/search/Content.ts",
@@ -190,8 +190,8 @@
 		},
 		{
 			"language": "js",
-			"project": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/articles-js.zip",
-			"source": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/articles-js-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/ae97351bae1c5e43d8182e6c391fb7f5fc54eca4dc81e8fd68491872ec7d30c9/pro/examples/templates/articles-js.zip",
+			"source": "https://asam-ui.cn/downloads/releases/ae97351bae1c5e43d8182e6c391fb7f5fc54eca4dc81e8fd68491872ec7d30c9/pro/examples/templates/articles-js-source.zip",
 			"files": [
 				{
 					"path": "templates/search/Content.js",

@@ -3,8 +3,8 @@
 	"projects": [
 		{
 			"language": "ts",
-			"project": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/search.zip",
-			"source": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/search-source.zip",
+			"source": "https://asam-ui.cn/downloads/releases/ae97351bae1c5e43d8182e6c391fb7f5fc54eca4dc81e8fd68491872ec7d30c9/pro/examples/templates/search-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/ae97351bae1c5e43d8182e6c391fb7f5fc54eca4dc81e8fd68491872ec7d30c9/pro/examples/templates/search.zip",
 			"files": [
 				{
 					"path": "templates/cards/GeometryControls.vue",
@@ -58,8 +58,8 @@
 				},
 				{
 					"path": "templates/search/SearchPageCore.vue",
-					"bytes": 12055,
-					"sha256": "1fa1804ffc876751d911eeacf2f914c7993afe0cbe86d6489679f5e78d19c4eb"
+					"bytes": 12168,
+					"sha256": "0c6317611ba33d23fc73ba2329e7c5ef26ea9e76c32c90996c60c2d858e5d68a"
 				},
 				{
 					"path": "templates/search/SearchPreview.vue",
@@ -315,8 +315,8 @@
 				},
 				{
 					"path": "templates/search/SearchPageCore.vue",
-					"bytes": 12055,
-					"sha256": "1fa1804ffc876751d911eeacf2f914c7993afe0cbe86d6489679f5e78d19c4eb"
+					"bytes": 12168,
+					"sha256": "0c6317611ba33d23fc73ba2329e7c5ef26ea9e76c32c90996c60c2d858e5d68a"
 				},
 				{
 					"path": "templates/search/SearchPreview.vue",
@@ -442,8 +442,8 @@
 		},
 		{
 			"language": "js",
-			"project": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/search-js.zip",
-			"source": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/search-js-source.zip",
+			"source": "https://asam-ui.cn/downloads/releases/ae97351bae1c5e43d8182e6c391fb7f5fc54eca4dc81e8fd68491872ec7d30c9/pro/examples/templates/search-js-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/ae97351bae1c5e43d8182e6c391fb7f5fc54eca4dc81e8fd68491872ec7d30c9/pro/examples/templates/search-js.zip",
 			"files": [
 				{
 					"path": "templates/cards/GeometryControls.vue",
@@ -497,8 +497,8 @@
 				},
 				{
 					"path": "templates/search/SearchPageCore.vue",
-					"bytes": 11872,
-					"sha256": "9f31636c7a02395dc6a08e085193ed413b7d39d1895114b94234cfe7c79bc936"
+					"bytes": 11985,
+					"sha256": "47119649a4d8b29ae5a89fad2fa96365170244711dd6e6df3eb8073868acad26"
 				},
 				{
 					"path": "templates/search/SearchPreview.vue",
@@ -754,8 +754,8 @@
 				},
 				{
 					"path": "templates/search/SearchPageCore.vue",
-					"bytes": 11872,
-					"sha256": "9f31636c7a02395dc6a08e085193ed413b7d39d1895114b94234cfe7c79bc936"
+					"bytes": 11985,
+					"sha256": "47119649a4d8b29ae5a89fad2fa96365170244711dd6e6df3eb8073868acad26"
 				},
 				{
 					"path": "templates/search/SearchPreview.vue",
