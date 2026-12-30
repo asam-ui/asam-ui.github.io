@@ -3,8 +3,8 @@
 	"projects": [
 		{
 			"language": "ts",
-			"project": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/projects.zip",
-			"source": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/projects-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/projects.zip",
+			"source": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/projects-source.zip",
 			"files": [
 				{
 					"path": "templates/cards/GeometryControls.vue",
@@ -88,8 +88,8 @@
 				},
 				{
 					"path": "templates/search/projects/ProjectPage.vue",
-					"bytes": 11007,
-					"sha256": "6807ff97adfb02832b5829cdc3ea42962af16f04916045fe44da8332cd7ed6d4"
+					"bytes": 11683,
+					"sha256": "410b89b27912f651d435bdcd12e3bb5db83ce9a6dc70abb8a416762cb09433e9"
 				},
 				{
 					"path": "templates/search/projects/Types.ts",
@@ -118,8 +118,8 @@
 				},
 				{
 					"path": "templates/shared/ListSurfaces.css",
-					"bytes": 422,
-					"sha256": "9093bdee0e0585c455d01eb376c4d822ee306d10b913e04acf5adcce28ef5ffa"
+					"bytes": 953,
+					"sha256": "b4bc5cf5871bdd883698517f353465f635d678041fcd945af9ac5639db6ecb4f"
 				},
 				{
 					"path": "templates/shared/ListToolbar.vue",
@@ -225,8 +225,8 @@
 		},
 		{
 			"language": "js",
-			"project": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/projects-js.zip",
-			"source": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/projects-js-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/projects-js.zip",
+			"source": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/projects-js-source.zip",
 			"files": [
 				{
 					"path": "templates/cards/GeometryControls.vue",
@@ -310,8 +310,8 @@
 				},
 				{
 					"path": "templates/search/projects/ProjectPage.vue",
-					"bytes": 10364,
-					"sha256": "4c2f3c6526c11540edb66b8aab4f6c8b66314d925122aecd056c828fef3ae449"
+					"bytes": 11040,
+					"sha256": "9461a2d8ebe62d7e20796dbcedf10d0f4ceee101e9e77248f0d4b9f5fe06f024"
 				},
 				{
 					"path": "templates/search/projects/Types.js",
@@ -340,8 +340,8 @@
 				},
 				{
 					"path": "templates/shared/ListSurfaces.css",
-					"bytes": 422,
-					"sha256": "9093bdee0e0585c455d01eb376c4d822ee306d10b913e04acf5adcce28ef5ffa"
+					"bytes": 953,
+					"sha256": "b4bc5cf5871bdd883698517f353465f635d678041fcd945af9ac5639db6ecb4f"
 				},
 				{
 					"path": "templates/shared/ListToolbar.vue",

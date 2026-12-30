@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "status": "ACCEPTED_MAINTENANCE_WEBSITE_COMPOSITE",
-  "source": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
+  "source": "6b02b750f96f47e053b39a5386586f76eddcf4d2",
   "website": "https://asam-ui.github.io/",
   "publicRepository": "asam-ui/asam-ui.github.io",
-  "expectedPublicBaseRef": "90898591f8d7877bd83247b40540d2b03f44cc14",
-  "websiteArtifactSource": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
+  "expectedPublicBaseRef": "261f7b9056e17a6311e2743c395a2c17901d0579",
+  "websiteArtifactSource": "6b02b750f96f47e053b39a5386586f76eddcf4d2",
   "currentPublicApiSfcSource": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-  "rootIntegratedSourceMain": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
+  "rootIntegratedSourceMain": "6b02b750f96f47e053b39a5386586f76eddcf4d2",
   "componentVersion": "3.0.0",
   "componentContractSource": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
   "skillSource": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
@@ -19,24 +19,24 @@
   "files": [
     {
       "path": "ai/index.html",
-      "bytes": 39839,
-      "sha256": "af198ea061b285fe5584bfc25f5ff579fc996ceffbd886b983f49272d6521c18",
-      "origin": "ci-public-74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "source": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9"
+      "bytes": 40241,
+      "sha256": "67f7ad7e9051dd81c0ce37f278fa7a437a65b72ab05cd5b7d82152b804aadb07",
+      "origin": "website-main-6b02b750f96f47e053b39a5386586f76eddcf4d2",
+      "source": "6b02b750f96f47e053b39a5386586f76eddcf4d2"
     },
     {
       "path": "ai/skill.html",
-      "bytes": 44168,
-      "sha256": "8d18b9096097c528bcd1b3f598ff99921d76e9edb8062f20bf7d733cf694778c",
-      "origin": "ci-public-74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "source": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9"
+      "bytes": 44570,
+      "sha256": "d6d770399f6b5a2fed9e1b5ef7d0024ab0f6da2c50de7ccbfb0693863934d7f0",
+      "origin": "website-main-6b02b750f96f47e053b39a5386586f76eddcf4d2",
+      "source": "6b02b750f96f47e053b39a5386586f76eddcf4d2"
     },
     {
       "path": "ai/mcp.html",
-      "bytes": 51733,
-      "sha256": "cca4b4a6b7e610120c448602e0df93d5ba4ee7a091cc73d2eb8ca9c3295ca7d9",
-      "origin": "ci-public-74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "source": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9"
+      "bytes": 52135,
+      "sha256": "9bbf66f949548740fcd8c82b442859304505e2c44305bf51485bed60c4c64287",
+      "origin": "website-main-6b02b750f96f47e053b39a5386586f76eddcf4d2",
+      "source": "6b02b750f96f47e053b39a5386586f76eddcf4d2"
     },
     {
       "path": "skills/asam-ui-usage/SKILL.md",

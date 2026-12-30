@@ -791,3 +791,12 @@ body[data-preview-example^='collaboration-portal-'] [data-preview-surface]:has(>
 body[data-embedded-portal][data-preview-ready] > .preview-feedback {
 	display: none;
 }
+
+/* 独立预览不加载 pro-docs.css，沿用官网对 Pro 3.0.0 的快捷项间距修正。 */
+body[data-direct-template]
+	.asam-pro-date-range-panel
+	.asam-pro-date-range-shortcuts
+	> .asam-button
+	+ .asam-button {
+	margin-left: 0;
+}

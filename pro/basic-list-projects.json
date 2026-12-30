@@ -3,8 +3,8 @@
 	"projects": [
 		{
 			"language": "ts",
-			"project": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/basic-list.zip",
-			"source": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/basic-list-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/basic-list.zip",
+			"source": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/basic-list-source.zip",
 			"files": [
 				{
 					"path": "templates/search/Content.ts",
@@ -168,8 +168,8 @@
 				},
 				{
 					"path": "templates/shared/ListSurfaces.css",
-					"bytes": 422,
-					"sha256": "9093bdee0e0585c455d01eb376c4d822ee306d10b913e04acf5adcce28ef5ffa"
+					"bytes": 953,
+					"sha256": "b4bc5cf5871bdd883698517f353465f635d678041fcd945af9ac5639db6ecb4f"
 				},
 				{
 					"path": "templates/shared/ListToolbar.vue",
@@ -275,8 +275,8 @@
 		},
 		{
 			"language": "js",
-			"project": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/basic-list-js.zip",
-			"source": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/basic-list-js-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/basic-list-js.zip",
+			"source": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/basic-list-js-source.zip",
 			"files": [
 				{
 					"path": "templates/search/Content.js",
@@ -440,8 +440,8 @@
 				},
 				{
 					"path": "templates/shared/ListSurfaces.css",
-					"bytes": 422,
-					"sha256": "9093bdee0e0585c455d01eb376c4d822ee306d10b913e04acf5adcce28ef5ffa"
+					"bytes": 953,
+					"sha256": "b4bc5cf5871bdd883698517f353465f635d678041fcd945af9ac5639db6ecb4f"
 				},
 				{
 					"path": "templates/shared/ListToolbar.vue",

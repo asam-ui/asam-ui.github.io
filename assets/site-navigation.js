@@ -25,7 +25,49 @@
 	const position = () => ({ x: scrollX, y: scrollY });
 	const state = () => ({ ...(history.state || {}), asamPosition: position() });
 	const initialPosition = history.state?.asamPosition;
-	const navigationType = performance.getEntriesByType('navigation')[0]?.type;
+	const entry = performance.getEntriesByType('navigation')[0];
+	const navigationType = entry?.type;
+	// 缓存恢复时保留阅读位置和未提交的输入。只有用户选择更新才重载。
+	let checkingBuild = false;
+	async function checkBuild() {
+		if (checkingBuild || !build) return;
+		checkingBuild = true;
+		try {
+			const response = await fetch('/site-build.json', {
+				mode: 'same-origin',
+				cache: 'no-cache'
+			});
+			if (!response.ok) return;
+			const latest = (await response.json()).build;
+			if (typeof latest !== 'string' || !/^[a-f0-9]{64}$/.test(latest)) return;
+			const notice = document.querySelector('.site-update-link');
+			if (latest === build) {
+				notice?.remove();
+				return;
+			}
+			if (notice) return;
+			const link = document.createElement('a');
+			link.className = 'site-update-link';
+			link.href = location.href;
+			link.setAttribute('data-native-navigation', '');
+			link.textContent =
+				document.documentElement.lang === 'en'
+					? 'Site updated · Reload'
+					: '网站版本已变化，点击更新';
+			link.addEventListener('click', (event) => {
+				event.preventDefault();
+				location.reload();
+			});
+			document.querySelector('#site-view').before(link);
+		} catch {
+			// 离线、旧站无标识或发布切换中，继续使用当前页。
+		} finally {
+			checkingBuild = false;
+		}
+	}
+	document.addEventListener('visibilitychange', () => {
+		if (document.visibilityState === 'visible') void checkBuild();
+	});
 	let restoring = Boolean(initialPosition && ['reload', 'back_forward'].includes(navigationType));
 	let restoration;
 	// A new Document can belong to an existing history entry. Keep its saved reading
@@ -87,6 +129,8 @@
 	});
 	addEventListener('hashchange', cancelRestoration);
 	addEventListener('pageshow', async (event) => {
+		if (event.persisted || navigationType === 'back_forward' || entry?.transferSize === 0)
+			void checkBuild();
 		if (!restoring && !event.persisted) return;
 		const saved = history.state?.asamPosition;
 		if (!saved) return;
@@ -320,7 +364,11 @@
 		}, 30000);
 		pending = true;
 		try {
-			const response = await fetch(url.href, { signal, headers: { Accept: 'text/html' } });
+			const response = await fetch(url.href, {
+				signal,
+				cache: 'no-cache',
+				headers: { Accept: 'text/html' }
+			});
 			if (!response.ok || new URL(response.url).origin !== location.origin)
 				throw new Error('页面请求失败');
 			const next = new DOMParser().parseFromString(await response.text(), 'text/html');

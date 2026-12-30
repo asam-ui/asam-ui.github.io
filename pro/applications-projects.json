@@ -3,8 +3,8 @@
 	"projects": [
 		{
 			"language": "ts",
-			"project": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/applications.zip",
-			"source": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/applications-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/applications.zip",
+			"source": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/applications-source.zip",
 			"files": [
 				{
 					"path": "templates/cards/GeometryControls.vue",
@@ -53,8 +53,8 @@
 				},
 				{
 					"path": "templates/search/applications/ApplicationPage.vue",
-					"bytes": 11827,
-					"sha256": "6286600f2600b4ed23b959ba4ae3dd0bfe693e96ebcee2f2acd53b94eaed1226"
+					"bytes": 11835,
+					"sha256": "7a9c1c05deb7800d104cf331fc7e6ab8baec046444d5eb5a9630eac622c682a6"
 				},
 				{
 					"path": "templates/search/applications/Fixture.ts",
@@ -123,8 +123,8 @@
 				},
 				{
 					"path": "templates/shared/ListSurfaces.css",
-					"bytes": 422,
-					"sha256": "9093bdee0e0585c455d01eb376c4d822ee306d10b913e04acf5adcce28ef5ffa"
+					"bytes": 953,
+					"sha256": "b4bc5cf5871bdd883698517f353465f635d678041fcd945af9ac5639db6ecb4f"
 				},
 				{
 					"path": "templates/shared/ListToolbar.vue",
@@ -230,8 +230,8 @@
 		},
 		{
 			"language": "js",
-			"project": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/applications-js.zip",
-			"source": "https://asam-ui.cn/downloads/releases/9e8c1a8937ff3d750a6bc3c84e7d0b10e45d2b7b52b9eb065b2207f99c0037d3/pro/examples/templates/applications-js-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/applications-js.zip",
+			"source": "https://asam-ui.cn/downloads/releases/3cef298420b6c153ff1f3c5c242cb018e34596975b1c819a812413276411407c/pro/examples/templates/applications-js-source.zip",
 			"files": [
 				{
 					"path": "templates/cards/GeometryControls.vue",
@@ -280,8 +280,8 @@
 				},
 				{
 					"path": "templates/search/applications/ApplicationPage.vue",
-					"bytes": 11248,
-					"sha256": "03ca07cf7304e5e92282d410abbc8169d29b2ca461c63a8e0d3dc8023dfff26f"
+					"bytes": 11256,
+					"sha256": "97ab9d8f681673642091f120a259b041840ce243f2c9363e3d84fcb51aa1aa5e"
 				},
 				{
 					"path": "templates/search/applications/Fixture.js",
@@ -350,8 +350,8 @@
 				},
 				{
 					"path": "templates/shared/ListSurfaces.css",
-					"bytes": 422,
-					"sha256": "9093bdee0e0585c455d01eb376c4d822ee306d10b913e04acf5adcce28ef5ffa"
+					"bytes": 953,
+					"sha256": "b4bc5cf5871bdd883698517f353465f635d678041fcd945af9ac5639db6ecb4f"
 				},
 				{
 					"path": "templates/shared/ListToolbar.vue",

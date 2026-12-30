@@ -2,6 +2,7 @@
 	"schemaVersion": 1,
 	"entry": "templates/social/examples/App.vue",
 	"bootstrap": "website-hosts/social.ts",
+	"language": "ts",
 	"files": [
 		{
 			"path": "templates/shared/Id.ts",
@@ -9,7 +10,7 @@
 		},
 		{
 			"path": "templates/shared/ListSurfaces.css",
-			"source": ".template-list-wide {\n\t--template-list-max-width: none;\n}\n\n.template-list-feed {\n\tmax-width: var(--template-list-max-width, 720px);\n\tmargin-inline: auto;\n}\n\n.template-list-results {\n\tbackground: var(--asam-color-surface-muted);\n}\n\n.template-list-results .asam-list-items {\n\tpadding: var(--asam-space-md, 12px);\n\tbox-sizing: border-box;\n}\n\n.template-list-results .asam-list-item {\n\tbackground: var(--asam-color-surface);\n}\n"
+			"source": ".template-list-wide {\n\t--template-list-max-width: none;\n}\n\n.template-list-feed {\n\tmax-width: var(--template-list-max-width, 720px);\n\tmargin-inline: auto;\n}\n\n.template-list-results {\n\tbackground: var(--asam-color-surface-muted);\n}\n\n.template-list-results .asam-list-items {\n\tpadding: var(--asam-space-md, 12px);\n\tbox-sizing: border-box;\n}\n\n.template-list-results .asam-list-item {\n\tbackground: var(--asam-color-surface);\n}\n\n.template-search-results .asam-list-heading {\n\tflex-wrap: nowrap;\n\talign-items: center;\n}\n\n.template-search-results .asam-display-content {\n\tgrid-template-columns: minmax(0, 1fr);\n\tgrid-template-rows: 1fr auto;\n}\n\n.template-search-results .asam-display-content > p {\n\tmargin: 0;\n}\n\n.template-search-results .asam-list-meta:empty {\n\tdisplay: none;\n}\n\n.template-search-results .asam-list-actions {\n\tjustify-content: flex-end;\n}\n\n.template-search-results .asam-list-actions > .asam-button + .asam-button {\n\tmargin-inline-start: 0;\n}\n"
 		},
 		{
 			"path": "templates/shared/ListToolbar.vue",

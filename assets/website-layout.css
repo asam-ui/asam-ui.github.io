@@ -42,6 +42,20 @@
 	font-weight: 600;
 }
 
+.site-update-link {
+	display: block;
+	width: fit-content;
+	max-width: calc(100vw - 32px);
+	margin-inline: auto;
+	padding: 3px 12px;
+	scroll-margin-top: 90px;
+	color: var(--accent-text);
+	font-size: 14px;
+	line-height: 20px;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
 .site-version-disclosure {
 	position: relative;
 	flex: none;
@@ -1011,6 +1025,11 @@ html[data-wide='false'] #main.pro-home .ph-section-shell {
 
 	.site-doc-layout > .cd-main {
 		padding: 26px 0 50px;
+	}
+
+	/* 更新链接占用模板页已有的 26px 顶部留白，恢复时首卡不下移。 */
+	.site-update-link + #site-view .site-doc-layout > .cd-main:has(> .pro-template-gallery) {
+		padding-top: 0;
 	}
 
 	.mobile-nav .mobile-sidebar-content a {

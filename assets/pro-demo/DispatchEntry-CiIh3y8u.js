@@ -1,0 +1,1 @@
+import{Jn as e,Vn as t,dr as n}from"./Index-BBF6ARg2.js";import{t as r}from"./Portal-DKWmdoxC.js";var i=e({__name:`DispatchEntry`,setup(e){return(e,i)=>(n(),t(r,{"initial-direction":`dispatch`}))}});export{i as default};

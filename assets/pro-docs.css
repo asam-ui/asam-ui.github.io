@@ -2,6 +2,15 @@
 	min-width: 0;
 }
 
+/* 官网仍使用 Pro 3.0.0，日期范围弹层的快捷项已由容器 gap 分隔。 */
+.asam-pro-date-range-panel
+	.asam-pro-date-range-body.has-shortcuts
+	> .asam-pro-date-range-shortcuts
+	> .asam-button
+	+ .asam-button {
+	margin-left: 0;
+}
+
 .pro-component-catalog {
 	width: 100%;
 	max-width: none;
@@ -272,12 +281,22 @@
 	:focus-visible:not(
 		[class^='el-'],
 		[class*=' el-'],
+		:where(.cd-catalog-search, .pro-filter-field)
+			:is([class~='asam-input__inner'], [class~='asam-select__input']),
 		.cd-demo-preview *,
 		:is(.el-overlay, .asam-overlay) *,
 		:is(.el-popper, .asam-popper) *
 	) {
 	outline: 2px solid var(--asam-color-primary, #315eec);
 	outline-offset: 3px;
+}
+
+/* 让目录的键盘焦点与输入框边界重合，避免出现第二圈描边。 */
+.pro-docs.cd-main
+	.cd-catalog-search
+	.asam-input
+	[class~='asam-input__wrapper']:has(input:focus-visible) {
+	outline-offset: -2px;
 }
 
 [data-theme='dark'] .pro-docs .shiki,
@@ -355,6 +374,10 @@
 	flex: 1 1 240px;
 	max-width: 280px;
 	min-width: min(160px, 100%);
+}
+
+.pro-filter-field > :is(.asam-input, .asam-select) {
+	--asam-layout-control-width: 100%;
 }
 
 .pro-filter-row [role='status'] {
