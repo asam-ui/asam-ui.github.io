@@ -1,0 +1,1 @@
+import{Un as e,pr as t}from"./Index-BbBzjM5d.js";import{t as n}from"./Portal-jbrxnkN5.js";var r={__name:`BriefEntry`,setup(r){return(r,i)=>(t(),e(n,{"initial-direction":`brief`}))}};export{r as default};

@@ -1,1 +1,0 @@
-import{Vn as e,dr as t}from"./Index-BBF6ARg2.js";import{t as n}from"./Portal-C-UJ1nq9.js";var r={__name:`ReferenceEntry`,setup(r){return(r,i)=>(t(),e(n,{"initial-direction":`reference`}))}};export{r as default};

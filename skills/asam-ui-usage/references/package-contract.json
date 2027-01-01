@@ -1,8 +1,8 @@
 {
-  "sourceCommit": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
+  "sourceCommit": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
   "schemaVersion": 1,
   "name": "@asam-ui/ui",
-  "version": "3.0.0",
+  "version": "3.1.1",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -610,7 +610,7 @@
     "unplugin-vue-components": ">=32.1.0 <33",
     "vue": ">=3.5.34 <3.6.0"
   },
-  "packageJsonSha256": "bc307d941ec5910e94460c6808deab47899c3107e7c1adc2d8b6b185169eb38a",
+  "packageJsonSha256": "43bfc6056108b31dd2fe92060b6648742a350817e48c42604284f50773220366",
   "files": [
     {
       "path": "dist/_upstream/element-plus/es/components/affix/index.d.ts",
@@ -4258,7 +4258,7 @@
     },
     {
       "path": "dist/components/AsamAutocomplete/Index.js",
-      "sha256": "8c29cf48fba21b54a04ac3b1e8c67ccde3621e17e4ee67b055ddd34bd3e957e1"
+      "sha256": "cd8c68063755b21d246b9bc30d578f6072cefe8107a15c433532ef8a45135964"
     },
     {
       "path": "dist/components/AsamAutocomplete/Types.d.ts",
@@ -4798,11 +4798,15 @@
     },
     {
       "path": "dist/components/AsamConfigProvider/Index.js",
-      "sha256": "28398a28405eaa03211725cb6591367125574ebfcd638957a1dbd33f571e451b"
+      "sha256": "d46d9e7eac990033f39e2701beef5e1ca1505ce387a9a9d633aae634349b0693"
+    },
+    {
+      "path": "dist/components/AsamConfigProvider/Theme.d.ts",
+      "sha256": "c11a7b4e1a2db288d41b74925589217a6189fe61bf309c078f162d03133de533"
     },
     {
       "path": "dist/components/AsamConfigProvider/Types.d.ts",
-      "sha256": "86b613b918ff93cb0dcf31a7513b2c8cf1ac014a93529361818a0044b2cf8864"
+      "sha256": "824b7a125a07a39987b0d6f7e6e0205686d1ca551599048eb22f33d957e21466"
     },
     {
       "path": "dist/components/AsamContainer/AsamContainer.d.ts",
@@ -4870,7 +4874,7 @@
     },
     {
       "path": "dist/components/AsamDatePicker/Index.js",
-      "sha256": "5aab7009b8c2c436e3f63a094bc2a0095b6ff7f36479e267c239ca6ebf9ff87c"
+      "sha256": "c23f7483bcd5ea98b38c703c91193e77a4bd94f904aa629a1c85adf42fa2ee8c"
     },
     {
       "path": "dist/components/AsamDatePicker/NativeBindings.d.ts",
@@ -4906,7 +4910,7 @@
     },
     {
       "path": "dist/components/AsamDateTimePicker/Index.js",
-      "sha256": "48f098d1d71ea75daf6eacd8b839c2aeb622a38af43f7136045b435ce7af6061"
+      "sha256": "93ca50f5940ebcec8b9e8a851e8aa77fc1cefb75d70cacf756b6a3ccfe2c0a26"
     },
     {
       "path": "dist/components/AsamDateTimePicker/Types.d.ts",
@@ -4922,7 +4926,7 @@
     },
     {
       "path": "dist/components/AsamDateTimeRangePicker/Index.js",
-      "sha256": "025ad621ff864b4d391167469213bb7bb997415c65640f802f78a43534e76119"
+      "sha256": "99cfadb0507a023d9bb88ac2000f1e2d8aa82725a5133e42f884bf2541490eab"
     },
     {
       "path": "dist/components/AsamDateTimeRangePicker/RangeEmptyValues.d.ts",
@@ -5198,7 +5202,7 @@
     },
     {
       "path": "dist/components/AsamForm/Index.js",
-      "sha256": "198860909dcdc959e3062e5f12fd253066afa2ce00e6d5aeaab18d7915bf986e"
+      "sha256": "d9ff8265a6d44160afc49c2a7f19a04f44f330887daa64f1eeb4c616c98d5d10"
     },
     {
       "path": "dist/components/AsamForm/Registry.d.ts",
@@ -5338,7 +5342,7 @@
     },
     {
       "path": "dist/components/AsamHierarchy/Index.js",
-      "sha256": "0365050b2fb16fc0591274fb337dc48f4f1d24672bce033348a4abfbdd0abe50"
+      "sha256": "9ee87beef0fa594702e48ab95f3fffc010c0f6dc5db427dd9486a7298516be7c"
     },
     {
       "path": "dist/components/AsamHierarchy/NativeProps.d.ts",
@@ -5830,7 +5834,7 @@
     },
     {
       "path": "dist/components/AsamPopover/Index.js",
-      "sha256": "9a111845559da9f7f20b3d3e99c155b5ac1faa237dd94edb2b54ad5026c10ef4"
+      "sha256": "3a0e309ac7e6f17c8ad3463abbdbade1fb9a95d18aa7a120feafdfacbc81eaa8"
     },
     {
       "path": "dist/components/AsamPopover/Types.d.ts",
@@ -6090,7 +6094,7 @@
     },
     {
       "path": "dist/components/AsamSelect/Index.js",
-      "sha256": "35dc4dfde318859ef5dcd33304efd4eb59fa78902c28c14829285d2a22ef52f7"
+      "sha256": "ad70eba04abdcae33c6f760cdcb1e36d0890f853973a80c859cbd3895a62f447"
     },
     {
       "path": "dist/components/AsamSelect/NativeBindings.d.ts",
@@ -6138,7 +6142,7 @@
     },
     {
       "path": "dist/components/AsamSelectV2/Index.js",
-      "sha256": "c62fe27ab7713848ef418dff8b5a63c9d7905ff0e6b5a11b1f56b9188f0c7c59"
+      "sha256": "76313329825b4abe2fc89ab7f1238b3aa4850a89e6499f36da9612a9231f0842"
     },
     {
       "path": "dist/components/AsamSelectV2/NativeProps.d.ts",
@@ -6506,7 +6510,7 @@
     },
     {
       "path": "dist/components/AsamTimePicker/Index.js",
-      "sha256": "61f6bb9840a5bdb017dda2ef7bf8d3b59f97c72b06eb3b02a5545829b1181783"
+      "sha256": "6b6f1a98cd1b9d820d59343a744d4ed6264ccfcfbabb4fa739c87d214521298b"
     },
     {
       "path": "dist/components/AsamTimePicker/Types.d.ts",
@@ -6802,7 +6806,7 @@
     },
     {
       "path": "dist/full/index.js",
-      "sha256": "7372b58c80e637160395db57b246e6aabc73427acdaa12f1457fa867f6281bbe"
+      "sha256": "38eda7167f2b74564ff3524842abb364cedf7ed440720695170ddfe5609d5743"
     },
     {
       "path": "dist/global.d.ts",
@@ -6862,7 +6866,7 @@
     },
     {
       "path": "dist/index.js",
-      "sha256": "38c8901315c807b156676ededc8b765280760f4473abd3d3c0e7ae326f3d11ad"
+      "sha256": "8937837f76f57e3e9890a8666ba23390702ff8af2be70728f1836fd03979e15a"
     },
     {
       "path": "dist/native-prop-value.d.ts",
@@ -6878,7 +6882,15 @@
     },
     {
       "path": "dist/style.css",
-      "sha256": "e56c3ebf9568f41fc8ec94efbd2a3df76a531768f6fe3805fda56eaa9fe0cdf3"
+      "sha256": "dc0c58f844e9e30814fa9ca22b254968b3af513e8f5cf9c101b3d2d37f2b945d"
+    },
+    {
+      "path": "dist/tokens/blue.d.ts",
+      "sha256": "37fefe18d0a9e075868c2ec2fee77762ce86f412a685316910fe8a6939abe1ef"
+    },
+    {
+      "path": "dist/tokens/classic.d.ts",
+      "sha256": "6ab2754a54ca5f65a27c1762a6e452a1bd52344e0234740dc49f0d790c2d705f"
     },
     {
       "path": "dist/tokens/control-density.d.ts",
@@ -6894,11 +6906,15 @@
     },
     {
       "path": "dist/tokens/index.d.ts",
-      "sha256": "9b04acbdf10bceab73a5f746a8f5cc5cf36a676e6d9c26a695ef7cf8f116461e"
+      "sha256": "6427b7e18fe8a8775da1ccbe7008cae7edf642af1aff606bc5a3d76226b11f3d"
     },
     {
       "path": "dist/tokens/index.js",
-      "sha256": "ed36520c6461bfd97abdda85b7771bda52671a715afd446b882908fe86eb72e8"
+      "sha256": "0bb213b1b5a136dfdee2a49bd9230f7ea669a4309780819543975d9a8a1ad9a0"
+    },
+    {
+      "path": "dist/tokens/native-aliases.d.ts",
+      "sha256": "a1454b73166008ba5bc212fc2e8873f13514913823b8e9c5996d35a9c6e80e73"
     },
     {
       "path": "dist/tokens/palette.d.ts",
@@ -6910,7 +6926,11 @@
     },
     {
       "path": "dist/tokens/theme-scope.d.ts",
-      "sha256": "1aa13dc7831b980c43210b9f4a4e6a142ed1f1b93936b9d572911cce4e532f05"
+      "sha256": "9dfeb6662a52552326787edc05affb92366483f3cf2e5c69d2df776d7592afdb"
+    },
+    {
+      "path": "dist/tokens/water.d.ts",
+      "sha256": "28d13374b1ee7e5cb188753035448e4fb788245034e544ffad48f89b5f9eebfb"
     },
     {
       "path": "dist/types.d.ts",
@@ -8174,7 +8194,7 @@
     {
       "schemaVersion": 1,
       "name": "@asam-ui/ui",
-      "version": "3.0.0",
+      "version": "3.1.1",
       "exports": {
         ".": {
           "types": "./dist/index.d.ts",
@@ -8782,7 +8802,7 @@
         "unplugin-vue-components": ">=32.1.0 <33",
         "vue": ">=3.5.34 <3.6.0"
       },
-      "packageJsonSha256": "bc307d941ec5910e94460c6808deab47899c3107e7c1adc2d8b6b185169eb38a",
+      "packageJsonSha256": "43bfc6056108b31dd2fe92060b6648742a350817e48c42604284f50773220366",
       "files": [
         {
           "path": "dist/_upstream/element-plus/es/components/affix/index.d.ts",
@@ -12430,7 +12450,7 @@
         },
         {
           "path": "dist/components/AsamAutocomplete/Index.js",
-          "sha256": "8c29cf48fba21b54a04ac3b1e8c67ccde3621e17e4ee67b055ddd34bd3e957e1"
+          "sha256": "cd8c68063755b21d246b9bc30d578f6072cefe8107a15c433532ef8a45135964"
         },
         {
           "path": "dist/components/AsamAutocomplete/Types.d.ts",
@@ -12970,11 +12990,15 @@
         },
         {
           "path": "dist/components/AsamConfigProvider/Index.js",
-          "sha256": "28398a28405eaa03211725cb6591367125574ebfcd638957a1dbd33f571e451b"
+          "sha256": "d46d9e7eac990033f39e2701beef5e1ca1505ce387a9a9d633aae634349b0693"
+        },
+        {
+          "path": "dist/components/AsamConfigProvider/Theme.d.ts",
+          "sha256": "c11a7b4e1a2db288d41b74925589217a6189fe61bf309c078f162d03133de533"
         },
         {
           "path": "dist/components/AsamConfigProvider/Types.d.ts",
-          "sha256": "86b613b918ff93cb0dcf31a7513b2c8cf1ac014a93529361818a0044b2cf8864"
+          "sha256": "824b7a125a07a39987b0d6f7e6e0205686d1ca551599048eb22f33d957e21466"
         },
         {
           "path": "dist/components/AsamContainer/AsamContainer.d.ts",
@@ -13042,7 +13066,7 @@
         },
         {
           "path": "dist/components/AsamDatePicker/Index.js",
-          "sha256": "5aab7009b8c2c436e3f63a094bc2a0095b6ff7f36479e267c239ca6ebf9ff87c"
+          "sha256": "c23f7483bcd5ea98b38c703c91193e77a4bd94f904aa629a1c85adf42fa2ee8c"
         },
         {
           "path": "dist/components/AsamDatePicker/NativeBindings.d.ts",
@@ -13078,7 +13102,7 @@
         },
         {
           "path": "dist/components/AsamDateTimePicker/Index.js",
-          "sha256": "48f098d1d71ea75daf6eacd8b839c2aeb622a38af43f7136045b435ce7af6061"
+          "sha256": "93ca50f5940ebcec8b9e8a851e8aa77fc1cefb75d70cacf756b6a3ccfe2c0a26"
         },
         {
           "path": "dist/components/AsamDateTimePicker/Types.d.ts",
@@ -13094,7 +13118,7 @@
         },
         {
           "path": "dist/components/AsamDateTimeRangePicker/Index.js",
-          "sha256": "025ad621ff864b4d391167469213bb7bb997415c65640f802f78a43534e76119"
+          "sha256": "99cfadb0507a023d9bb88ac2000f1e2d8aa82725a5133e42f884bf2541490eab"
         },
         {
           "path": "dist/components/AsamDateTimeRangePicker/RangeEmptyValues.d.ts",
@@ -13370,7 +13394,7 @@
         },
         {
           "path": "dist/components/AsamForm/Index.js",
-          "sha256": "198860909dcdc959e3062e5f12fd253066afa2ce00e6d5aeaab18d7915bf986e"
+          "sha256": "d9ff8265a6d44160afc49c2a7f19a04f44f330887daa64f1eeb4c616c98d5d10"
         },
         {
           "path": "dist/components/AsamForm/Registry.d.ts",
@@ -13510,7 +13534,7 @@
         },
         {
           "path": "dist/components/AsamHierarchy/Index.js",
-          "sha256": "0365050b2fb16fc0591274fb337dc48f4f1d24672bce033348a4abfbdd0abe50"
+          "sha256": "9ee87beef0fa594702e48ab95f3fffc010c0f6dc5db427dd9486a7298516be7c"
         },
         {
           "path": "dist/components/AsamHierarchy/NativeProps.d.ts",
@@ -14002,7 +14026,7 @@
         },
         {
           "path": "dist/components/AsamPopover/Index.js",
-          "sha256": "9a111845559da9f7f20b3d3e99c155b5ac1faa237dd94edb2b54ad5026c10ef4"
+          "sha256": "3a0e309ac7e6f17c8ad3463abbdbade1fb9a95d18aa7a120feafdfacbc81eaa8"
         },
         {
           "path": "dist/components/AsamPopover/Types.d.ts",
@@ -14262,7 +14286,7 @@
         },
         {
           "path": "dist/components/AsamSelect/Index.js",
-          "sha256": "35dc4dfde318859ef5dcd33304efd4eb59fa78902c28c14829285d2a22ef52f7"
+          "sha256": "ad70eba04abdcae33c6f760cdcb1e36d0890f853973a80c859cbd3895a62f447"
         },
         {
           "path": "dist/components/AsamSelect/NativeBindings.d.ts",
@@ -14310,7 +14334,7 @@
         },
         {
           "path": "dist/components/AsamSelectV2/Index.js",
-          "sha256": "c62fe27ab7713848ef418dff8b5a63c9d7905ff0e6b5a11b1f56b9188f0c7c59"
+          "sha256": "76313329825b4abe2fc89ab7f1238b3aa4850a89e6499f36da9612a9231f0842"
         },
         {
           "path": "dist/components/AsamSelectV2/NativeProps.d.ts",
@@ -14678,7 +14702,7 @@
         },
         {
           "path": "dist/components/AsamTimePicker/Index.js",
-          "sha256": "61f6bb9840a5bdb017dda2ef7bf8d3b59f97c72b06eb3b02a5545829b1181783"
+          "sha256": "6b6f1a98cd1b9d820d59343a744d4ed6264ccfcfbabb4fa739c87d214521298b"
         },
         {
           "path": "dist/components/AsamTimePicker/Types.d.ts",
@@ -14974,7 +14998,7 @@
         },
         {
           "path": "dist/full/index.js",
-          "sha256": "7372b58c80e637160395db57b246e6aabc73427acdaa12f1457fa867f6281bbe"
+          "sha256": "38eda7167f2b74564ff3524842abb364cedf7ed440720695170ddfe5609d5743"
         },
         {
           "path": "dist/global.d.ts",
@@ -15034,7 +15058,7 @@
         },
         {
           "path": "dist/index.js",
-          "sha256": "38c8901315c807b156676ededc8b765280760f4473abd3d3c0e7ae326f3d11ad"
+          "sha256": "8937837f76f57e3e9890a8666ba23390702ff8af2be70728f1836fd03979e15a"
         },
         {
           "path": "dist/native-prop-value.d.ts",
@@ -15050,7 +15074,15 @@
         },
         {
           "path": "dist/style.css",
-          "sha256": "e56c3ebf9568f41fc8ec94efbd2a3df76a531768f6fe3805fda56eaa9fe0cdf3"
+          "sha256": "dc0c58f844e9e30814fa9ca22b254968b3af513e8f5cf9c101b3d2d37f2b945d"
+        },
+        {
+          "path": "dist/tokens/blue.d.ts",
+          "sha256": "37fefe18d0a9e075868c2ec2fee77762ce86f412a685316910fe8a6939abe1ef"
+        },
+        {
+          "path": "dist/tokens/classic.d.ts",
+          "sha256": "6ab2754a54ca5f65a27c1762a6e452a1bd52344e0234740dc49f0d790c2d705f"
         },
         {
           "path": "dist/tokens/control-density.d.ts",
@@ -15066,11 +15098,15 @@
         },
         {
           "path": "dist/tokens/index.d.ts",
-          "sha256": "9b04acbdf10bceab73a5f746a8f5cc5cf36a676e6d9c26a695ef7cf8f116461e"
+          "sha256": "6427b7e18fe8a8775da1ccbe7008cae7edf642af1aff606bc5a3d76226b11f3d"
         },
         {
           "path": "dist/tokens/index.js",
-          "sha256": "ed36520c6461bfd97abdda85b7771bda52671a715afd446b882908fe86eb72e8"
+          "sha256": "0bb213b1b5a136dfdee2a49bd9230f7ea669a4309780819543975d9a8a1ad9a0"
+        },
+        {
+          "path": "dist/tokens/native-aliases.d.ts",
+          "sha256": "a1454b73166008ba5bc212fc2e8873f13514913823b8e9c5996d35a9c6e80e73"
         },
         {
           "path": "dist/tokens/palette.d.ts",
@@ -15082,7 +15118,11 @@
         },
         {
           "path": "dist/tokens/theme-scope.d.ts",
-          "sha256": "1aa13dc7831b980c43210b9f4a4e6a142ed1f1b93936b9d572911cce4e532f05"
+          "sha256": "9dfeb6662a52552326787edc05affb92366483f3cf2e5c69d2df776d7592afdb"
+        },
+        {
+          "path": "dist/tokens/water.d.ts",
+          "sha256": "28d13374b1ee7e5cb188753035448e4fb788245034e544ffad48f89b5f9eebfb"
         },
         {
           "path": "dist/types.d.ts",
@@ -16346,7 +16386,7 @@
     {
       "schemaVersion": 1,
       "name": "@asam-ui/pro",
-      "version": "3.0.0",
+      "version": "3.1.1",
       "exports": {
         ".": {
           "types": "./dist/index.d.ts",
@@ -16467,14 +16507,14 @@
         }
       },
       "peerDependencies": {
-        "@asam-ui/ui": "3.0.0",
+        "@asam-ui/ui": "3.1.1",
         "element-plus": "2.14.7",
         "vue": ">=3.5.34 <3.6.0",
         "vue-router": ">=4.6.3 <5",
         "unplugin-vue-components": ">=32.1.0 <33",
         "unplugin-auto-import": ">=21.1.0 <22"
       },
-      "packageJsonSha256": "89275b0d47d960009155ffd85a083ffa61d17611e71d52efefc85469cc52d011",
+      "packageJsonSha256": "f670bbe56093db14ccbd2c09eb0542a8400f186a787331751c86b7253eb4c98a",
       "files": [
         {
           "path": "dist/application/composables/environment/index.d.ts",
@@ -16802,11 +16842,11 @@
         },
         {
           "path": "dist/components/index.js",
-          "sha256": "14cc549c46fca3e8886ac9a44ad84e3664cc962cef249ba7a2ddb1d0bf17eb11"
+          "sha256": "cb0900cdca109f8a579bb8893771aec97a0b09bcaf24493922758a9f994a8b57"
         },
         {
           "path": "dist/configuration/AsamApplicationProvider.vue.d.ts",
-          "sha256": "8500c78f459acdcf6d8c7968314b0ab7bf869c9b04440aebd64283b2ab7af848"
+          "sha256": "6af716cc4ec82a07849f00af9a58bc2c3ef49594f53761a99b58b8508c1bf44c"
         },
         {
           "path": "dist/configuration/AsamPermission.vue.d.ts",
@@ -17410,11 +17450,11 @@
         },
         {
           "path": "dist/index.d.ts",
-          "sha256": "203a71519db5992f3f6a55779539e9366efc304f12c44cba1d16b2f4ff98197f"
+          "sha256": "9da6d42270347396354e9fafdd6d7ab9d842cc652320cd99e8cf379b59f6623a"
         },
         {
           "path": "dist/index.js",
-          "sha256": "8090f1221b36917553f3b2f0e7cee7441a6db4808a1b70933b3007cc9785f8f5"
+          "sha256": "dabc3235fe50c76d977822f4a945c0a6d52202695b775ff12d6ec290ab920a5a"
         },
         {
           "path": "dist/layout/AsamActionBar.vue.d.ts",
@@ -17522,7 +17562,7 @@
         },
         {
           "path": "dist/style.css",
-          "sha256": "923530885412f4dba5090734a9ba64a6f69468abe114d3314e0b79eb5a18c827"
+          "sha256": "2fd20e048358129eb442f8dd5218c8a62964429a8df7cf8d3012c6d04eff659a"
         },
         {
           "path": "dist/table/ActionIcon.d.ts",
@@ -17851,6 +17891,10 @@
         {
           "path": "dist/types/templates.d.ts",
           "sha256": "85de210e1af2dcc34cb84afcf370fde79afd80cf58c0a9d7ac2a29e65fe6234b"
+        },
+        {
+          "path": "dist/version.d.ts",
+          "sha256": "b778508d1537586b9cf343c188fc9092e421eda7aad0413af2e97f55ba08a381"
         }
       ],
       "runtime": {
@@ -18046,7 +18090,7 @@
     {
       "schemaVersion": 1,
       "name": "@asam-ui/ui-yudao",
-      "version": "3.0.0",
+      "version": "3.1.1",
       "exports": {
         ".": {
           "types": "./dist/index.d.ts",
@@ -18054,10 +18098,10 @@
         }
       },
       "peerDependencies": {
-        "@asam-ui/ui": "3.0.0",
+        "@asam-ui/ui": "3.1.1",
         "vue": ">=3.5.34 <3.6.0"
       },
-      "packageJsonSha256": "7c6f541c002c0deec623940bbb4785aebb1d2908cffa066d1d9ff7a3ce716189",
+      "packageJsonSha256": "86b7d04cd33b2d5970a0a4579181eac9172e9e07ea7e436099a549e75480a69d",
       "files": [
         {
           "path": "dist/index.d.ts",

@@ -1,0 +1,1 @@
+import{Rr as e,Un as t,Xn as n,Yn as r,pr as i,wr as a}from"./i18n-CJTJI6vg-D2Vd66LV.js";import{i as o,x as s}from"./components-B_1Rp6kd-CQDV3MQO.js";var c=n({name:`AsamDisplayCardLoadingExample`,__name:`Demo`,setup(n){return(n,c)=>(i(),t(e(s),{label:`加载状态卡片`},{default:a(()=>[r(e(o),{title:`加载中`,status:`loading`})]),_:1}))}});export{c as default};

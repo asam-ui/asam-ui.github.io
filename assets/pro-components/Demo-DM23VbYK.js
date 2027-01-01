@@ -1,0 +1,1 @@
+import{Gn as e,Rr as t,Yn as n,pr as r}from"./i18n-CJTJI6vg-D2Vd66LV.js";import{R as i}from"./components-B_1Rp6kd-CQDV3MQO.js";var a={class:`pro-example-stack`},o=Object.assign({name:`AsamStatePanelBasicExample`},{__name:`Demo`,setup(o){return(o,s)=>(r(),e(`div`,a,[n(t(i),{title:`暂时无法读取内容`,description:`请检查连接后重试。`,tone:`warning`})]))}});export{o as default};

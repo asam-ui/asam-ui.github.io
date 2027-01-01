@@ -1,0 +1,1 @@
+import{Rr as e,Un as t,Yn as n,pr as r,wr as i}from"./i18n-CJTJI6vg-D2Vd66LV.js";import{i as a,x as o}from"./components-B_1Rp6kd-CQDV3MQO.js";var s=Object.assign({name:`AsamDisplayCardEmptyExample`},{__name:`Demo`,setup(s){return(s,c)=>(r(),t(e(o),{label:`空状态卡片`},{default:i(()=>[n(e(a),{title:`暂无数据`,status:`empty`})]),_:1}))}});export{s as default};

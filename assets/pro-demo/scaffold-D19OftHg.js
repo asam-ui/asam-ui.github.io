@@ -1,1 +1,0 @@
-import{t as e}from"./application-2jgQifI7.js";async function t(t,n,r){return await e(t,n)}export{t as mountWebsiteExample};

@@ -3,12 +3,12 @@
 	"packages": [
 		{
 			"name": "@asam-ui/ui",
-			"version": "3.0.0",
+			"version": "3.1.1",
 			"entrySHA256": "e005c2e451568a8d2360afb91a3e9b250b0f131c31af78858295ee5ea523e585",
-			"declarationTreeSHA256": "6e04b55a561126a52b6a614a519250e7b72609ebcb38b3944167031ea124db3c",
-			"manifestSHA256": "bc307d941ec5910e94460c6808deab47899c3107e7c1adc2d8b6b185169eb38a",
-			"declarationFiles": 1426,
-			"registryMetadata": "https://registry.npmjs.org/%40asam-ui%2Fui/3.0.0",
+			"declarationTreeSHA256": "96662e20b214c0bf2caa06b34bcc4f5ae5bd19f38ab687e49f323c2a807ee4f9",
+			"manifestSHA256": "43bfc6056108b31dd2fe92060b6648742a350817e48c42604284f50773220366",
+			"declarationFiles": 1431,
+			"registryMetadata": "https://registry.npmjs.org/%40asam-ui%2Fui/3.1.1",
 			"index": "/types/ui.json",
 			"typeCount": 1111,
 			"validation": {
@@ -20,12 +20,12 @@
 		},
 		{
 			"name": "@asam-ui/ui-yudao",
-			"version": "3.0.0",
+			"version": "3.1.1",
 			"entrySHA256": "8e09a33a11db43c439b432cbc2d8eddd35b540177f2e72260d801e76bbe0c930",
 			"declarationTreeSHA256": "40c72a626aa311379690b90be30c58ca10bcf1d1cd0ff1dd1489dd9d0e6b3920",
-			"manifestSHA256": "7c6f541c002c0deec623940bbb4785aebb1d2908cffa066d1d9ff7a3ce716189",
+			"manifestSHA256": "86b7d04cd33b2d5970a0a4579181eac9172e9e07ea7e436099a549e75480a69d",
 			"declarationFiles": 1,
-			"registryMetadata": "https://registry.npmjs.org/%40asam-ui%2Fui-yudao/3.0.0",
+			"registryMetadata": "https://registry.npmjs.org/%40asam-ui%2Fui-yudao/3.1.1",
 			"index": "/types/ui-yudao.json",
 			"typeCount": 2,
 			"validation": {
@@ -54,8 +54,8 @@
 		},
 		{
 			"name": "@asam-ui/pro",
-			"version": "3.0.0",
-			"entrySHA256": "203a71519db5992f3f6a55779539e9366efc304f12c44cba1d16b2f4ff98197f",
+			"version": "3.1.1",
+			"entrySHA256": "9da6d42270347396354e9fafdd6d7ab9d842cc652320cd99e8cf379b59f6623a",
 			"index": "/types/pro.json",
 			"typeCount": 486,
 			"validation": {

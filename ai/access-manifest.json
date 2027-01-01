@@ -1,147 +1,147 @@
 {
   "schemaVersion": 1,
   "status": "ACCEPTED_MAINTENANCE_WEBSITE_COMPOSITE",
-  "source": "7ffa5d094e7af5a0cc2bf72c6024d51e0f312058",
+  "source": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
   "website": "https://asam-ui.github.io/",
   "publicRepository": "asam-ui/asam-ui.github.io",
-  "expectedPublicBaseRef": "f3479a1d525378a85afcd6cb675821226467277a",
-  "websiteArtifactSource": "7ffa5d094e7af5a0cc2bf72c6024d51e0f312058",
-  "currentPublicApiSfcSource": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-  "rootIntegratedSourceMain": "7ffa5d094e7af5a0cc2bf72c6024d51e0f312058",
-  "componentVersion": "3.0.0",
-  "componentContractSource": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-  "skillSource": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-  "skillArchiveSHA256": "304d3a686ef76f7e19beacc20b6c6f9fb87c64a5b4d9bb7761a69870198e8088",
+  "expectedPublicBaseRef": "3431237c8b05c9d04e39c4bec8fe236b3b617e82",
+  "websiteArtifactSource": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
+  "currentPublicApiSfcSource": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
+  "rootIntegratedSourceMain": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
+  "componentVersion": "3.1.1",
+  "componentContractSource": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
+  "skillSource": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
+  "skillArchiveSHA256": "6d61ddfdb6f00368096c38c4980637733e856323dcf7df60a9a6b757a57d1a0b",
   "mcpPublished": true,
-  "mcpVersion": "3.0.0",
-  "mcpArtifactSHA256": "1fe43ee45705daa607260a9324138f599dc7ee83e841fc03a0c28bf8bebaaaed",
-  "mcpMetadataOrigin": "npm:asam-ui-mcp-3.0.0-20261229:52514940453:52527721033:86c9befb16458ff2ff2e278d59802f55da81f372c5a5b0423b17379e95f5af0f",
+  "mcpVersion": "3.1.1",
+  "mcpArtifactSHA256": "852a4ecbf3bee7c96dae2d56f854cfc7ad30da0ea02a897be8793a0092eaf9bc",
+  "mcpMetadataOrigin": "npm:asam-ui-mcp-3.1.1-20261231:52882335892:52883069486:fd861e81ed145c7ccd7e99a3187ecd8e3fba3e907606112b14e03b3c4a937dd1",
   "files": [
     {
       "path": "ai/index.html",
-      "bytes": 40241,
-      "sha256": "d4e9b24c557540185f5bbadc0230d113754a5c50d3ddd0cc29eceb23358945a4",
-      "origin": "website-main-7ffa5d094e7af5a0cc2bf72c6024d51e0f312058",
-      "source": "7ffa5d094e7af5a0cc2bf72c6024d51e0f312058"
+      "bytes": 49474,
+      "sha256": "e95131701d336fdaf72da80776707e7250bcec24a218428429188d0e5ffde446",
+      "origin": "ci-public-1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "source": "1ad20f1699ab9b829d6845dc0af9d6face88d039"
     },
     {
       "path": "ai/skill.html",
-      "bytes": 44570,
-      "sha256": "2c54c9f9c303ca477d8632fab080c4f89f884723c39b8ffa865f608390024236",
-      "origin": "website-main-7ffa5d094e7af5a0cc2bf72c6024d51e0f312058",
-      "source": "7ffa5d094e7af5a0cc2bf72c6024d51e0f312058"
+      "bytes": 53802,
+      "sha256": "d65180f7ac69faf890fe75ae6b864f53b7d4a93ef7ad8209e990ab3500ed4258",
+      "origin": "ci-public-1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "source": "1ad20f1699ab9b829d6845dc0af9d6face88d039"
     },
     {
       "path": "ai/mcp.html",
-      "bytes": 52135,
-      "sha256": "efb51b08b13651ce2b40a7fce528cf64dc6d7e5bdae014582db2dd6bc4972466",
-      "origin": "website-main-7ffa5d094e7af5a0cc2bf72c6024d51e0f312058",
-      "source": "7ffa5d094e7af5a0cc2bf72c6024d51e0f312058"
+      "bytes": 61358,
+      "sha256": "c9e659f2a2c7e14d6ecd145048d4ab68eb3ea9ca5b5f48695f39f4c1ce0e3fda",
+      "origin": "ci-public-1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "source": "1ad20f1699ab9b829d6845dc0af9d6face88d039"
     },
     {
       "path": "skills/asam-ui-usage/SKILL.md",
       "bytes": 5585,
       "sha256": "19a5e3dde1273e466396f0057a47624954aa38a08aaa96b3b026b8f80288c826",
-      "origin": "ci-public-74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "source": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "previousPublic": "90898591f8d7877bd83247b40540d2b03f44cc14",
+      "origin": "ci-public-1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "source": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "previousPublic": "3431237c8b05c9d04e39c4bec8fe236b3b617e82",
       "previousSha256": "19a5e3dde1273e466396f0057a47624954aa38a08aaa96b3b026b8f80288c826"
     },
     {
       "path": "skills/asam-ui-usage/references/api-pairing.md",
       "bytes": 2858,
       "sha256": "305584548aad5043646eba4ae8d0f6bbb441e319171a955369a091cfd4675d14",
-      "origin": "ci-public-74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "source": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "previousPublic": "90898591f8d7877bd83247b40540d2b03f44cc14",
+      "origin": "ci-public-1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "source": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "previousPublic": "3431237c8b05c9d04e39c4bec8fe236b3b617e82",
       "previousSha256": "305584548aad5043646eba4ae8d0f6bbb441e319171a955369a091cfd4675d14"
     },
     {
       "path": "skills/asam-ui-usage/references/imports.md",
       "bytes": 4843,
       "sha256": "7163fddd9912dc209bbe2e64425e332ded0c3da129474a41f35c326dfec8eacd",
-      "origin": "ci-public-74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "source": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "previousPublic": "90898591f8d7877bd83247b40540d2b03f44cc14",
+      "origin": "ci-public-1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "source": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "previousPublic": "3431237c8b05c9d04e39c4bec8fe236b3b617e82",
       "previousSha256": "7163fddd9912dc209bbe2e64425e332ded0c3da129474a41f35c326dfec8eacd"
     },
     {
       "path": "skills/asam-ui-usage/references/integration.md",
       "bytes": 4865,
       "sha256": "40052da0e79bf69fd29764436aa2133ecef113c17d968b4ddb6ae88fe848415e",
-      "origin": "ci-public-74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "source": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "previousPublic": "90898591f8d7877bd83247b40540d2b03f44cc14",
+      "origin": "ci-public-1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "source": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "previousPublic": "3431237c8b05c9d04e39c4bec8fe236b3b617e82",
       "previousSha256": "40052da0e79bf69fd29764436aa2133ecef113c17d968b4ddb6ae88fe848415e"
     },
     {
       "path": "skills/asam-ui-usage/references/migration.md",
       "bytes": 5788,
       "sha256": "5ba257aab602a7fabf50c4431c9567b84e8f3b68c5a19008cb6427fc38c492ff",
-      "origin": "ci-public-74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "source": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "previousPublic": "90898591f8d7877bd83247b40540d2b03f44cc14",
+      "origin": "ci-public-1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "source": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "previousPublic": "3431237c8b05c9d04e39c4bec8fe236b3b617e82",
       "previousSha256": "5ba257aab602a7fabf50c4431c9567b84e8f3b68c5a19008cb6427fc38c492ff"
     },
     {
       "path": "skills/asam-ui-usage/references/package-contract.json",
-      "bytes": 864573,
-      "sha256": "b5261519e1e8d0d739c594b319d24d4bd5d0eb8920ab6f11ee4a1ea6989d7630",
-      "origin": "ci-public-74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "source": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "previousPublic": "90898591f8d7877bd83247b40540d2b03f44cc14",
-      "previousSha256": "64ca7eecfdf2701e04b9b8c77cd4a0cd387e7c16924b7a58c16b17765b5c2ba9"
+      "bytes": 866226,
+      "sha256": "cb414f9476c32538b8d3d34291b51e7716ff44a0eca3b796b73aa62514ba717c",
+      "origin": "ci-public-1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "source": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "previousPublic": "3431237c8b05c9d04e39c4bec8fe236b3b617e82",
+      "previousSha256": "b5261519e1e8d0d739c594b319d24d4bd5d0eb8920ab6f11ee4a1ea6989d7630"
     },
     {
       "path": "skills/asam-ui-usage/references/resources.md",
       "bytes": 3245,
       "sha256": "80db022aa02bb556ec8e7eec79dde91d1066efb8d5de98c870f9a460eba244da",
-      "origin": "ci-public-74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "source": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "previousPublic": "90898591f8d7877bd83247b40540d2b03f44cc14",
+      "origin": "ci-public-1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "source": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "previousPublic": "3431237c8b05c9d04e39c4bec8fe236b3b617e82",
       "previousSha256": "80db022aa02bb556ec8e7eec79dde91d1066efb8d5de98c870f9a460eba244da"
     },
     {
       "path": "skills/asam-ui-usage/scripts/inspect-contract.mjs",
       "bytes": 5961,
       "sha256": "fd3a3c010ccf6bd5fe48976f29220152b8f2dfc0e6d04c39a4cd64a722ee191d",
-      "origin": "ci-public-74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "source": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "previousPublic": "90898591f8d7877bd83247b40540d2b03f44cc14",
+      "origin": "ci-public-1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "source": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "previousPublic": "3431237c8b05c9d04e39c4bec8fe236b3b617e82",
       "previousSha256": "fd3a3c010ccf6bd5fe48976f29220152b8f2dfc0e6d04c39a4cd64a722ee191d"
     },
     {
       "path": "skills/asam-ui-usage/scripts/inspect-project.mjs",
       "bytes": 3844,
       "sha256": "8f60822cd68225e59de207a64310395da88fab11b68eb79b2043a771f08aa731",
-      "origin": "ci-public-74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "source": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "previousPublic": "90898591f8d7877bd83247b40540d2b03f44cc14",
+      "origin": "ci-public-1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "source": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "previousPublic": "3431237c8b05c9d04e39c4bec8fe236b3b617e82",
       "previousSha256": "8f60822cd68225e59de207a64310395da88fab11b68eb79b2043a771f08aa731"
     },
     {
       "path": "downloads/asam-ui-usage.tgz",
-      "bytes": 192401,
-      "sha256": "304d3a686ef76f7e19beacc20b6c6f9fb87c64a5b4d9bb7761a69870198e8088",
-      "origin": "ci-public-74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "source": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "previousPublic": "90898591f8d7877bd83247b40540d2b03f44cc14",
-      "previousSha256": "653e65887535c83e3fca705590cab8eb32a9a949512d959bba4d9d9bbe118d7e"
+      "bytes": 195105,
+      "sha256": "6d61ddfdb6f00368096c38c4980637733e856323dcf7df60a9a6b757a57d1a0b",
+      "origin": "ci-public-1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "source": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "previousPublic": "3431237c8b05c9d04e39c4bec8fe236b3b617e82",
+      "previousSha256": "304d3a686ef76f7e19beacc20b6c6f9fb87c64a5b4d9bb7761a69870198e8088"
     },
     {
       "path": "downloads/asam-ui-usage.manifest.json",
       "bytes": 2178,
-      "sha256": "000efff86fd420dbcae5fb9b4e70c31eb48c24ac7bf41cea4be794088f7dc5e9",
-      "origin": "ci-public-74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "source": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-      "previousPublic": "90898591f8d7877bd83247b40540d2b03f44cc14",
-      "previousSha256": "60dae459b63c8a6196d7235ea7480294f872d290e5de4e3abfa70b7e572bbb06"
+      "sha256": "ce480e50ebd9151ae5d18b7809c311b01ab6169a3b8776b570445449f2cdfae2",
+      "origin": "ci-public-1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "source": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "previousPublic": "3431237c8b05c9d04e39c4bec8fe236b3b617e82",
+      "previousSha256": "000efff86fd420dbcae5fb9b4e70c31eb48c24ac7bf41cea4be794088f7dc5e9"
     },
     {
       "path": "licenses/asam-ui-mcp.txt",
       "bytes": 6907,
       "sha256": "abb2ea987d278ab9b0689bf6a77a5609e32d8e8277804d00c2c429b5acd470ae",
-      "origin": "unchanged-published-material-from-public-90898591f8d7877bd83247b40540d2b03f44cc14",
+      "origin": "unchanged-published-material-from-public-3431237c8b05c9d04e39c4bec8fe236b3b617e82",
       "source": "approved-MCP-license-6907B"
     }
   ],
@@ -220,6 +220,28 @@
         "mcpVersion": "0.1.0-alpha.1",
         "mcpArtifactSHA256": "8207ebe920b98b35d4b544d5c8fa8b5b0319954152561e88c3ca0dfc1ab17d80",
         "mcpMetadataOrigin": "unchanged-public-1d72689140a337136941818953016a2803dd0e80"
+      }
+    },
+    {
+      "publicRef": "3431237c8b05c9d04e39c4bec8fe236b3b617e82",
+      "metadata": {
+        "schemaVersion": 1,
+        "status": "ACCEPTED_MAINTENANCE_WEBSITE_COMPOSITE",
+        "source": "7ffa5d094e7af5a0cc2bf72c6024d51e0f312058",
+        "website": "https://asam-ui.github.io/",
+        "publicRepository": "asam-ui/asam-ui.github.io",
+        "expectedPublicBaseRef": "f3479a1d525378a85afcd6cb675821226467277a",
+        "websiteArtifactSource": "7ffa5d094e7af5a0cc2bf72c6024d51e0f312058",
+        "currentPublicApiSfcSource": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
+        "rootIntegratedSourceMain": "7ffa5d094e7af5a0cc2bf72c6024d51e0f312058",
+        "componentVersion": "3.0.0",
+        "componentContractSource": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
+        "skillSource": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
+        "skillArchiveSHA256": "304d3a686ef76f7e19beacc20b6c6f9fb87c64a5b4d9bb7761a69870198e8088",
+        "mcpPublished": true,
+        "mcpVersion": "3.0.0",
+        "mcpArtifactSHA256": "1fe43ee45705daa607260a9324138f599dc7ee83e841fc03a0c28bf8bebaaaed",
+        "mcpMetadataOrigin": "npm:asam-ui-mcp-3.0.0-20261229:52514940453:52527721033:86c9befb16458ff2ff2e278d59802f55da81f372c5a5b0423b17379e95f5af0f"
       }
     }
   ],
@@ -303,6 +325,11 @@
     {
       "source": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
       "parentPublic": "90898591f8d7877bd83247b40540d2b03f44cc14",
+      "scope": "双站发行：当前组件/Skill身份取本次CI资料；旧发表身份归历史，MCP保留独立来源"
+    },
+    {
+      "source": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
+      "parentPublic": "3431237c8b05c9d04e39c4bec8fe236b3b617e82",
       "scope": "双站发行：当前组件/Skill身份取本次CI资料；旧发表身份归历史，MCP保留独立来源"
     }
   ]

@@ -1,0 +1,1 @@
+import{Un as e,Xn as t,pr as n}from"./Index-BbBzjM5d.js";import{t as r}from"./Portal-C6QxYrTE.js";var i=t({__name:`DesktopEntry`,setup(t){return(t,i)=>(n(),e(r,{"initial-direction":`desktop`}))}});export{i as default};

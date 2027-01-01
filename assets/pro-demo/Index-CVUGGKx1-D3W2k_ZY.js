@@ -1,1 +1,0 @@
-import{dt as e,s as t}from"./Index-BBF6ARg2.js";var n=Object.assign(t(e),{install(e){e.component(`AsamImage`,n)}});export{n as t};

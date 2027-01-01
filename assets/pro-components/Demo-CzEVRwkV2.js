@@ -1,0 +1,1 @@
+import{Gn as e,Rr as t,Yn as n,pr as r}from"./i18n-CJTJI6vg-D2Vd66LV.js";import{o as i}from"./components-B_1Rp6kd-CQDV3MQO.js";var a={class:`pro-example-stack`},o=Object.assign({name:`AsamRelativeTimeBasicExample`},{__name:`Demo`,setup(o){return(o,s)=>(r(),e(`div`,a,[n(t(i),{value:Date.now()-300*1e3,locale:`zh-CN`},null,8,[`value`])]))}});export{o as default};

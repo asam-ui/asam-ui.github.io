@@ -1,0 +1,1 @@
+import{Gn as e,Rr as t,Yn as n,pr as r}from"./i18n-CJTJI6vg-D2Vd66LV.js";import{W as i}from"./components-B_1Rp6kd-CQDV3MQO.js";var a={class:`pro-example-stack`},o=Object.assign({name:`AsamChoiceCardDisabledExample`},{__name:`Demo`,setup(o){return(o,s)=>(r(),e(`div`,a,[n(t(i),{"model-value":!0,label:`已订阅`,disabled:``})]))}});export{o as default};

@@ -2,7 +2,7 @@
 	"schemaVersion": 1,
 	"id": "pro.i18n",
 	"package": "@asam-ui/pro",
-	"version": "3.0.0",
+	"version": "3.1.1",
 	"imports": [
 		"@asam-ui/ui/i18n",
 		"@asam-ui/ui/i18n/en",

@@ -1,0 +1,1 @@
+import"./vue.esm-bundler-5NdF0u5k.js";import{n as e}from"./Index-UsCFA177-Dpq5MSw0.js";var t=Object.assign({},e,{install(e){e.directive(`asam-popover`,t)}});export{t};

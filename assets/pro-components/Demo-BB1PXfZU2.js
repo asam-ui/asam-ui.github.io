@@ -1,0 +1,1 @@
+import{Gn as e,Rr as t,Xn as n,Yn as r,pr as i}from"./i18n-CJTJI6vg-D2Vd66LV.js";import{w as a}from"./components-B_1Rp6kd-CQDV3MQO.js";var o={class:`pro-example-stack`},s=n({name:`AsamNotificationPanelEmptyExample`,__name:`Demo`,setup(n){return(n,s)=>(i(),e(`div`,o,[r(t(a),{items:[],label:`通知列表`})]))}});export{s as default};

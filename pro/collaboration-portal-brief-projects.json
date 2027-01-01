@@ -3,33 +3,33 @@
 	"projects": [
 		{
 			"language": "ts",
-			"source": "https://asam-ui.cn/downloads/releases/ae97351bae1c5e43d8182e6c391fb7f5fc54eca4dc81e8fd68491872ec7d30c9/pro/examples/templates/collaboration-portal-brief-source.zip",
-			"project": "https://asam-ui.cn/downloads/releases/ae97351bae1c5e43d8182e6c391fb7f5fc54eca4dc81e8fd68491872ec7d30c9/pro/examples/templates/collaboration-portal-brief.zip",
+			"source": "https://asam-ui.cn/downloads/releases/4e0853e52bd53a6958a9641a82180d4f69845cb9d064c484b1b17644fadbf0e1/pro/examples/templates/collaboration-portal-brief-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/4e0853e52bd53a6958a9641a82180d4f69845cb9d064c484b1b17644fadbf0e1/pro/examples/templates/collaboration-portal-brief.zip",
 			"files": [
 				{
 					"path": "package.json",
 					"bytes": 1124,
-					"sha256": "d5a7639d6f40db7c4925667a6f78a65a9f99854b535a663d5eba05dd6f516693"
+					"sha256": "2283d4554c92c75e043c1aa33b3507937e7023ea1269db04b50c6cd75c3dfa44"
 				},
 				{
 					"path": "pnpm-lock.yaml",
 					"bytes": 68716,
-					"sha256": "a423154910c4bb0a1b6fb9fde0f5a39ccec792efecb8bc86a38236cae7307e16"
+					"sha256": "9da98d92e8169768b2ee147a0115fb49ad51b638413e1a91f49cb001272828f6"
 				},
 				{
-					"path": "vendor/ui-db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342.tgz",
-					"bytes": 1336246,
-					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
+					"path": "vendor/ui-db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73.tgz",
+					"bytes": 1403648,
+					"sha256": "db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73"
 				},
 				{
-					"path": "vendor/pro-839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f.tgz",
-					"bytes": 531566,
-					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
+					"path": "vendor/pro-da99f5cc6b7d2a0ed5f60eef6af743462bbce6bf5b8d5bc18d5e2530eae82d14.tgz",
+					"bytes": 532655,
+					"sha256": "da99f5cc6b7d2a0ed5f60eef6af743462bbce6bf5b8d5bc18d5e2530eae82d14"
 				},
 				{
-					"path": "vendor/yudao-c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55.tgz",
-					"bytes": 5378,
-					"sha256": "c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55"
+					"path": "vendor/yudao-deca5924398e01bc1e56bd7db658d18527ee244856ae8a16aeff1e182882e549.tgz",
+					"bytes": 5464,
+					"sha256": "deca5924398e01bc1e56bd7db658d18527ee244856ae8a16aeff1e182882e549"
 				},
 				{
 					"path": "vendor/icons-1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1.tgz",
@@ -37,9 +37,9 @@
 					"sha256": "1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1"
 				},
 				{
-					"path": "vendor/maps-1dc37acaf452821a29651dfa9764fda1204fefcb4ab0cffbc0975a8753c6176f.tgz",
-					"bytes": 105518,
-					"sha256": "1dc37acaf452821a29651dfa9764fda1204fefcb4ab0cffbc0975a8753c6176f"
+					"path": "vendor/maps-4088aa2006a5fd2d9fc0805d9efe916db38383e888cfd5823fa22a18a30d1765.tgz",
+					"bytes": 103874,
+					"sha256": "4088aa2006a5fd2d9fc0805d9efe916db38383e888cfd5823fa22a18a30d1765"
 				},
 				{
 					"path": "pnpm-workspace.yaml",
@@ -53,13 +53,13 @@
 				},
 				{
 					"path": "main.ts",
-					"bytes": 2078,
-					"sha256": "6359333598bda46bf3403a6b0b5f934313fb63eed9d96cb4b8b97f2dad0f974f"
+					"bytes": 2775,
+					"sha256": "8f8da53b9a984b06a75b44e52c7935c072352f66ef73d85d921fded64d0b4e6c"
 				},
 				{
 					"path": "index.html",
-					"bytes": 284,
-					"sha256": "c26bfe69b5d67341954d759297c611e7c2690fe52eff99f24359d8fde96f54fd"
+					"bytes": 1305,
+					"sha256": "27ea1b9827a8fd9769d8160ed16576272e2fba300000554969a9693400a5a98e"
 				},
 				{
 					"path": "vite.config.ts",
@@ -73,13 +73,13 @@
 				},
 				{
 					"path": "README.md",
-					"bytes": 735,
-					"sha256": "a89cd4baf11a1f2b7da0a8c4ce8f03f4affef2920eb8962e6a7ac4af57caf359"
+					"bytes": 1166,
+					"sha256": "90f023979cf3093bc0c135acc7bb393551719555cd8c9f71d73891e3a51a3c02"
 				},
 				{
 					"path": "templates/collaboration-portal/Brief.vue",
-					"bytes": 25091,
-					"sha256": "0c397f9c40e670d0d643a4b0621a44c2508d052e37b9444e07a4ff066fd22c89"
+					"bytes": 25123,
+					"sha256": "7ed2f28c5b09503f25513912d92b88143cb6934045e1d6437e97b5460e6f7de2"
 				},
 				{
 					"path": "templates/collaboration-portal/BriefEntry.vue",
@@ -88,13 +88,13 @@
 				},
 				{
 					"path": "templates/collaboration-portal/Desktop.vue",
-					"bytes": 35436,
-					"sha256": "b2c6c102ad3ac0b5e66ca5c755eb5ee028d1f4f2a9e9b0643c643870ffb8e278"
+					"bytes": 35519,
+					"sha256": "afb9f553f737a5bd4ab462ba6e294f206bb2f52d4a5e20992fb0244420d437fb"
 				},
 				{
 					"path": "templates/collaboration-portal/DetailSheet.vue",
-					"bytes": 6944,
-					"sha256": "d78efb1b0272e6fadc6bcc23c699a04b6c919632cc9a675f21e220cd5caed2a6"
+					"bytes": 7453,
+					"sha256": "f48eda0cc9250340733610196bc98a5b233238ffbd083147ba7b5907956da4c7"
 				},
 				{
 					"path": "templates/collaboration-portal/Dispatch.vue",
@@ -113,8 +113,8 @@
 				},
 				{
 					"path": "templates/collaboration-portal/PortalAppearance.vue",
-					"bytes": 6157,
-					"sha256": "778412eea88a73249814081315a9c307d08bda295346d0f8463353b194b39dae"
+					"bytes": 6223,
+					"sha256": "ffda5aa8513f00607ad7d0bbb571dbaa4a21e752cde1e629b0146b7bebb81fed"
 				},
 				{
 					"path": "templates/collaboration-portal/PortalDock.vue",
@@ -143,13 +143,13 @@
 				},
 				{
 					"path": "templates/collaboration-portal/WideDesktop.vue",
-					"bytes": 39560,
-					"sha256": "ccbb7afea67b52f1a6e54a5274e9a29d847181f015c719ab4fc94f31d7fe97aa"
+					"bytes": 39813,
+					"sha256": "4e04028ffc4ef08af1b11f8eb4f73917643253528d379ef649e47ef9a7fd204d"
 				},
 				{
 					"path": "templates/collaboration-portal/WideDispatch.vue",
-					"bytes": 33646,
-					"sha256": "90137e6127f7f41e891411128a045936a8f541ec8e3c77b57a6543a1cc3d01ee"
+					"bytes": 33709,
+					"sha256": "de82d09d2d1cb304f7f9806dd79d8613ff5bc3e8b28dd5f0716ee2fd5261754a"
 				},
 				{
 					"path": "templates/collaboration-portal/WorkspacePage.vue",
@@ -188,23 +188,23 @@
 				},
 				{
 					"path": "templates/collaboration-portal/portal.css",
-					"bytes": 14050,
-					"sha256": "38c68b4e03bf1c0c5a68b5ecede07a7edda944d47f8f02df3139dca8ecd94178"
+					"bytes": 14089,
+					"sha256": "e4201dbcf0ed8235e5ba3502fd6a0893acd0175b63e5efa6834435ff31190fa9"
 				},
 				{
 					"path": "templates/collaboration-portal/reference-home.css",
-					"bytes": 18676,
-					"sha256": "dae5cf09f36c0f08d927842c3dd62848d1352600869802cab32ecb32371e37c8"
+					"bytes": 18697,
+					"sha256": "37d88e3a8d780bb211261f3f55d5d0655f88234efee875d9c8894f9192914795"
 				},
 				{
 					"path": "templates/collaboration-portal/reference-theme.css",
 					"bytes": 4706,
-					"sha256": "16ecbec1372d6883d5a89f63d078068c72285d75c02ec832ae18bfe6652e8c9b"
+					"sha256": "d525aacce7972b169cd2e1bae3a60ccf8fd7cbc00c6593bf6a531e16b754bf09"
 				},
 				{
 					"path": "templates/collaboration-portal/reference-workspace.css",
-					"bytes": 31357,
-					"sha256": "47c0529621d0fd9429f88000b1279c882f00163cd0e03ad08f450cf4cd5580da"
+					"bytes": 31416,
+					"sha256": "f46976f3991a9e48ff06a479231af54c10d1af17557ad1ddd567e5adb1608235"
 				},
 				{
 					"path": "templates/collaboration-portal/review-layout.css",
@@ -238,8 +238,8 @@
 				},
 				{
 					"path": "templates/collaboration-portal/workspace.css",
-					"bytes": 17727,
-					"sha256": "ee817d1c5f4751f1d907d28d4a644d82200852aeaaa96d44dacf43889f4d245c"
+					"bytes": 17846,
+					"sha256": "657e023dcc7d17657aae1bc30b73edf63df1c95439b4d7d31957c5bcb34948c6"
 				},
 				{
 					"path": "LICENSE",
@@ -255,33 +255,33 @@
 		},
 		{
 			"language": "js",
-			"source": "https://asam-ui.cn/downloads/releases/ae97351bae1c5e43d8182e6c391fb7f5fc54eca4dc81e8fd68491872ec7d30c9/pro/examples/templates/collaboration-portal-brief-js-source.zip",
-			"project": "https://asam-ui.cn/downloads/releases/ae97351bae1c5e43d8182e6c391fb7f5fc54eca4dc81e8fd68491872ec7d30c9/pro/examples/templates/collaboration-portal-brief-js.zip",
+			"source": "https://asam-ui.cn/downloads/releases/4e0853e52bd53a6958a9641a82180d4f69845cb9d064c484b1b17644fadbf0e1/pro/examples/templates/collaboration-portal-brief-js-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/4e0853e52bd53a6958a9641a82180d4f69845cb9d064c484b1b17644fadbf0e1/pro/examples/templates/collaboration-portal-brief-js.zip",
 			"files": [
 				{
 					"path": "package.json",
 					"bytes": 1124,
-					"sha256": "d5a7639d6f40db7c4925667a6f78a65a9f99854b535a663d5eba05dd6f516693"
+					"sha256": "2283d4554c92c75e043c1aa33b3507937e7023ea1269db04b50c6cd75c3dfa44"
 				},
 				{
 					"path": "pnpm-lock.yaml",
 					"bytes": 68716,
-					"sha256": "a423154910c4bb0a1b6fb9fde0f5a39ccec792efecb8bc86a38236cae7307e16"
+					"sha256": "9da98d92e8169768b2ee147a0115fb49ad51b638413e1a91f49cb001272828f6"
 				},
 				{
-					"path": "vendor/ui-db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342.tgz",
-					"bytes": 1336246,
-					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
+					"path": "vendor/ui-db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73.tgz",
+					"bytes": 1403648,
+					"sha256": "db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73"
 				},
 				{
-					"path": "vendor/pro-839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f.tgz",
-					"bytes": 531566,
-					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
+					"path": "vendor/pro-da99f5cc6b7d2a0ed5f60eef6af743462bbce6bf5b8d5bc18d5e2530eae82d14.tgz",
+					"bytes": 532655,
+					"sha256": "da99f5cc6b7d2a0ed5f60eef6af743462bbce6bf5b8d5bc18d5e2530eae82d14"
 				},
 				{
-					"path": "vendor/yudao-c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55.tgz",
-					"bytes": 5378,
-					"sha256": "c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55"
+					"path": "vendor/yudao-deca5924398e01bc1e56bd7db658d18527ee244856ae8a16aeff1e182882e549.tgz",
+					"bytes": 5464,
+					"sha256": "deca5924398e01bc1e56bd7db658d18527ee244856ae8a16aeff1e182882e549"
 				},
 				{
 					"path": "vendor/icons-1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1.tgz",
@@ -289,9 +289,9 @@
 					"sha256": "1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1"
 				},
 				{
-					"path": "vendor/maps-1dc37acaf452821a29651dfa9764fda1204fefcb4ab0cffbc0975a8753c6176f.tgz",
-					"bytes": 105518,
-					"sha256": "1dc37acaf452821a29651dfa9764fda1204fefcb4ab0cffbc0975a8753c6176f"
+					"path": "vendor/maps-4088aa2006a5fd2d9fc0805d9efe916db38383e888cfd5823fa22a18a30d1765.tgz",
+					"bytes": 103874,
+					"sha256": "4088aa2006a5fd2d9fc0805d9efe916db38383e888cfd5823fa22a18a30d1765"
 				},
 				{
 					"path": "pnpm-workspace.yaml",
@@ -305,13 +305,13 @@
 				},
 				{
 					"path": "main.js",
-					"bytes": 2034,
-					"sha256": "90a329054b9dd2ccf6280a0489b6e42125b937f5c71ac5cf51dde043d77ba841"
+					"bytes": 2706,
+					"sha256": "20dffa68f77c1898170f7c9025c060be7a5cd2d40c366b9225c1b81bb0da5c76"
 				},
 				{
 					"path": "index.html",
-					"bytes": 284,
-					"sha256": "f0fd86c14cdefc210ab18dcd75cd8796a69ace028ebc593b1487ca8e05fa3a00"
+					"bytes": 1305,
+					"sha256": "347ebd04ef32b12871f10931e671a9d427b49d77fda3f4fc207dab46f08eb59c"
 				},
 				{
 					"path": "vite.config.ts",
@@ -325,13 +325,13 @@
 				},
 				{
 					"path": "README.md",
-					"bytes": 735,
-					"sha256": "6b8c2fb95b24daaa655cbc9b24e608a6c6153681182dae22ce6b8c44b86512b6"
+					"bytes": 1166,
+					"sha256": "7da0d765376ced4c4a3159afd8db040e3db3731fcf25a22655aed3dac9684a03"
 				},
 				{
 					"path": "templates/collaboration-portal/Brief.vue",
-					"bytes": 24723,
-					"sha256": "115d348010f241d4f11cd7c8859a2a45cef000d905bd08cb063adc7f2a707f03"
+					"bytes": 24755,
+					"sha256": "66d722c07bb596142df8b1c6254ff6ae0a87707d8169eccf125750eccc2c1bc8"
 				},
 				{
 					"path": "templates/collaboration-portal/BriefEntry.vue",
@@ -340,13 +340,13 @@
 				},
 				{
 					"path": "templates/collaboration-portal/Desktop.vue",
-					"bytes": 34933,
-					"sha256": "0850840521c7e1c0c95812d1c33591bdf71d7bd4e78ff4d1d070194a2a8e7f91"
+					"bytes": 35016,
+					"sha256": "75a2b9f11cc2e4f64d18a1052071b1e54b64cbc7d4fb3bfd199c9272f677a999"
 				},
 				{
 					"path": "templates/collaboration-portal/DetailSheet.vue",
-					"bytes": 6944,
-					"sha256": "d78efb1b0272e6fadc6bcc23c699a04b6c919632cc9a675f21e220cd5caed2a6"
+					"bytes": 7453,
+					"sha256": "f48eda0cc9250340733610196bc98a5b233238ffbd083147ba7b5907956da4c7"
 				},
 				{
 					"path": "templates/collaboration-portal/Dispatch.vue",
@@ -365,8 +365,8 @@
 				},
 				{
 					"path": "templates/collaboration-portal/PortalAppearance.vue",
-					"bytes": 6082,
-					"sha256": "f5d52ca3c05f1722378b63d37f653bd2d12853118c1ac86102799a4d7409a1de"
+					"bytes": 6148,
+					"sha256": "043b94f0c22e2e380015dc18175ca9e8bf4abce429321ffe3e3c510a670bb6ef"
 				},
 				{
 					"path": "templates/collaboration-portal/PortalDock.vue",
@@ -395,13 +395,13 @@
 				},
 				{
 					"path": "templates/collaboration-portal/WideDesktop.vue",
-					"bytes": 39039,
-					"sha256": "40341a187debd13552b136cec97907210b06512a54a17a8d95bc653788377491"
+					"bytes": 39292,
+					"sha256": "d288db3a5930bc70bc6f57a81ab4a8e11a590f559b181dfa661b8df19d4814d3"
 				},
 				{
 					"path": "templates/collaboration-portal/WideDispatch.vue",
-					"bytes": 33097,
-					"sha256": "1f6cc1acbb0fbc1228f87f2404bcef0380590cec87c0682bc7a8f8bfe92567f6"
+					"bytes": 33160,
+					"sha256": "34f96ab7490ee806390e815b0f8c4dcdb0d61fb184d62cdea7dd7ca2be71b3f5"
 				},
 				{
 					"path": "templates/collaboration-portal/WorkspacePage.vue",
@@ -440,23 +440,23 @@
 				},
 				{
 					"path": "templates/collaboration-portal/portal.css",
-					"bytes": 14050,
-					"sha256": "38c68b4e03bf1c0c5a68b5ecede07a7edda944d47f8f02df3139dca8ecd94178"
+					"bytes": 14089,
+					"sha256": "e4201dbcf0ed8235e5ba3502fd6a0893acd0175b63e5efa6834435ff31190fa9"
 				},
 				{
 					"path": "templates/collaboration-portal/reference-home.css",
-					"bytes": 18676,
-					"sha256": "dae5cf09f36c0f08d927842c3dd62848d1352600869802cab32ecb32371e37c8"
+					"bytes": 18697,
+					"sha256": "37d88e3a8d780bb211261f3f55d5d0655f88234efee875d9c8894f9192914795"
 				},
 				{
 					"path": "templates/collaboration-portal/reference-theme.css",
 					"bytes": 4706,
-					"sha256": "16ecbec1372d6883d5a89f63d078068c72285d75c02ec832ae18bfe6652e8c9b"
+					"sha256": "d525aacce7972b169cd2e1bae3a60ccf8fd7cbc00c6593bf6a531e16b754bf09"
 				},
 				{
 					"path": "templates/collaboration-portal/reference-workspace.css",
-					"bytes": 31357,
-					"sha256": "47c0529621d0fd9429f88000b1279c882f00163cd0e03ad08f450cf4cd5580da"
+					"bytes": 31416,
+					"sha256": "f46976f3991a9e48ff06a479231af54c10d1af17557ad1ddd567e5adb1608235"
 				},
 				{
 					"path": "templates/collaboration-portal/review-layout.css",
@@ -490,8 +490,8 @@
 				},
 				{
 					"path": "templates/collaboration-portal/workspace.css",
-					"bytes": 17727,
-					"sha256": "ee817d1c5f4751f1d907d28d4a644d82200852aeaaa96d44dacf43889f4d245c"
+					"bytes": 17846,
+					"sha256": "657e023dcc7d17657aae1bc30b73edf63df1c95439b4d7d31957c5bcb34948c6"
 				},
 				{
 					"path": "LICENSE",

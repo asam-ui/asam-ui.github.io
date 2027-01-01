@@ -1,6 +1,6 @@
 {
-	"version": "3.0.0",
-	"docsVersion": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
+	"version": "3.1.1",
+	"docsVersion": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
 	"exports": {
 		".": {
 			"types": "./dist/index.d.ts",
@@ -615,7 +615,7 @@
 			"kind": "component",
 			"category": "配置",
 			"input": "apps/website/content/components/AsamConfigProvider.json",
-			"bodySha256": "a14db9a8393af0e74f3fadcef303088039495cebbcc56c8064532da0dbaf59c6",
+			"bodySha256": "61c2f32d386939c3d59934d8e3965b740c88adabb249ff6eb05ced40e42a7a49",
 			"api": [
 				{
 					"kind": "props",
@@ -6840,7 +6840,7 @@
 			"kind": "component",
 			"category": "展示",
 			"input": "apps/website/content/components/AsamTag.json",
-			"bodySha256": "4a8ecc2e8dcd76880b2b74d8629cead015c2fc08b959db467ade4455a6a0201e",
+			"bodySha256": "f2ce41b975658c6029c25c79f0fbeda9f900eb47dc0d0877c659065b60ce57f4",
 			"api": [
 				{
 					"kind": "types",

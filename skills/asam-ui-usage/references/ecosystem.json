@@ -3,6 +3,102 @@
 	"packages": {
 		"@asam-ui/ui": [
 			{
+				"version": "3.1.1",
+				"release": "published",
+				"archiveSHA256": "db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73",
+				"integrity": "sha512-62Tof5dX9XtpmdfyMPSFAdQX5T5pSoEpKyVaKYzcIoDuujGzZESWewsqpdqTCQTS9G6xhchX0IAc/vrpTcyO0g==",
+				"registry": "https://registry.npmjs.org/%40asam-ui%2Fui/3.1.1",
+				"peers": {
+					"element-plus": "2.14.7",
+					"unplugin-vue-components": ">=32.1.0 <33",
+					"vue": ">=3.5.34 <3.6.0"
+				},
+				"optionalPeers": [
+					"unplugin-vue-components"
+				],
+				"exports": {
+					".": {
+						"files": [
+							{
+								"path": "./dist/index.js",
+								"sha256": "8937837f76f57e3e9890a8666ba23390702ff8af2be70728f1836fd03979e15a"
+							},
+							{
+								"path": "./dist/index.d.ts",
+								"sha256": "e005c2e451568a8d2360afb91a3e9b250b0f131c31af78858295ee5ea523e585"
+							}
+						],
+						"symbols": [
+							"AsamButton",
+							"provideAsamData"
+						]
+					},
+					"./components/AsamSelect/Index": {
+						"files": [
+							{
+								"path": "./dist/components/AsamSelect/Index.js",
+								"sha256": "ad70eba04abdcae33c6f760cdcb1e36d0890f853973a80c859cbd3895a62f447"
+							},
+							{
+								"path": "./dist/components/AsamSelect/Index.d.ts",
+								"sha256": "c14e4601fc88a0a154bfca542acc5a36aeebe40b08258e1252c8d99754ccc807"
+							}
+						],
+						"symbols": [
+							"AsamDictSelect"
+						]
+					}
+				}
+			},
+			{
+				"version": "3.1.0",
+				"release": "published",
+				"archiveSHA256": "2d0f3856de793b76842a3f744eed141e14c1464051ab439b62cfe6d9ad57065c",
+				"integrity": "sha512-cTxNFNL64BZ17yeF4bGloKR4de3hHUlCq8PxsluEIBl+JOWnmCU2W5jiabXggWO23DFqi4YVp++PUx5TTbFqeQ==",
+				"registry": "https://registry.npmjs.org/%40asam-ui%2Fui/3.1.0",
+				"peers": {
+					"element-plus": "2.14.7",
+					"unplugin-vue-components": ">=32.1.0 <33",
+					"vue": ">=3.5.34 <3.6.0"
+				},
+				"optionalPeers": [
+					"unplugin-vue-components"
+				],
+				"exports": {
+					".": {
+						"files": [
+							{
+								"path": "./dist/index.js",
+								"sha256": "8937837f76f57e3e9890a8666ba23390702ff8af2be70728f1836fd03979e15a"
+							},
+							{
+								"path": "./dist/index.d.ts",
+								"sha256": "e005c2e451568a8d2360afb91a3e9b250b0f131c31af78858295ee5ea523e585"
+							}
+						],
+						"symbols": [
+							"AsamButton",
+							"provideAsamData"
+						]
+					},
+					"./components/AsamSelect/Index": {
+						"files": [
+							{
+								"path": "./dist/components/AsamSelect/Index.js",
+								"sha256": "ad70eba04abdcae33c6f760cdcb1e36d0890f853973a80c859cbd3895a62f447"
+							},
+							{
+								"path": "./dist/components/AsamSelect/Index.d.ts",
+								"sha256": "c14e4601fc88a0a154bfca542acc5a36aeebe40b08258e1252c8d99754ccc807"
+							}
+						],
+						"symbols": [
+							"AsamDictSelect"
+						]
+					}
+				}
+			},
+			{
 				"version": "3.0.0",
 				"release": "published",
 				"archiveSHA256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342",
@@ -197,6 +293,80 @@
 		],
 		"@asam-ui/pro": [
 			{
+				"version": "3.1.1",
+				"release": "published",
+				"archiveSHA256": "da99f5cc6b7d2a0ed5f60eef6af743462bbce6bf5b8d5bc18d5e2530eae82d14",
+				"integrity": "sha512-4I8wnXB4N35QcNldokHGV5Ik21OaIBfyt78pxG2lY7o6mvyhmKW+dTQXR1SNSwH7sF92ecluni4+rzKLnBdPMA==",
+				"registry": "https://registry.npmjs.org/%40asam-ui%2Fpro/3.1.1",
+				"peers": {
+					"@asam-ui/ui": "3.1.1",
+					"element-plus": "2.14.7",
+					"vue": ">=3.5.34 <3.6.0",
+					"vue-router": ">=4.6.3 <5",
+					"unplugin-vue-components": ">=32.1.0 <33",
+					"unplugin-auto-import": ">=21.1.0 <22"
+				},
+				"optionalPeers": [
+					"vue-router",
+					"unplugin-vue-components",
+					"unplugin-auto-import"
+				],
+				"exports": {
+					"./templates/crud": {
+						"files": [
+							{
+								"path": "./dist/templates/crud/Index.js",
+								"sha256": "4763505bf0bf6dab27484dedd44f7baa2a94840e769eda6e19327c193729cffc"
+							},
+							{
+								"path": "./dist/templates/crud/Index.d.ts",
+								"sha256": "fcffce41b6afb50148255cb19461d44dfcdf2abc4d2ed4fd92d363cd7e16595e"
+							}
+						],
+						"symbols": [
+							"AsamCrudPage"
+						]
+					}
+				}
+			},
+			{
+				"version": "3.1.0",
+				"release": "published",
+				"archiveSHA256": "64b087c2791b1dc535a14c19682e5cbf7cd3d6a5ab5353601284209384d8f588",
+				"integrity": "sha512-0HpsuLA25lDLvGM/YTUisJAwOe8xhHjkU5KNGc5Qa6SdSMtYmDpCaRHd6moYEDP+Oy55eNqSlpMvfDu2ojCxxQ==",
+				"registry": "https://registry.npmjs.org/%40asam-ui%2Fpro/3.1.0",
+				"peers": {
+					"@asam-ui/ui": "3.1.0",
+					"element-plus": "2.14.7",
+					"vue": ">=3.5.34 <3.6.0",
+					"vue-router": ">=4.6.3 <5",
+					"unplugin-vue-components": ">=32.1.0 <33",
+					"unplugin-auto-import": ">=21.1.0 <22"
+				},
+				"optionalPeers": [
+					"vue-router",
+					"unplugin-vue-components",
+					"unplugin-auto-import"
+				],
+				"exports": {
+					"./templates/crud": {
+						"files": [
+							{
+								"path": "./dist/templates/crud/Index.js",
+								"sha256": "4763505bf0bf6dab27484dedd44f7baa2a94840e769eda6e19327c193729cffc"
+							},
+							{
+								"path": "./dist/templates/crud/Index.d.ts",
+								"sha256": "fcffce41b6afb50148255cb19461d44dfcdf2abc4d2ed4fd92d363cd7e16595e"
+							}
+						],
+						"symbols": [
+							"AsamCrudPage"
+						]
+					}
+				}
+			},
+			{
 				"version": "3.0.0",
 				"release": "published",
 				"archiveSHA256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f",
@@ -368,6 +538,64 @@
 		],
 		"@asam-ui/ui-yudao": [
 			{
+				"version": "3.1.1",
+				"release": "published",
+				"archiveSHA256": "deca5924398e01bc1e56bd7db658d18527ee244856ae8a16aeff1e182882e549",
+				"integrity": "sha512-DQJYeBsfvz7klXYHkiyjGruX+rZoF5W6taFoZgOso33ClXQj1kdvcVjlYNqpajBiGknyC2QhfGhZs0EdNW7hFw==",
+				"registry": "https://registry.npmjs.org/%40asam-ui%2Fui-yudao/3.1.1",
+				"peers": {
+					"@asam-ui/ui": "3.1.1",
+					"vue": ">=3.5.34 <3.6.0"
+				},
+				"optionalPeers": [],
+				"exports": {
+					".": {
+						"files": [
+							{
+								"path": "./dist/index.js",
+								"sha256": "1441b5186b93b5d6ff1de2802d6d678166058a1118457771c396518de6d26ea2"
+							},
+							{
+								"path": "./dist/index.d.ts",
+								"sha256": "8e09a33a11db43c439b432cbc2d8eddd35b540177f2e72260d801e76bbe0c930"
+							}
+						],
+						"symbols": [
+							"createYudaoProvider"
+						]
+					}
+				}
+			},
+			{
+				"version": "3.1.0",
+				"release": "published",
+				"archiveSHA256": "8a676878c6e6cfb4d2d7e783b67b40ba5e6d430170f98038c7af7f300e084242",
+				"integrity": "sha512-GFAfqO/KlWE4NyO37m8FY+KygMWks0copWpDnOTMsFgkGcIspdDBxMo+wQiXhHRdT9BYN8pahLM+KBe3+Qd92Q==",
+				"registry": "https://registry.npmjs.org/%40asam-ui%2Fui-yudao/3.1.0",
+				"peers": {
+					"@asam-ui/ui": "3.1.0",
+					"vue": ">=3.5.34 <3.6.0"
+				},
+				"optionalPeers": [],
+				"exports": {
+					".": {
+						"files": [
+							{
+								"path": "./dist/index.js",
+								"sha256": "1441b5186b93b5d6ff1de2802d6d678166058a1118457771c396518de6d26ea2"
+							},
+							{
+								"path": "./dist/index.d.ts",
+								"sha256": "8e09a33a11db43c439b432cbc2d8eddd35b540177f2e72260d801e76bbe0c930"
+							}
+						],
+						"symbols": [
+							"createYudaoProvider"
+						]
+					}
+				}
+			},
+			{
 				"version": "3.0.0",
 				"release": "published",
 				"archiveSHA256": "c6393cc0d5e8e4e18bc60c68b20f2784a88cdfcb0ca669ba481d241ad1442d55",
@@ -486,6 +714,64 @@
 		],
 		"@asam-ui/platform-provider": [
 			{
+				"version": "3.1.1",
+				"release": "published",
+				"archiveSHA256": "4c15fb3ad5d6721530a9047ddb292659df09fdbdbc996e4e4a1b31d620ac1660",
+				"integrity": "sha512-scqvXr86x6U5UFhorshAtgl4lvepYdt83cPM4l1Dg5y2PNCa2AJIJFovR1gHlPZcVgzdRoFOeQfjYcIR38W8Ag==",
+				"registry": "https://registry.npmjs.org/%40asam-ui%2Fplatform-provider/3.1.1",
+				"peers": {
+					"@asam-ui/ui": "3.1.1",
+					"vue": ">=3.5.34 <3.6.0"
+				},
+				"optionalPeers": [],
+				"exports": {
+					".": {
+						"files": [
+							{
+								"path": "./dist/index.js",
+								"sha256": "48f051ab46818c2246e11af2daf41e0c9913640866bcd02d541532eaa10ac99c"
+							},
+							{
+								"path": "./dist/index.d.ts",
+								"sha256": "61434a88ba2a3e77098634ca9f8488f5b864059c67f90986b69086bfc0171c9a"
+							}
+						],
+						"symbols": [
+							"createPlatformProvider"
+						]
+					}
+				}
+			},
+			{
+				"version": "3.1.0",
+				"release": "published",
+				"archiveSHA256": "df24a193a84bcb9944842b25d2c6ac332fc304b9c81816f5ce141a1ebb98e083",
+				"integrity": "sha512-3gCeF3F5XUGfeP2WrV8tMK9uueos6aBYaKboGh5/8eYS/zWqxElvOqKrvv5+x8P0Pck5WhisPUk1EncGTxVtmQ==",
+				"registry": "https://registry.npmjs.org/%40asam-ui%2Fplatform-provider/3.1.0",
+				"peers": {
+					"@asam-ui/ui": "3.1.0",
+					"vue": ">=3.5.34 <3.6.0"
+				},
+				"optionalPeers": [],
+				"exports": {
+					".": {
+						"files": [
+							{
+								"path": "./dist/index.js",
+								"sha256": "48f051ab46818c2246e11af2daf41e0c9913640866bcd02d541532eaa10ac99c"
+							},
+							{
+								"path": "./dist/index.d.ts",
+								"sha256": "61434a88ba2a3e77098634ca9f8488f5b864059c67f90986b69086bfc0171c9a"
+							}
+						],
+						"symbols": [
+							"createPlatformProvider"
+						]
+					}
+				}
+			},
+			{
 				"version": "3.0.0",
 				"release": "published",
 				"archiveSHA256": "45c64683c78d56364227631bd2b2e93367240609e1f6baa65ff079ed3716d942",
@@ -575,6 +861,22 @@
 			}
 		],
 		"@asam-ui/mcp": [
+			{
+				"version": "3.1.1",
+				"release": "published",
+				"archiveSHA256": "852a4ecbf3bee7c96dae2d56f854cfc7ad30da0ea02a897be8793a0092eaf9bc",
+				"integrity": "sha512-E0U+VkWB1GCPtjNKFB798MJ29vL3+Jnxm7c1XZXbYw4p+HcXEt4s1Hq09o4gX5CHZWPB0qM2JfIQS+EhQDLreA==",
+				"registry": "https://registry.npmjs.org/%40asam-ui%2Fmcp/3.1.1",
+				"peers": {},
+				"optionalPeers": [],
+				"exports": {},
+				"bin": {
+					"asam-ui-mcp": "src/server.mjs"
+				},
+				"engines": {
+					"node": ">=22.19.0"
+				}
+			},
 			{
 				"version": "3.0.0",
 				"release": "published",
@@ -713,11 +1015,11 @@
 		}
 	],
 	"latest": {
-		"@asam-ui/ui": "3.0.0",
-		"@asam-ui/pro": "3.0.0",
-		"@asam-ui/ui-yudao": "3.0.0",
-		"@asam-ui/platform-provider": "3.0.0",
+		"@asam-ui/ui": "3.1.1",
+		"@asam-ui/pro": "3.1.1",
+		"@asam-ui/ui-yudao": "3.1.1",
+		"@asam-ui/platform-provider": "3.1.1",
 		"@asam-ui/icons-vue": "1.0.1",
-		"@asam-ui/mcp": "3.0.0"
+		"@asam-ui/mcp": "3.1.1"
 	}
 }

@@ -1,0 +1,1 @@
+import{Un as e,pr as t}from"./Index-BbBzjM5d.js";import{t as n}from"./WaterWorkspace-IQnpEA-i.js";var r={__name:`AlertsEntry`,setup(r){return(r,i)=>(t(),e(n,{"initial-page":`alerts`}))}};export{r as default};

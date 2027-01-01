@@ -1,1 +1,0 @@
-import{Bn as e,Ir as t,Jn as n,Sr as r,Un as i,dr as a,qn as o}from"./i18n-CJTJI6vg-Cev93UWy.js";import{j as s}from"./components-D8Fdm-wW-BZrdzDpr.js";var c={class:`pro-example-stack`},l=n({name:`AsamErrorBoundaryNormalExample`,__name:`Demo`,setup(n){return(n,l)=>(a(),i(`div`,c,[o(t(s),null,{default:r(()=>[...l[0]||=[e(`p`,null,`项目内容正常显示。`,-1)]]),_:1})]))}});export{l as default};

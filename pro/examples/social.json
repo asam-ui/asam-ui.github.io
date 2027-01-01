@@ -2,7 +2,6 @@
 	"schemaVersion": 1,
 	"entry": "templates/social/examples/App.vue",
 	"bootstrap": "website-hosts/social.ts",
-	"language": "ts",
 	"files": [
 		{
 			"path": "templates/shared/Id.ts",

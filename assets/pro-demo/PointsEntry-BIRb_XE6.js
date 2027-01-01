@@ -1,0 +1,1 @@
+import{Un as e,Xn as t,pr as n}from"./Index-BbBzjM5d.js";import{t as r}from"./WaterWorkspace-CSFDkIVg.js";var i=t({__name:`PointsEntry`,setup(t){return(t,i)=>(n(),e(r,{"initial-page":`points`}))}});export{i as default};

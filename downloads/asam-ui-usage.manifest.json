@@ -1,8 +1,8 @@
 {
-  "sourceCommit": "74da73d110d2f08a19f5a0054e75b3a4d2e7f2e9",
-  "packageVersion": "3.0.0",
+  "sourceCommit": "1ad20f1699ab9b829d6845dc0af9d6face88d039",
+  "packageVersion": "3.1.1",
   "archive": "asam-ui-usage.tgz",
-  "sha256": "304d3a686ef76f7e19beacc20b6c6f9fb87c64a5b4d9bb7761a69870198e8088",
+  "sha256": "6d61ddfdb6f00368096c38c4980637733e856323dcf7df60a9a6b757a57d1a0b",
   "files": [
     {
       "path": "asam-ui-usage/SKILL.md",
@@ -14,7 +14,7 @@
     },
     {
       "path": "asam-ui-usage/references/ecosystem.json",
-      "sha256": "86d75d63bf11bc110f4c85311ed458588eff437598ce91cb84c3296858768574"
+      "sha256": "f1b886537eaa3f5d0a55f7ba6ed9c94ba2b91323858db562c7eac9759c0c88fa"
     },
     {
       "path": "asam-ui-usage/references/imports.md",
@@ -30,11 +30,11 @@
     },
     {
       "path": "asam-ui-usage/references/package-contract.json",
-      "sha256": "b5261519e1e8d0d739c594b319d24d4bd5d0eb8920ab6f11ee4a1ea6989d7630"
+      "sha256": "cb414f9476c32538b8d3d34291b51e7716ff44a0eca3b796b73aa62514ba717c"
     },
     {
       "path": "asam-ui-usage/references/released-versions.md",
-      "sha256": "2ad4afe7f0113114a1f6291233526a82c11a0c00a6458cdce8d21cfee32f33bc"
+      "sha256": "e5e550b70ac55343aef3ad2ed060de59fc29fac846f0ed66cbf2d18d9614bf9b"
     },
     {
       "path": "asam-ui-usage/references/resources.md",

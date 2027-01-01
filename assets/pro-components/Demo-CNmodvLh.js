@@ -1,2 +1,0 @@
-import{Ir as e,Jn as t,Un as n,dr as r,qn as i}from"./i18n-CJTJI6vg-Cev93UWy.js";import{C as a}from"./components-D8Fdm-wW-BZrdzDpr.js";var o={class:`pro-example-stack`},s=t({name:`AsamContentEditorReadonlyExample`,__name:`Demo`,setup(t){return(t,s)=>(r(),n(`div`,o,[i(e(a),{kind:`markdown`,"model-value":`# 项目说明
-本项目已发布。`,label:`项目说明`,readonly:``})]))}});export{s as default};

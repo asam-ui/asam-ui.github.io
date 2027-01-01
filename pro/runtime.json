@@ -3,11 +3,11 @@
 	"packages": [
 		{
 			"name": "@asam-ui/ui",
-			"version": "3.0.0"
+			"version": "3.1.1"
 		},
 		{
 			"name": "@asam-ui/pro",
-			"version": "3.0.0"
+			"version": "3.1.1"
 		}
 	],
 	"examples": [
@@ -22,6 +22,12 @@
 		},
 		{
 			"id": "collaboration-portal-reference"
+		},
+		{
+			"id": "water-points"
+		},
+		{
+			"id": "water-alerts"
 		},
 		{
 			"id": "monitor-workspace"

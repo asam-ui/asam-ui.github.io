@@ -1,20 +1,42 @@
 (() => {
-	let preference;
-	try {
-		preference = localStorage.getItem('asam-prototype-theme');
-	} catch {
-		/* Storage is optional in file previews. */
+	const root = document.documentElement;
+	const query = new URLSearchParams(location.search);
+	const preview = /preview\.html$/.test(location.pathname) || window !== window.top;
+	function saved(key) {
+		try {
+			return localStorage.getItem(key);
+		} catch {
+			return null;
+		}
 	}
-	const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-	const concept = document.documentElement.dataset.conceptHome;
-	if (concept === 'b' || concept === 'c') {
-		document.documentElement.dataset.theme = concept === 'c' ? 'dark' : 'light';
-		return;
+	function restore() {
+		let source;
+		try {
+			if (window !== window.parent) source = parent.document.documentElement.dataset;
+		} catch {
+			/* A different origin has its own preferences. */
+		}
+		const id =
+			preview && query.has('preset')
+				? query.get('preset')
+				: (source?.asamTheme ?? saved('asam-site-preset'));
+		root.dataset.asamTheme = ['classic', 'water'].includes(id) ? id : 'blue';
+		const preference =
+			(preview ? (query.get('theme') ?? source?.theme) : null) ??
+			saved('asam-prototype-theme');
+		root.dataset.appearanceMode = ['light', 'dark'].includes(preference)
+			? preference
+			: 'system';
+		const concept = root.dataset.conceptHome ?? query.get('concept');
+		const dark =
+			concept === 'c' ||
+			(concept !== 'b' && matchMedia('(prefers-color-scheme: dark)').matches);
+		root.dataset.theme =
+			root.dataset.appearanceMode === 'system' ? (dark ? 'dark' : 'light') : preference;
 	}
-	const context = new URLSearchParams(location.search).get('concept');
-	document.documentElement.dataset.theme =
-		preference === 'dark' ||
-		(preference !== 'light' && (context === 'c' || (context !== 'b' && systemDark)))
-			? 'dark'
-			: 'light';
+	restore();
+	if (!preview)
+		addEventListener('pageshow', (event) => {
+			if (event.persisted) restore();
+		});
 })();

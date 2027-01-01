@@ -1,0 +1,1 @@
+import{Rr as e,Un as t,Yn as n,pr as r,wr as i}from"./i18n-CJTJI6vg-D2Vd66LV.js";import{i as a,x as o}from"./components-B_1Rp6kd-CQDV3MQO.js";var s=Object.assign({name:`AsamDisplayCardErrorExample`},{__name:`Demo`,setup(s){return(s,c)=>(r(),t(e(o),{label:`错误状态卡片`},{default:i(()=>[n(e(a),{title:`读取失败`,status:`error`,"error-text":`请稍后重试`})]),_:1}))}});export{s as default};

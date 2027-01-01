@@ -1,0 +1,1 @@
+import{D as e,O as t,s as n}from"./Index-BbBzjM5d.js";var r=Object.assign(n(t),{install(e){e.component(`AsamTimelineItem`,r)}}),i=Object.assign(n(e),{TimelineItem:r,install(e){e.component(`AsamTimeline`,i)}});export{r as n,i as t};

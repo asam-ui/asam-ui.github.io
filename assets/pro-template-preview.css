@@ -75,6 +75,17 @@ body[data-direct-template] > .template-stage {
 	container: asam-preview / inline-size;
 }
 
+body:is([data-preview-example='water-points'], [data-preview-example='water-alerts'])
+	#preview-canvas {
+	/* 将固定侧栏限制在滚动区域外的预览画布内，避开工具栏。 */
+	contain: layout;
+}
+
+body:is([data-preview-example='water-points'], [data-preview-example='water-alerts'])
+	.water-workspace {
+	min-height: 100%;
+}
+
 .preview-card-width-handle {
 	position: absolute;
 	z-index: 1;
@@ -276,8 +287,19 @@ body[data-preview-example='monitor-workspace']
 body[data-preview-example='crud']
 	#preview-canvas[data-preview-full-width]
 	[data-preview-surface]
-	> main {
+	main[data-preview-theme-control] {
 	max-width: none;
+}
+
+/* 文档控件会再次载入基础表格样式，保留 Pro 暗色卡片在普通工程中的浮层底色。 */
+body[data-preview-example='crud'] [data-preview-surface]
+	.asam-application-provider[data-color-mode='dark']
+	> main[data-preview-theme-control]
+	.asam-crud-data-table
+	/* stylelint-disable-next-line selector-class-pattern -- 上游表格 BEM 类 */
+	.asam-table__el-table {
+	--asam-table-bg-color: var(--asam-bg-color-overlay);
+	--asam-table-tr-bg-color: var(--asam-bg-color-overlay);
 }
 
 /* 账户和管理模板的页边距不再随宽屏增长。 */

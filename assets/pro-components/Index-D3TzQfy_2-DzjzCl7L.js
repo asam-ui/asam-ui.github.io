@@ -1,0 +1,1 @@
+import{ct as e,x as t}from"./i18n-CJTJI6vg-D2Vd66LV.js";var n=Object.assign(t(e),{install(e){e.component(`AsamSpace`,n)}});export{n as t};

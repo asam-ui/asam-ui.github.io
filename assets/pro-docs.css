@@ -2,15 +2,6 @@
 	min-width: 0;
 }
 
-/* 官网仍使用 Pro 3.0.0，日期范围弹层的快捷项已由容器 gap 分隔。 */
-.asam-pro-date-range-panel
-	.asam-pro-date-range-body.has-shortcuts
-	> .asam-pro-date-range-shortcuts
-	> .asam-button
-	+ .asam-button {
-	margin-left: 0;
-}
-
 .pro-component-catalog {
 	width: 100%;
 	max-width: none;
@@ -528,4 +519,15 @@ html[data-theme='dark']
 	min-height: 160px;
 	place-items: center;
 	padding: 20px;
+}
+
+/* 文档控件会再次载入基础表格样式，保留 Pro 暗色卡片在普通工程中的浮层底色。 */
+[data-template-inline-mount][data-template-runtime='crud']
+	.asam-application-provider[data-color-mode='dark']
+	> main[data-preview-theme-control]
+	.asam-crud-data-table
+	/* stylelint-disable-next-line selector-class-pattern -- 上游表格 BEM 类 */
+	.asam-table__el-table {
+	--asam-table-bg-color: var(--asam-bg-color-overlay);
+	--asam-table-tr-bg-color: var(--asam-bg-color-overlay);
 }

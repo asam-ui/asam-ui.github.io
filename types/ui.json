@@ -6,12 +6,12 @@
 	},
 	"package": {
 		"name": "@asam-ui/ui",
-		"version": "3.0.0",
+		"version": "3.1.1",
 		"entrySHA256": "e005c2e451568a8d2360afb91a3e9b250b0f131c31af78858295ee5ea523e585",
-		"declarationTreeSHA256": "6e04b55a561126a52b6a614a519250e7b72609ebcb38b3944167031ea124db3c",
-		"manifestSHA256": "bc307d941ec5910e94460c6808deab47899c3107e7c1adc2d8b6b185169eb38a",
-		"declarationFiles": 1426,
-		"registryMetadata": "https://registry.npmjs.org/%40asam-ui%2Fui/3.0.0"
+		"declarationTreeSHA256": "96662e20b214c0bf2caa06b34bcc4f5ae5bd19f38ab687e49f323c2a807ee4f9",
+		"manifestSHA256": "43bfc6056108b31dd2fe92060b6648742a350817e48c42604284f50773220366",
+		"declarationFiles": 1431,
+		"registryMetadata": "https://registry.npmjs.org/%40asam-ui%2Fui/3.1.1"
 	},
 	"types": [
 		{
@@ -6340,9 +6340,9 @@
 		{
 			"name": "AsamConfigProviderProps",
 			"kind": "interface",
-			"definition": "export interface AsamConfigProviderProps extends Omit<ConfigProviderPropsPublic, 'size' | 'button'>, AsamControlSizeProps {\n    /** Native button defaults, with R3's text/link shape separated from type. */\n    button?: AsamConfigProviderButtonConfigContext;\n    /** Unified ASAM messages and native locale; undefined retains legacy defaults or inherits. */\n    i18n?: AsamI18nOptions | AsamI18n;\n}",
+			"definition": "export interface AsamConfigProviderProps extends Omit<ConfigProviderPropsPublic, 'size' | 'button'>, AsamControlSizeProps {\n    /** Native button defaults, with R3's text/link shape separated from type. */\n    button?: AsamConfigProviderButtonConfigContext;\n    /** Unified ASAM messages and native locale; undefined retains legacy defaults or inherits. */\n    i18n?: AsamI18nOptions | AsamI18n;\n    /** Theme for this subtree. Explicit themes and color-mode markers on the host take priority. */\n    theme?: AsamThemeTokens | null;\n}",
 			"description": "Complete base API with ASAM four-density inheritance.",
-			"definitionSHA256": "18e1b6bd34d107275343a597986d25177e5848df1106920e86d3867fcc45582f",
+			"definitionSHA256": "b795cc6509b3ab6b05b699d0111ebc9e75f3501eb14bbf79cf78141299255ff7",
 			"references": [
 				"AsamCardConfigContext",
 				"AsamLinkConfigContext",
@@ -6352,7 +6352,8 @@
 				"AsamControlSizeProps",
 				"AsamConfigProviderButtonConfigContext",
 				"AsamI18nOptions",
-				"AsamI18n"
+				"AsamI18n",
+				"AsamThemeTokens"
 			],
 			"components": [
 				{
@@ -6762,7 +6763,13 @@
 			"description": "Control density only; graphical sizes and layout spacing retain their own contracts.",
 			"definitionSHA256": "21356dcc0651f6957bb60df9ce4753e557cd8cf2efacfdeea747c12453b436fb",
 			"references": [],
-			"components": [],
+			"components": [
+				{
+					"name": "AsamConfigProvider",
+					"title": "全局配置",
+					"route": "/component-AsamConfigProvider.html"
+				}
+			],
 			"dependencies": [],
 			"route": "/type-dictionary.html#type-ui-AsamControlDensityTokens"
 		},
@@ -8968,7 +8975,13 @@
 			"description": "",
 			"definitionSHA256": "23086416915cf48fa66b4d0baeb5e22734421ace2bebafa5ca1f0113792b8d85",
 			"references": [],
-			"components": [],
+			"components": [
+				{
+					"name": "AsamConfigProvider",
+					"title": "全局配置",
+					"route": "/component-AsamConfigProvider.html"
+				}
+			],
 			"dependencies": [
 				"dist/tokens/design-variables.d.ts#DesignValues",
 				"dist/tokens/design-variables.d.ts#asamDesignVariables"
@@ -12916,7 +12929,13 @@
 			"description": "",
 			"definitionSHA256": "bd437272bb32d95fd9e91df4738ee2c0329d80fd04585c839974a83f99edc4fa",
 			"references": [],
-			"components": [],
+			"components": [
+				{
+					"name": "AsamConfigProvider",
+					"title": "全局配置",
+					"route": "/component-AsamConfigProvider.html"
+				}
+			],
 			"dependencies": [],
 			"route": "/type-dictionary.html#type-ui-AsamFoundationPalette"
 		},
@@ -27869,17 +27888,24 @@
 		{
 			"name": "AsamThemeTokens",
 			"kind": "interface",
-			"definition": "export interface AsamThemeTokens {\n    /** Confirmed raw design choices; does not replace component semantic tokens. */\n    design?: AsamDesignVariables;\n    /** Semantic component colors; existing complete themes may omit this group. */\n    semantic?: AsamThemeSemantics;\n    [key: string]: unknown;\n    color: {\n        primary: string;\n        primaryHover: string;\n        primaryActive: string;\n        primaryGradientStart: string;\n        success: string;\n        successStrong: string;\n        successHover?: string;\n        successActive?: string;\n        warning?: string;\n        warningHover?: string;\n        warningActive?: string;\n        info: string;\n        infoHover?: string;\n        infoActive?: string;\n        danger: string;\n        dangerHover?: string;\n        dangerActive?: string;\n        surface: string;\n        surfacePage: string;\n        surfaceMuted: string;\n        surfaceSoft: string;\n        surfaceInfo: string;\n        surfaceSuccess: string;\n        textPrimary: string;\n        textRegular: string;\n        textSecondary: string;\n        /** 实心色背景上的前景，与页面 surface 独立；省略时保留默认白色。 */\n        onSolid?: string;\n        border: string;\n        divider: string;\n        shadow: string;\n        transparent: string;\n        dialogTitle: string;\n        palette?: AsamFoundationPalette;\n    };\n    /** Per-size CSS values; omitted overrides keep the confirmed defaults. */\n    density?: Record<AsamControlSize, AsamControlDensityTokens>;\n    /** Basic border convention. Optional so existing complete theme objects remain valid. */\n    border?: {\n        width: string;\n        style: string;\n    };\n    typography: {\n        fontFamily: string;\n        fontSizeXs: string;\n        fontSizeSm: string;\n        fontSizeMd: string;\n        fontSizeLg: string;\n        fontSizeXl: string;\n        fontWeightRegular: number;\n        fontWeightMedium: number;\n        fontWeightBold: number;\n        lineHeight?: {\n            none: number;\n            compact: number;\n            regular: number;\n            loose: number;\n        };\n    };\n    radius: {\n        control: string;\n        action: string;\n        card: string;\n        dialog: string;\n        pill: string;\n    };\n    shadow: {\n        card: string;\n        dialog: string;\n    };\n    space: {\n        xs: string;\n        sm: string;\n        md: string;\n        lg: string;\n        xl: string;\n    };\n    size: {\n        controlHeight: string;\n        cardActionHeight: string;\n        cardHeight: string;\n        cardIcon: string;\n        tabHeight: string;\n        tabIndicatorHeight: string;\n        tabIndicatorWidth: string;\n    };\n    layout: {\n        controlWidth: string;\n        dateControlWidth: string;\n        cardMinWidth: string;\n        cardMaxWidth: string;\n        cardGap: string;\n        controlGap: string;\n        fieldGap: string;\n    };\n    motion: {\n        pressScale: number;\n        pressDuration: string;\n        easing: string;\n    };\n}",
+			"definition": "export interface AsamThemeTokens {\n    preset?: AsamThemeId;\n    /** Confirmed raw design choices; does not replace component semantic tokens. */\n    design?: AsamDesignVariables;\n    /** Semantic component colors; existing complete themes may omit this group. */\n    semantic?: AsamThemeSemantics;\n    [key: string]: unknown;\n    color: {\n        primary: string;\n        primaryHover: string;\n        primaryActive: string;\n        primaryGradientStart: string;\n        success: string;\n        successStrong: string;\n        successHover?: string;\n        successActive?: string;\n        warning?: string;\n        warningHover?: string;\n        warningActive?: string;\n        info: string;\n        infoHover?: string;\n        infoActive?: string;\n        danger: string;\n        dangerHover?: string;\n        dangerActive?: string;\n        surface: string;\n        surfacePage: string;\n        surfaceMuted: string;\n        surfaceSoft: string;\n        surfaceInfo: string;\n        surfaceSuccess: string;\n        textPrimary: string;\n        textRegular: string;\n        textSecondary: string;\n        /** 实心色背景上的前景，与页面 surface 独立；省略时保留默认白色。 */\n        onSolid?: string;\n        border: string;\n        divider: string;\n        shadow: string;\n        transparent: string;\n        dialogTitle: string;\n        palette?: AsamFoundationPalette;\n    };\n    /** Per-size CSS values; omitted overrides keep the confirmed defaults. */\n    density?: Record<AsamControlSize, AsamControlDensityTokens>;\n    /** Basic border convention. Optional so existing complete theme objects remain valid. */\n    border?: {\n        width: string;\n        style: string;\n    };\n    typography: {\n        fontFamily: string;\n        fontSizeXs: string;\n        fontSizeSm: string;\n        fontSizeMd: string;\n        fontSizeLg: string;\n        fontSizeXl: string;\n        fontWeightRegular: number;\n        fontWeightMedium: number;\n        fontWeightBold: number;\n        lineHeight?: {\n            none: number;\n            compact: number;\n            regular: number;\n            loose: number;\n        };\n    };\n    radius: {\n        control: string;\n        action: string;\n        card: string;\n        dialog: string;\n        pill: string;\n    };\n    shadow: {\n        card: string;\n        dialog: string;\n    };\n    space: {\n        xs: string;\n        sm: string;\n        md: string;\n        lg: string;\n        xl: string;\n    };\n    size: {\n        controlHeight: string;\n        cardActionHeight: string;\n        cardHeight: string;\n        cardIcon: string;\n        tabHeight: string;\n        tabIndicatorHeight: string;\n        tabIndicatorWidth: string;\n    };\n    layout: {\n        controlWidth: string;\n        dateControlWidth: string;\n        cardMinWidth: string;\n        cardMaxWidth: string;\n        cardGap: string;\n        controlGap: string;\n        fieldGap: string;\n    };\n    motion: {\n        pressScale: number;\n        pressDuration: string;\n        easing: string;\n    };\n}",
 			"description": "",
-			"definitionSHA256": "70b0fdcd0a9f2196ce031c055ba2a5c469430f3dd565ed33716776f79b1ee1bb",
+			"definitionSHA256": "078b65102d71d7c707a98cd3da8899e9ce96c4c3950bd66a148b2dbadb515838",
 			"references": [
 				"AsamDesignVariables",
 				"AsamFoundationPalette",
 				"AsamControlSize",
 				"AsamControlDensityTokens"
 			],
-			"components": [],
+			"components": [
+				{
+					"name": "AsamConfigProvider",
+					"title": "全局配置",
+					"route": "/component-AsamConfigProvider.html"
+				}
+			],
 			"dependencies": [
+				"dist/tokens/index.d.ts#AsamThemeId",
 				"dist/tokens/semantic-colors.d.ts#AsamThemeSemantics",
 				"dist/tokens/semantic-colors.d.ts#asamSemanticDefaults",
 				"dist/tokens/semantic-colors.d.ts#AsamSemanticColors"
@@ -38421,8 +38447,7 @@
 			"scope": [],
 			"source": "dist/tokens/design-variables.d.ts",
 			"kind": "value",
-			"importable": true,
-			"publicName": "asamDesignVariables",
+			"importable": false,
 			"definition": "export declare const asamDesignVariables: {\n    readonly color: {\n        readonly primary: {\n            readonly blue01: string;\n            readonly blue02: string;\n            readonly blue03: \"#79BBFF\";\n            readonly blue04: \"#9FCEFF\";\n            readonly blue05: \"#ECF5FF\";\n            readonly blue06: \"#ECF1FC\";\n        };\n        readonly success: {\n            readonly green01: string;\n            readonly green02: \"#B3E09C\";\n        };\n        readonly error: {\n            readonly red01: \"#F44547\";\n            readonly red02: \"#F96D6F\";\n        };\n        readonly warning: {\n            readonly orange01: \"#FF6A00\";\n            readonly orange02: \"#FF8400\";\n        };\n        readonly auxiliary: {\n            readonly brown: \"#E4C39F\";\n        };\n        readonly info: {\n            readonly gray01: \"#3D3D3D\";\n            readonly gray02: \"#A5A9B9\";\n            readonly gray03: \"#C0C4CC\";\n            readonly gray04: \"#F3F5F9\";\n        };\n        readonly text: {\n            readonly primary: \"#3D3D3D\";\n            readonly secondary: \"#8C95B6\";\n        };\n        readonly border: {\n            readonly blue: \"#9FCEFF\";\n            readonly gray: \"#A5A9B9\";\n            readonly light: \"#D8D8D8\";\n        };\n        readonly fill: {\n            readonly blue: string;\n            readonly soft: \"#ECF1FC\";\n            readonly muted: \"#F3F5F9\";\n        };\n        readonly background: {\n            readonly page: \"#F3F5F9\";\n            readonly surface: string;\n        };\n        readonly overlay: {\n            readonly black: \"rgb(0 0 0 / 50%)\";\n            readonly blue: \"rgb(9 88 217 / 85%)\";\n        };\n    };\n    readonly border: {\n        readonly width: \"1px\";\n        readonly style: \"solid\";\n    };\n    readonly radius: {\n        readonly none: \"0px\";\n        readonly small: \"4px\";\n        readonly medium: \"6px\";\n        readonly large: \"10px\";\n        readonly round: \"20px\";\n    };\n    readonly shadow: {\n        readonly basic: \"0 0 5px 0 #00000026\";\n    };\n};",
 			"definitionSHA256": "e65d90289891b45634f29c534d8c2ca4a9ed9caaeb6a19ab5035f50dd689e461"
 		},
@@ -45325,6 +45350,17 @@
 			"importable": false,
 			"definition": "/**\n * @deprecated Removed after 3.0.0, Use `TextProps` instead.\n */\ndeclare const textProps: {\n    readonly type: EpPropFinalized<StringConstructor, \"\" | \"info\" | \"primary\" | \"success\" | \"warning\" | \"danger\", unknown, \"\", boolean>;\n    readonly size: EpPropFinalized<StringConstructor, \"\" | \"default\" | \"large\" | \"small\", unknown, \"\", boolean>;\n    readonly truncated: BooleanConstructor;\n    readonly lineClamp: {\n        readonly type: _$vue.PropType<EpPropMergeType<readonly [\n            StringConstructor,\n            NumberConstructor\n        ], unknown, unknown>>;\n        readonly required: false;\n        readonly validator: ((val: unknown) => boolean) | undefined;\n        __epPropKey: true;\n    };\n    readonly tag: EpPropFinalized<StringConstructor, unknown, unknown, \"span\", boolean>;\n};",
 			"definitionSHA256": "97966325d347529de549dc1fb3acdf9a29229a6b172f363f099998486a078660"
+		},
+		{
+			"id": "dist/tokens/index.d.ts#AsamThemeId",
+			"name": "AsamThemeId",
+			"qualifiedName": "AsamThemeId",
+			"scope": [],
+			"source": "dist/tokens/index.d.ts",
+			"kind": "type",
+			"importable": false,
+			"definition": "export type AsamThemeId = 'blue' | 'classic' | 'water';",
+			"definitionSHA256": "79d1917ceacc98267382736663b16abca0f740a912adb77e4ba7648f338d1e71"
 		},
 		{
 			"id": "dist/tokens/semantic-colors.d.ts#AsamThemeSemantics",

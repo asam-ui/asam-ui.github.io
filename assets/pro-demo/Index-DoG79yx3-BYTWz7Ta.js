@@ -1,1 +1,0 @@
-import{nt as e,s as t,tt as n}from"./Index-BBF6ARg2.js";var r=Object.assign(t(n),{props:{...e,color:{...e.color,default:`var(--asam-display-solid)`}},install(e){e.component(`AsamProgress`,r)}});export{r as t};

@@ -1,0 +1,1 @@
+import{Vn as e,or as t,ur as n,zr as r}from"./Index-BbBzjM5d.js";function i(i){let a=r(1440),o=e(()=>a.value<700?1:a.value<1100?2:4),s;return n(()=>{let e=i.value;if(!e)return;let t=()=>{a.value=e.getBoundingClientRect().width};t(),s=new ResizeObserver(t),s.observe(e)}),t(()=>s?.disconnect()),{width:a,columns:o}}export{i as t};

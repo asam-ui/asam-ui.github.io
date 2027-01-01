@@ -1,1 +1,0 @@
-import{t as e}from"./AsamButton-B_Gx--Sz-BYzGl9d4.js";var t=Object.assign(e,{install:t=>{t.component(`AsamButton`,e)}});export{t};

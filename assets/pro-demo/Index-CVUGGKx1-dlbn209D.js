@@ -1,0 +1,1 @@
+import{ct as e,s as t}from"./Index-BbBzjM5d.js";var n=Object.assign(t(e),{install(e){e.component(`AsamImage`,n)}});export{n as t};

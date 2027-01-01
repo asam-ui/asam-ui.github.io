@@ -1,6 +1,6 @@
 {
 	"schemaVersion": 2,
-	"packageVersion": "3.0.0",
+	"packageVersion": "3.1.1",
 	"entries": [
 		{
 			"title": "数值、区间与金额",

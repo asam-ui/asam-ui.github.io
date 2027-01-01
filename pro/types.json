@@ -6,8 +6,8 @@
 	},
 	"package": {
 		"name": "@asam-ui/pro",
-		"version": "3.0.0",
-		"entrySHA256": "203a71519db5992f3f6a55779539e9366efc304f12c44cba1d16b2f4ff98197f"
+		"version": "3.1.1",
+		"entrySHA256": "9da6d42270347396354e9fafdd6d7ab9d842cc652320cd99e8cf379b59f6623a"
 	},
 	"types": [
 		{
@@ -10035,8 +10035,8 @@
 			"kind": "value",
 			"importable": true,
 			"publicName": "asamProVersion",
-			"definition": "/** 当前 Pro 包版本，供消费端识别实际安装版本。 */\nexport declare const asamProVersion = \"3.0.0\";",
-			"definitionSHA256": "d6c7a9c7aee4b0759d9f5040f1eda123b25c074df65350d397bd24e98332f87a"
+			"definition": "/** 当前 Pro 包版本，供消费端识别实际安装版本。 */\nexport declare const asamProVersion = \"3.1.1\";",
+			"definitionSHA256": "8e41d1dbf379f84822dee8e37110660497cea5f1eec6e395ffa523cac2678bc5"
 		},
 		{
 			"id": "dist/templates/crud/Types.d.ts#AsamCrudWriteConfigKey",

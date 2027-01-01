@@ -1,5 +1,14 @@
 # ASAM UI 版本配对与接入
 
+UI、Pro、ui-yudao 和 platform-provider 的 3.1.1 使用同版本 UI。查询这一批资料时，
+对支持版本的工具显式传入 `"version": "3.1.1"`。用 `discover_docs` 查澄蓝、经典或澜川，
+再通过 `get_component_api` 核对 `AsamConfigProvider` 的 `theme` 属性。用 `get_guide`
+读取 `theme` 指南。智慧水务的监测点台账和告警处置对应 `template:water-points` 和
+`template:water-alerts`。用 `get_docs` 查 `source` 和 `downloads`，选择 TS 或 JS，
+下载后核对归档摘要。
+
+3.1.1 的 Pro、ui-yudao、platform-provider 均要求精确的 UI 3.1.1。旧工程的 3.1.0 四件应一起更新。3.1.0 没有独立发布的 MCP 快照，不能用其他版本代替。
+
 先运行 `inspect-project.mjs` 读取目标应用的实际安装版本。UI 1.x 工程继续使用其版本的类型和组件文档，按目标应用的升级范围评估差异。
 
 `@asam-ui/pro@3.0.0`、`@asam-ui/ui-yudao@3.0.0` 与 `@asam-ui/platform-provider@3.0.0` 均要求精确的 `@asam-ui/ui@3.0.0` peer。2.0.0 与 2.0.1 的 Pro 也各自要求同版本 UI。使用相同的 Vue 实例，按 Element Plus → UI → Pro 顺序导入各自样式。图标按需使用独立的 `@asam-ui/icons-vue@1.0.1`。

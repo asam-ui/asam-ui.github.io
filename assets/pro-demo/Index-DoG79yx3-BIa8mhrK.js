@@ -1,0 +1,1 @@
+import{$ as e,Q as t,s as n}from"./Index-BbBzjM5d.js";var r=Object.assign(n(t),{props:{...e,color:{...e.color,default:`var(--asam-display-solid)`}},install(e){e.component(`AsamProgress`,r)}});export{r as t};

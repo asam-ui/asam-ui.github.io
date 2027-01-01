@@ -6,12 +6,12 @@
 	},
 	"package": {
 		"name": "@asam-ui/ui-yudao",
-		"version": "3.0.0",
+		"version": "3.1.1",
 		"entrySHA256": "8e09a33a11db43c439b432cbc2d8eddd35b540177f2e72260d801e76bbe0c930",
 		"declarationTreeSHA256": "40c72a626aa311379690b90be30c58ca10bcf1d1cd0ff1dd1489dd9d0e6b3920",
-		"manifestSHA256": "7c6f541c002c0deec623940bbb4785aebb1d2908cffa066d1d9ff7a3ce716189",
+		"manifestSHA256": "86b7d04cd33b2d5970a0a4579181eac9172e9e07ea7e436099a549e75480a69d",
 		"declarationFiles": 1,
-		"registryMetadata": "https://registry.npmjs.org/%40asam-ui%2Fui-yudao/3.0.0"
+		"registryMetadata": "https://registry.npmjs.org/%40asam-ui%2Fui-yudao/3.1.1"
 	},
 	"types": [
 		{

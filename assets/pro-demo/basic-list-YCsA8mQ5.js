@@ -1,1 +1,0 @@
-import{t as e}from"./MountProjectList-D9nTet4E.js";import{c as t,t as n}from"./App-A19pqF5N.js";function r(r,i,a){return e(n,t,r,i,a)}async function i(e,t,n){return await r(e,{i18n:n,inheritAppearance:!0},t)}export{i as mountWebsiteExample};

@@ -1,1 +1,0 @@
-import{Ir as e,Jn as t,Un as n,dr as r,qn as i}from"./i18n-CJTJI6vg-Cev93UWy.js";import{R as a}from"./components-D8Fdm-wW-BZrdzDpr.js";var o={class:`pro-example-stack`},s=t({name:`AsamExceptionBasicExample`,__name:`Demo`,setup(t){return(t,s)=>(r(),n(`div`,o,[i(e(a),{title:`暂时无法读取内容`,description:`请检查连接后重试。`,tone:`warning`})]))}});export{s as default};

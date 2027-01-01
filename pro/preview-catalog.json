@@ -24,6 +24,18 @@
 		"documentation": "/pro/collaboration-portal-reference.html"
 	},
 	{
+		"example": "water-points",
+		"title": "监测点台账",
+		"titleEn": "Monitoring points",
+		"documentation": "/pro/water-points.html"
+	},
+	{
+		"example": "water-alerts",
+		"title": "告警处置",
+		"titleEn": "Pressure alerts",
+		"documentation": "/pro/water-alerts.html"
+	},
+	{
 		"example": "monitor-workspace",
 		"title": "监控页",
 		"documentation": "/pro/monitor-workspace.html"

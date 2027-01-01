@@ -4,15 +4,15 @@
 		{
 			"id": "ui-basic",
 			"title": "基础中英切换",
-			"version": "3.0",
+			"version": "3.1",
 			"preview": "/pro/i18n-example.html?example=ui-basic",
 			"complete": "/pro/examples/i18n/ui-basic.zip",
 			"source": "/pro/examples/i18n/ui-basic-source.zip",
 			"packages": [
 				{
 					"name": "@asam-ui/ui",
-					"version": "3.0.0",
-					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
+					"version": "3.1.1",
+					"sha256": "db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73"
 				}
 			],
 			"files": [
@@ -33,20 +33,20 @@
 		{
 			"id": "ui-pro",
 			"title": "UI 与 Pro 同步切换",
-			"version": "3.0",
+			"version": "3.1",
 			"preview": "/pro/i18n-example.html?example=ui-pro",
 			"complete": "/pro/examples/i18n/ui-pro.zip",
 			"source": "/pro/examples/i18n/ui-pro-source.zip",
 			"packages": [
 				{
 					"name": "@asam-ui/ui",
-					"version": "3.0.0",
-					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
+					"version": "3.1.1",
+					"sha256": "db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73"
 				},
 				{
 					"name": "@asam-ui/pro",
-					"version": "3.0.0",
-					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
+					"version": "3.1.1",
+					"sha256": "da99f5cc6b7d2a0ed5f60eef6af743462bbce6bf5b8d5bc18d5e2530eae82d14"
 				}
 			],
 			"files": [
@@ -73,15 +73,15 @@
 		{
 			"id": "isolation",
 			"title": "嵌套与两个根隔离",
-			"version": "3.0",
+			"version": "3.1",
 			"preview": "/pro/i18n-example.html?example=isolation",
 			"complete": "/pro/examples/i18n/isolation.zip",
 			"source": "/pro/examples/i18n/isolation-source.zip",
 			"packages": [
 				{
 					"name": "@asam-ui/ui",
-					"version": "3.0.0",
-					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
+					"version": "3.1.1",
+					"sha256": "db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73"
 				}
 			],
 			"files": [
@@ -114,20 +114,20 @@
 		{
 			"id": "override",
 			"title": "只覆盖一条文案",
-			"version": "3.0",
+			"version": "3.1",
 			"preview": "/pro/i18n-example.html?example=override",
 			"complete": "/pro/examples/i18n/override.zip",
 			"source": "/pro/examples/i18n/override-source.zip",
 			"packages": [
 				{
 					"name": "@asam-ui/ui",
-					"version": "3.0.0",
-					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
+					"version": "3.1.1",
+					"sha256": "db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73"
 				},
 				{
 					"name": "@asam-ui/pro",
-					"version": "3.0.0",
-					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
+					"version": "3.1.1",
+					"sha256": "da99f5cc6b7d2a0ed5f60eef6af743462bbce6bf5b8d5bc18d5e2530eae82d14"
 				}
 			],
 			"files": [
@@ -148,20 +148,20 @@
 		{
 			"id": "third-language",
 			"title": "注册第三语言",
-			"version": "3.0",
+			"version": "3.1",
 			"preview": "/pro/i18n-example.html?example=third-language",
 			"complete": "/pro/examples/i18n/third-language.zip",
 			"source": "/pro/examples/i18n/third-language-source.zip",
 			"packages": [
 				{
 					"name": "@asam-ui/ui",
-					"version": "3.0.0",
-					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
+					"version": "3.1.1",
+					"sha256": "db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73"
 				},
 				{
 					"name": "@asam-ui/pro",
-					"version": "3.0.0",
-					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
+					"version": "3.1.1",
+					"sha256": "da99f5cc6b7d2a0ed5f60eef6af743462bbce6bf5b8d5bc18d5e2530eae82d14"
 				}
 			],
 			"files": [
@@ -182,20 +182,20 @@
 		{
 			"id": "host-bridge",
 			"title": "读取宿主业务语言",
-			"version": "3.0",
+			"version": "3.1",
 			"preview": "/pro/i18n-example.html?example=host-bridge",
 			"complete": "/pro/examples/i18n/host-bridge.zip",
 			"source": "/pro/examples/i18n/host-bridge-source.zip",
 			"packages": [
 				{
 					"name": "@asam-ui/ui",
-					"version": "3.0.0",
-					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
+					"version": "3.1.1",
+					"sha256": "db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73"
 				},
 				{
 					"name": "@asam-ui/pro",
-					"version": "3.0.0",
-					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
+					"version": "3.1.1",
+					"sha256": "da99f5cc6b7d2a0ed5f60eef6af743462bbce6bf5b8d5bc18d5e2530eae82d14"
 				}
 			],
 			"files": [
@@ -222,20 +222,20 @@
 		{
 			"id": "preferences",
 			"title": "偏好持久化与恢复",
-			"version": "3.0",
+			"version": "3.1",
 			"preview": "/pro/i18n-example.html?example=preferences",
 			"complete": "/pro/examples/i18n/preferences.zip",
 			"source": "/pro/examples/i18n/preferences-source.zip",
 			"packages": [
 				{
 					"name": "@asam-ui/ui",
-					"version": "3.0.0",
-					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
+					"version": "3.1.1",
+					"sha256": "db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73"
 				},
 				{
 					"name": "@asam-ui/pro",
-					"version": "3.0.0",
-					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
+					"version": "3.1.1",
+					"sha256": "da99f5cc6b7d2a0ed5f60eef6af743462bbce6bf5b8d5bc18d5e2530eae82d14"
 				}
 			],
 			"files": [
@@ -256,20 +256,20 @@
 		{
 			"id": "outside-message",
 			"title": "组件外已有消息",
-			"version": "3.0",
+			"version": "3.1",
 			"preview": "/pro/i18n-example.html?example=outside-message",
 			"complete": "/pro/examples/i18n/outside-message.zip",
 			"source": "/pro/examples/i18n/outside-message-source.zip",
 			"packages": [
 				{
 					"name": "@asam-ui/ui",
-					"version": "3.0.0",
-					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
+					"version": "3.1.1",
+					"sha256": "db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73"
 				},
 				{
 					"name": "@asam-ui/pro",
-					"version": "3.0.0",
-					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
+					"version": "3.1.1",
+					"sha256": "da99f5cc6b7d2a0ed5f60eef6af743462bbce6bf5b8d5bc18d5e2530eae82d14"
 				}
 			],
 			"files": [
@@ -296,15 +296,15 @@
 		{
 			"id": "aria-long",
 			"title": "长英文与 ARIA",
-			"version": "3.0",
+			"version": "3.1",
 			"preview": "/pro/i18n-example.html?example=aria-long",
 			"complete": "/pro/examples/i18n/aria-long.zip",
 			"source": "/pro/examples/i18n/aria-long-source.zip",
 			"packages": [
 				{
 					"name": "@asam-ui/ui",
-					"version": "3.0.0",
-					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
+					"version": "3.1.1",
+					"sha256": "db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73"
 				}
 			],
 			"files": [
@@ -325,20 +325,20 @@
 		{
 			"id": "ssr",
 			"title": "SSR 核心接入",
-			"version": "3.0",
+			"version": "3.1",
 			"preview": "/pro/i18n-example.html?example=ssr",
 			"complete": "/pro/examples/i18n/ssr.zip",
 			"source": "/pro/examples/i18n/ssr-source.zip",
 			"packages": [
 				{
 					"name": "@asam-ui/ui",
-					"version": "3.0.0",
-					"sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342"
+					"version": "3.1.1",
+					"sha256": "db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73"
 				},
 				{
 					"name": "@asam-ui/pro",
-					"version": "3.0.0",
-					"sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f"
+					"version": "3.1.1",
+					"sha256": "da99f5cc6b7d2a0ed5f60eef6af743462bbce6bf5b8d5bc18d5e2530eae82d14"
 				}
 			],
 			"files": [
@@ -395,8 +395,8 @@
 	"downloads": [
 		{
 			"path": "pro/examples/i18n/ui-basic.zip",
-			"bytes": 1360598,
-			"sha256": "854a7513cfdb1ce89aff4236213602ed2058fdcaf7a730151ab5fa5103a7eb52"
+			"bytes": 1427830,
+			"sha256": "5c47c27b4cf114a08e3928cfad938a05716e6401e96bb6fe85d4353e454eb44b"
 		},
 		{
 			"path": "pro/examples/i18n/ui-basic-source.zip",
@@ -415,8 +415,8 @@
 		},
 		{
 			"path": "pro/examples/i18n/ui-pro.zip",
-			"bytes": 2117545,
-			"sha256": "4e7db0b292d9f07eb593ac3cd5ce9340ecc798c5fdd883451de7ac78c95ca96a"
+			"bytes": 2184037,
+			"sha256": "49f03fbee0e5295bbe9430b6a259c889fe4d4b6611fe4323942d31fc9b3be926"
 		},
 		{
 			"path": "pro/examples/i18n/ui-pro-source.zip",
@@ -440,8 +440,8 @@
 		},
 		{
 			"path": "pro/examples/i18n/isolation.zip",
-			"bytes": 1361432,
-			"sha256": "70dd0db5b73ed76ba53c2e68b2109a747daa58777d42ec5647603e772cb74691"
+			"bytes": 1428662,
+			"sha256": "3eefedaa2561332f79c77ad76edbd7c33207240dca4666e767a9a0aaf3576fae"
 		},
 		{
 			"path": "pro/examples/i18n/isolation-source.zip",
@@ -470,8 +470,8 @@
 		},
 		{
 			"path": "pro/examples/i18n/override.zip",
-			"bytes": 2116509,
-			"sha256": "400f6e2a99ad91a573c546bfea6b3922fd4b94864871851ec799508fadfc6dac"
+			"bytes": 2183007,
+			"sha256": "bcdba145945773aca171b295bc11f7ef0e93a649b5952e0ea11d9a182241b565"
 		},
 		{
 			"path": "pro/examples/i18n/override-source.zip",
@@ -490,8 +490,8 @@
 		},
 		{
 			"path": "pro/examples/i18n/third-language.zip",
-			"bytes": 2116683,
-			"sha256": "27cf749a9f3c4cde35701f2aaf87dbd4454ee79d8c59b4b01719147df60f79ed"
+			"bytes": 2183180,
+			"sha256": "b2c96fdfd1fed41fc8df9418401bae6306013fc89b48839aa1ee29eabed172c4"
 		},
 		{
 			"path": "pro/examples/i18n/third-language-source.zip",
@@ -510,8 +510,8 @@
 		},
 		{
 			"path": "pro/examples/i18n/host-bridge.zip",
-			"bytes": 2116917,
-			"sha256": "bb39f35e1d61308c1d4e12d11c306be5b53cac34ade8aad4eac236fde5824d94"
+			"bytes": 2183414,
+			"sha256": "6f40183379ac8b6fddb647718aad1fec71418abf43997c1f1802d7b3525483cc"
 		},
 		{
 			"path": "pro/examples/i18n/host-bridge-source.zip",
@@ -535,8 +535,8 @@
 		},
 		{
 			"path": "pro/examples/i18n/preferences.zip",
-			"bytes": 2116788,
-			"sha256": "7bc39540db7f06f213e6292ce0d7719c7890bb9d4f8f6151202534681d2602c1"
+			"bytes": 2183283,
+			"sha256": "871f489bfb328d494032bae5bfb6a683acc1961c2ad29fe850a1476ce9ac08ea"
 		},
 		{
 			"path": "pro/examples/i18n/preferences-source.zip",
@@ -555,8 +555,8 @@
 		},
 		{
 			"path": "pro/examples/i18n/outside-message.zip",
-			"bytes": 2117118,
-			"sha256": "b7a67d32b513ace03ddad3f2dff0fc3b02973ec2c3e59900c6cab295200d5877"
+			"bytes": 2183616,
+			"sha256": "825581d0c4c416b9acda06322ce186562cdf59e735672377bec44ab0b5035b41"
 		},
 		{
 			"path": "pro/examples/i18n/outside-message-source.zip",
@@ -580,8 +580,8 @@
 		},
 		{
 			"path": "pro/examples/i18n/aria-long.zip",
-			"bytes": 1360806,
-			"sha256": "b4778c17ed6722c267b32c124afd0963f68f0ca8fc622fd73816193a2c8a3dbc"
+			"bytes": 1428036,
+			"sha256": "8847dd0eaa174c8cd489de147dd766d2bb4db6ba138fd73c199e8f71fcce2f9a"
 		},
 		{
 			"path": "pro/examples/i18n/aria-long-source.zip",
@@ -600,8 +600,8 @@
 		},
 		{
 			"path": "pro/examples/i18n/ssr.zip",
-			"bytes": 2117208,
-			"sha256": "4e5326625d13101b06e87f91add226ff97cfdf5ef77172787cf16f6620fa6fd3"
+			"bytes": 2183706,
+			"sha256": "1153fb0b1e9c07f624e5d3fddc34583f57da3662df131333009b05ea97335d7f"
 		},
 		{
 			"path": "pro/examples/i18n/ssr-source.zip",

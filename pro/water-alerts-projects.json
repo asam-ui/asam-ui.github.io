@@ -1,0 +1,249 @@
+{
+	"schemaVersion": 1,
+	"projects": [
+		{
+			"language": "ts",
+			"source": "https://asam-ui.cn/downloads/releases/4e0853e52bd53a6958a9641a82180d4f69845cb9d064c484b1b17644fadbf0e1/pro/examples/templates/water-alerts-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/4e0853e52bd53a6958a9641a82180d4f69845cb9d064c484b1b17644fadbf0e1/pro/examples/templates/water-alerts.zip",
+			"files": [
+				{
+					"path": "package.json",
+					"bytes": 1124,
+					"sha256": "2283d4554c92c75e043c1aa33b3507937e7023ea1269db04b50c6cd75c3dfa44"
+				},
+				{
+					"path": "pnpm-lock.yaml",
+					"bytes": 68716,
+					"sha256": "9da98d92e8169768b2ee147a0115fb49ad51b638413e1a91f49cb001272828f6"
+				},
+				{
+					"path": "vendor/ui-db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73.tgz",
+					"bytes": 1403648,
+					"sha256": "db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73"
+				},
+				{
+					"path": "vendor/pro-da99f5cc6b7d2a0ed5f60eef6af743462bbce6bf5b8d5bc18d5e2530eae82d14.tgz",
+					"bytes": 532655,
+					"sha256": "da99f5cc6b7d2a0ed5f60eef6af743462bbce6bf5b8d5bc18d5e2530eae82d14"
+				},
+				{
+					"path": "vendor/yudao-deca5924398e01bc1e56bd7db658d18527ee244856ae8a16aeff1e182882e549.tgz",
+					"bytes": 5464,
+					"sha256": "deca5924398e01bc1e56bd7db658d18527ee244856ae8a16aeff1e182882e549"
+				},
+				{
+					"path": "vendor/icons-1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1.tgz",
+					"bytes": 113418,
+					"sha256": "1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1"
+				},
+				{
+					"path": "vendor/maps-4088aa2006a5fd2d9fc0805d9efe916db38383e888cfd5823fa22a18a30d1765.tgz",
+					"bytes": 103874,
+					"sha256": "4088aa2006a5fd2d9fc0805d9efe916db38383e888cfd5823fa22a18a30d1765"
+				},
+				{
+					"path": "pnpm-workspace.yaml",
+					"bytes": 237,
+					"sha256": "90a3a9a4941558eb64cfa46b12f6a60c857125585c3a837f3d881b9998cfb728"
+				},
+				{
+					"path": "patches/element-plus-2.14.7.patch",
+					"bytes": 69876,
+					"sha256": "c1fea5923b0d78c0155c213ee186b0417e3790a0de3fdbe646e1aa5c9a1332c4"
+				},
+				{
+					"path": "main.ts",
+					"bytes": 2747,
+					"sha256": "d2a0fd7f9cd7113fdee446f09ee6a4579b27ffdb929a64f55b87da00d9ac7328"
+				},
+				{
+					"path": "index.html",
+					"bytes": 1306,
+					"sha256": "0b44608d5c725cff689858f586ef16d406582eef75d271a9177452b98f4e79af"
+				},
+				{
+					"path": "vite.config.ts",
+					"bytes": 179,
+					"sha256": "262fa4fbf2b978036a772e97f0035d81679224e88fd81ac21692fc73ee530891"
+				},
+				{
+					"path": "tsconfig.json",
+					"bytes": 501,
+					"sha256": "3c13ffb522863436eba82b195fd6584253154b32249158422ccbce96623f3bec"
+				},
+				{
+					"path": "README.md",
+					"bytes": 1358,
+					"sha256": "5c52dc506db70e1afb94b4a815410357c07dbf42e05a1554339baa5e0f3891f6"
+				},
+				{
+					"path": "templates/water/Alerts.vue",
+					"bytes": 9637,
+					"sha256": "5a3dd24e36027791a7f7b1614d0b5d7b0b4476bdad89bf99231b9661826057ce"
+				},
+				{
+					"path": "templates/water/AlertsEntry.vue",
+					"bytes": 148,
+					"sha256": "c29cc9a49f176e74dd7f785d7da45ba247ac5b70aeed2c08870bb707382c9134"
+				},
+				{
+					"path": "templates/water/Points.vue",
+					"bytes": 9885,
+					"sha256": "d537b080811046393d3bdde536a0d1649f26e8d4eba5a91507dad7ac470747fb"
+				},
+				{
+					"path": "templates/water/WaterWorkspace.vue",
+					"bytes": 11145,
+					"sha256": "be47df5f3a90e7cffee3b649415f907a02e1be588bb8fb2ad141d6b896f5d3cf"
+				},
+				{
+					"path": "templates/water/labels.ts",
+					"bytes": 4536,
+					"sha256": "75a7198d688e0a247cbdc2944dd718ea89bf5259b673496de1121908ba65fa0a"
+				},
+				{
+					"path": "templates/water/model.ts",
+					"bytes": 4949,
+					"sha256": "3cf2ae80d8c829deb4ff4124429d29d939440750f1765b8594def50d9aeebeb5"
+				},
+				{
+					"path": "templates/water/workspace.css",
+					"bytes": 15421,
+					"sha256": "a85f11bda8b721df360a1952ba3339a4ea44ac13ec66262c4e6929f3f1c043e0"
+				},
+				{
+					"path": "LICENSE",
+					"bytes": 3139,
+					"sha256": "af998569465ec6ffcfe60b1689276c9c9b91856d852a0fbca808f6e2e3b271b5"
+				},
+				{
+					"path": "THIRD_PARTY_NOTICES.md",
+					"bytes": 1010,
+					"sha256": "35ef1f4ad71d06336a66b5af3f5101fec4eaa8cf21257bea0b747d3baab328e9"
+				}
+			]
+		},
+		{
+			"language": "js",
+			"source": "https://asam-ui.cn/downloads/releases/4e0853e52bd53a6958a9641a82180d4f69845cb9d064c484b1b17644fadbf0e1/pro/examples/templates/water-alerts-js-source.zip",
+			"project": "https://asam-ui.cn/downloads/releases/4e0853e52bd53a6958a9641a82180d4f69845cb9d064c484b1b17644fadbf0e1/pro/examples/templates/water-alerts-js.zip",
+			"files": [
+				{
+					"path": "package.json",
+					"bytes": 1124,
+					"sha256": "2283d4554c92c75e043c1aa33b3507937e7023ea1269db04b50c6cd75c3dfa44"
+				},
+				{
+					"path": "pnpm-lock.yaml",
+					"bytes": 68716,
+					"sha256": "9da98d92e8169768b2ee147a0115fb49ad51b638413e1a91f49cb001272828f6"
+				},
+				{
+					"path": "vendor/ui-db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73.tgz",
+					"bytes": 1403648,
+					"sha256": "db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73"
+				},
+				{
+					"path": "vendor/pro-da99f5cc6b7d2a0ed5f60eef6af743462bbce6bf5b8d5bc18d5e2530eae82d14.tgz",
+					"bytes": 532655,
+					"sha256": "da99f5cc6b7d2a0ed5f60eef6af743462bbce6bf5b8d5bc18d5e2530eae82d14"
+				},
+				{
+					"path": "vendor/yudao-deca5924398e01bc1e56bd7db658d18527ee244856ae8a16aeff1e182882e549.tgz",
+					"bytes": 5464,
+					"sha256": "deca5924398e01bc1e56bd7db658d18527ee244856ae8a16aeff1e182882e549"
+				},
+				{
+					"path": "vendor/icons-1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1.tgz",
+					"bytes": 113418,
+					"sha256": "1394ba7fe26c0ef4caa6efc43aba603394fa578fca131ff5b97d759dfb144fa1"
+				},
+				{
+					"path": "vendor/maps-4088aa2006a5fd2d9fc0805d9efe916db38383e888cfd5823fa22a18a30d1765.tgz",
+					"bytes": 103874,
+					"sha256": "4088aa2006a5fd2d9fc0805d9efe916db38383e888cfd5823fa22a18a30d1765"
+				},
+				{
+					"path": "pnpm-workspace.yaml",
+					"bytes": 237,
+					"sha256": "90a3a9a4941558eb64cfa46b12f6a60c857125585c3a837f3d881b9998cfb728"
+				},
+				{
+					"path": "patches/element-plus-2.14.7.patch",
+					"bytes": 69876,
+					"sha256": "c1fea5923b0d78c0155c213ee186b0417e3790a0de3fdbe646e1aa5c9a1332c4"
+				},
+				{
+					"path": "main.js",
+					"bytes": 2678,
+					"sha256": "18099398af3d06e69f06b8f100abf8c8e44db9b2c9b25caf7cc818af5c65f592"
+				},
+				{
+					"path": "index.html",
+					"bytes": 1306,
+					"sha256": "67da8984d05ca02d866ebd8703768f55b1ecee33f9eea2017b4f445acdd2f8a9"
+				},
+				{
+					"path": "vite.config.ts",
+					"bytes": 179,
+					"sha256": "262fa4fbf2b978036a772e97f0035d81679224e88fd81ac21692fc73ee530891"
+				},
+				{
+					"path": "tsconfig.json",
+					"bytes": 501,
+					"sha256": "3c13ffb522863436eba82b195fd6584253154b32249158422ccbce96623f3bec"
+				},
+				{
+					"path": "README.md",
+					"bytes": 1358,
+					"sha256": "afd9855304189b3ca9f99c2c17a16264bdff0f64ce784e17e1620e7721d3a5a9"
+				},
+				{
+					"path": "templates/water/Alerts.vue",
+					"bytes": 9590,
+					"sha256": "c40fffa4d079f8b2955ea56c84e05b6b34447e5aabbbe3559b37b92bd7f0564f"
+				},
+				{
+					"path": "templates/water/AlertsEntry.vue",
+					"bytes": 138,
+					"sha256": "7e7097f060c989d56e49b96765046ba5c9751378ded73b4dfb9ccaeee6a35589"
+				},
+				{
+					"path": "templates/water/Points.vue",
+					"bytes": 9504,
+					"sha256": "f6b39f4c8ca53c84c278e813acdd98aa0615804e5023aa7611414a13428ee35f"
+				},
+				{
+					"path": "templates/water/WaterWorkspace.vue",
+					"bytes": 11105,
+					"sha256": "00a457fb82e24125494ee3817442e43ea017909172e2242f141246d5a34cbb2c"
+				},
+				{
+					"path": "templates/water/labels.js",
+					"bytes": 4494,
+					"sha256": "bacc1f900d66b0c30a0b148ca675b14ab254c56c82e93b30accaf2fbb95245df"
+				},
+				{
+					"path": "templates/water/model.js",
+					"bytes": 4655,
+					"sha256": "a8e2904c6242a96b67e56b4499564451d310966842b7dc71f33d199799fe9f06"
+				},
+				{
+					"path": "templates/water/workspace.css",
+					"bytes": 15421,
+					"sha256": "a85f11bda8b721df360a1952ba3339a4ea44ac13ec66262c4e6929f3f1c043e0"
+				},
+				{
+					"path": "LICENSE",
+					"bytes": 3139,
+					"sha256": "af998569465ec6ffcfe60b1689276c9c9b91856d852a0fbca808f6e2e3b271b5"
+				},
+				{
+					"path": "THIRD_PARTY_NOTICES.md",
+					"bytes": 1010,
+					"sha256": "35ef1f4ad71d06336a66b5af3f5101fec4eaa8cf21257bea0b747d3baab328e9"
+				}
+			]
+		}
+	]
+}

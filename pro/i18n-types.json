@@ -8,7 +8,7 @@
 		},
 		"package": {
 			"name": "@asam-ui/ui",
-			"version": "3.0.0",
+			"version": "3.1.1",
 			"entrySHA256": "5bf700731c804c6c94f13ac044af6f102bfee3922a2dceae2383c6f692c0a9c4"
 		},
 		"types": [
@@ -1189,7 +1189,7 @@
 		},
 		"package": {
 			"name": "@asam-ui/pro",
-			"version": "3.0.0",
+			"version": "3.1.1",
 			"entrySHA256": "170fd3f348a8cef87148d84192ce3229984adb47418aaee0782b32b330661497"
 		},
 		"types": [

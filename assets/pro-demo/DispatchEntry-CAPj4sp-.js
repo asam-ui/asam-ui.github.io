@@ -1,0 +1,1 @@
+import{Un as e,pr as t}from"./Index-BbBzjM5d.js";import{t as n}from"./Portal-jbrxnkN5.js";var r={__name:`DispatchEntry`,setup(r){return(r,i)=>(t(),e(n,{"initial-direction":`dispatch`}))}};export{r as default};

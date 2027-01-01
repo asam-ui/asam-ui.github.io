@@ -9,15 +9,15 @@
   "packages": [
     {
       "name": "@asam-ui/ui",
-      "sha256": "db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342",
-      "bytes": 1336246,
-      "archive": "D:\\ASAM\\CI\\temp\\asam-ui-website\\1502-1406\\fixed-inputs\\templates\\consumer\\vendor\\ui-db8e232fd22d231be2989d9a7547936b1dabe592fc867f1caff68c2c2c0ff342.tgz"
+      "sha256": "db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73",
+      "bytes": 1403648,
+      "archive": "D:\\ASAM\\CI\\temp\\asam-ui-website\\1530-1434\\fixed-inputs\\templates\\consumer\\vendor\\ui-db6147ab5b419a687f79073812ac413258623c12b4b673d18416209dd74d3e73.tgz"
     },
     {
       "name": "@asam-ui/pro",
-      "sha256": "839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f",
-      "bytes": 531566,
-      "archive": "D:\\ASAM\\CI\\temp\\asam-ui-website\\1502-1406\\fixed-inputs\\templates\\consumer\\vendor\\pro-839154336445be392f44ee0fd5c705f37cbd211c476deeb1bc5905976d2caa0f.tgz"
+      "sha256": "da99f5cc6b7d2a0ed5f60eef6af743462bbce6bf5b8d5bc18d5e2530eae82d14",
+      "bytes": 532655,
+      "archive": "D:\\ASAM\\CI\\temp\\asam-ui-website\\1530-1434\\fixed-inputs\\templates\\consumer\\vendor\\pro-da99f5cc6b7d2a0ed5f60eef6af743462bbce6bf5b8d5bc18d5e2530eae82d14.tgz"
     }
   ],
   "sources": [

@@ -76,6 +76,48 @@
 		"limitations": []
 	},
 	{
+		"title": "监测点台账",
+		"titleEn": "Monitoring points",
+		"category": "智慧水务",
+		"description": "按供水分区查询压力监测点，维护台账、导出 CSV，并从异常读数定位关联告警。",
+		"documentation": "/pro/water-points.html",
+		"preview": "/pro/water-points-preview.html?example=water-points",
+		"image": "/assets/template-previews/water-points.png",
+		"devices": [
+			"desktop",
+			"tablet",
+			"mobile"
+		],
+		"standalone": true,
+		"defaultPreset": "water",
+		"id": "water-points",
+		"example": "water-points",
+		"family": null,
+		"limitations": [],
+		"anchorEn": "water-points"
+	},
+	{
+		"title": "告警处置",
+		"titleEn": "Pressure alerts",
+		"category": "智慧水务",
+		"description": "按日期、等级和进度筛选越限事件，对照压力趋势与阈值，记录处置结果并返回台账。",
+		"documentation": "/pro/water-alerts.html",
+		"preview": "/pro/water-alerts-preview.html?example=water-alerts",
+		"image": "/assets/template-previews/water-alerts.png",
+		"devices": [
+			"desktop",
+			"tablet",
+			"mobile"
+		],
+		"standalone": true,
+		"defaultPreset": "water",
+		"id": "water-alerts",
+		"example": "water-alerts",
+		"family": null,
+		"limitations": [],
+		"anchorEn": "water-alerts"
+	},
+	{
 		"id": "monitor-workspace",
 		"example": "monitor-workspace",
 		"family": null,

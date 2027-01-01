@@ -463,15 +463,15 @@ main.cd-catalog-page > p,
 }
 
 /* The default light theme's orange is too light for small code text. */
-.cd-page .shiki span[style*='--shiki-light:#E36209'] {
+.cd-page .shiki span:is([style*='--shiki-light:#E36209'],.sk4:where(#site-view[data-code-palette] *)) {
 	color: #9a4304;
 }
 
-.cd-page .shiki span[style*='--shiki-light:#D73A49'] {
+.cd-page .shiki span:is([style*='--shiki-light:#D73A49'],.sk1:where(#site-view[data-code-palette] *)) {
 	color: #bc2434;
 }
 
-.cd-page .shiki span[style*='--shiki-light:#22863A'] {
+.cd-page .shiki span:is([style*='--shiki-light:#22863A'],.sk6:where(#site-view[data-code-palette] *)) {
 	color: #176f2c;
 }
 

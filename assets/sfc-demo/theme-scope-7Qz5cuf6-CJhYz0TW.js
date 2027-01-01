@@ -1,0 +1,1 @@
+import{U as e,k as t}from"./vue.esm-bundler-5NdF0u5k.js";var n=Symbol(`Asam theme style`);function r(t){e(n,t)}function i(){return t(n,void 0)}export{r as n,i as t};

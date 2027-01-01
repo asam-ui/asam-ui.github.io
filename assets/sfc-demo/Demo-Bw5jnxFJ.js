@@ -1,1 +1,0 @@
-import{Ct as e,H as t,v as n,w as r}from"./vue.esm-bundler-5NdF0u5k.js";import{t as i}from"./Index-DqijOpD7-A_iY1O9D.js";var a=r({name:`AsamEmptyCapBasicUsageDemo`,__name:`Demo`,setup(r){return(r,a)=>(t(),n(e(i),{description:`说明`}))}});export{a as default};

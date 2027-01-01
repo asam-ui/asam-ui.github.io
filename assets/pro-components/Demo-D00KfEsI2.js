@@ -1,0 +1,2 @@
+import{Gn as e,Pr as t,Rr as n,Yn as r,pr as i}from"./i18n-CJTJI6vg-D2Vd66LV.js";import{E as a}from"./components-B_1Rp6kd-CQDV3MQO.js";var o={class:`pro-example-stack`},s=Object.assign({name:`AsamContentEditorDisabledExample`},{__name:`Demo`,setup(s){let c=t(`# 项目说明
+记录目标与进度。`);return(t,s)=>(i(),e(`div`,o,[r(n(a),{kind:`markdown`,modelValue:c.value,"onUpdate:modelValue":s[0]||=e=>c.value=e,label:`项目说明`,disabled:``},null,8,[`modelValue`])]))}});export{s as default};

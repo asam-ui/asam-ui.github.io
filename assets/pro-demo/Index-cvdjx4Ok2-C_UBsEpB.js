@@ -1,1 +1,0 @@
-import{A as e,j as t,s as n}from"./Index-BBF6ARg2.js";var r=Object.assign(n(t),{install(e){e.component(`AsamTimelineItem`,r)}}),i=Object.assign(n(e),{TimelineItem:r,install(e){e.component(`AsamTimeline`,i)}});export{r as n,i as t};
